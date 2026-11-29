@@ -18,8 +18,9 @@
                                   <img width="700" alt="1000008097" src="https://github.com/user-attachments/assets/427febc8-1912-4a5e-8f92-a07159ea8356" />
 <img width="700" alt="1000008096" src="https://github.com/user-attachments/assets/d75c57ec-9dd6-4cd5-a5b6-52b4e696dbf4" />
 <img width="700" alt="1000008095" src="https://github.com/user-attachments/assets/8bf5dbfb-602e-4d12-854e-792941a3c00f" />
+                  <img width="700" alt="1000008099" src="https://github.com/user-attachments/assets/0f7691d5-6dab-4292-a322-3934068f9a83" />
 <img width="700" alt="1000008094" src="https://github.com/user-attachments/assets/e7ad8115-42bd-4fe0-a723-9b2fb9d0d16c" />
-                                  <img width="808" height="992" alt="Messenger_creation_A478D3CC-43F3-4A6A-927F-BB23700B58F7" src="https://github.com/user-attachments/assets/46d531a9-f4f9-4819-bdf5-59187b22c415" />
+                                  <img width="600" alt="Messenger_creation_A478D3CC-43F3-4A6A-927F-BB23700B58F7" src="https://github.com/user-attachments/assets/46d531a9-f4f9-4819-bdf5-59187b22c415" />
    </details>   
                           <p align="center">
                                   ALMOSTTTTT DEC 6 IS SO CLOSE AND THE DRESS ARRIVES TOMORROW
