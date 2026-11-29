@@ -36,7 +36,7 @@
                         <p align="center">
                                 <img width="600" alt="L0F_zqLA" src="https://github.com/user-attachments/assets/6ee4744d-af21-4ac8-969a-27f2e54f6b64" />
                   <p align="center"> 
-                          Gifted By Miko — Art by Akiesha  " The loveliest blossom " THANK YOU SO MUCH MIKO IM SCREAMING 
+                          Gifted By Miko — Art by Akiesha  " The loveliest blossom " 
                           <p align="center">
                                   <img width="600" alt="1000999770" src="https://github.com/user-attachments/assets/79ca5a43-b021-47d8-8ab1-907c47c647d3" />
           <p align="center">
