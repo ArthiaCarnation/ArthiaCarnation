@@ -22,7 +22,7 @@
                                   <img width="808" height="992" alt="Messenger_creation_A478D3CC-43F3-4A6A-927F-BB23700B58F7" src="https://github.com/user-attachments/assets/46d531a9-f4f9-4819-bdf5-59187b22c415" />
    </details>   
                           <p align="center">
-                                  I still have 7 more items...
+                                  ALMOSTTTTT DEC 6 IS SO CLOSE AND THE DRESS ARRIVES TOMORROW
                           <p align="center">
                                   <img width="600" alt="1000008079" src="https://github.com/user-attachments/assets/f6789fa0-4b5c-46f2-addc-da083f2157f7" />
                   <p align="center">
@@ -31,20 +31,14 @@
                           <img width="700" alt="1000008070" src="https://github.com/user-attachments/assets/2548baed-98b4-45ed-b4c9-28f7cdc4fd2e" />
                    <p align="center"> 
                           <img width="700" alt="Screenshot 2026-11-27 081829" src="https://github.com/user-attachments/assets/d4d46658-aa7d-46e1-a2d5-e45533c819e7" />
-                      <p align="center"> 
-                              I bought all my makeup 🥺
+                            <p align="center">
+                                <a href="https://github.com/3verLove" target="[M]"<strong> 3verLove</strong></a> Rex i have been friends with you for four years even like were busy all the time never expect you to come back and gift this to me undecided randomly and a late birthday gift you asked me how much was the prop for arthia cosplay and i thought you were talking about arthia sword arthia sword is only a extra prop for my cosplay and then when i came back after an hour you genuinely surpised me with this.. i cried to my sister that you sent me that much money and the way arthia whole floral outfit cost about 1k? you thought of the extra but you made the whole outfit for me. you made my whole month i always have been cherishing you and that will never stop you are the first person who physically gifted me actual money to support my cosplay?? ill never let you down rex and the others who are supporting me in this cosplay journey i love you as my sister thank you so much again you are the sweetest and im one of the people whos so lucky to have this moment with you<333
+                        <p align="center">
+                                <img width="600" alt="L0F_zqLA" src="https://github.com/user-attachments/assets/6ee4744d-af21-4ac8-969a-27f2e54f6b64" />
                   <p align="center"> 
                           Gifted By Miko — Art by Akiesha  " The loveliest blossom " THANK YOU SO MUCH MIKO IM SCREAMING 
                           <p align="center">
                                   <img width="600" alt="1000999770" src="https://github.com/user-attachments/assets/79ca5a43-b021-47d8-8ab1-907c47c647d3" />
-                       <p align="center">
-                                <a href="https://github.com/3verLove" target="[M]"<strong> 3verLove</strong></a> Rex i have been friends with you for four years even like were busy all the time never expect you to come back and gift this to me undecided randomly and a late birthday gift you asked me how much was the prop for arthia cosplay and i thought you were talking about arthia sword arthia sword is only a extra prop for my cosplay and then when i came back after an hour you genuinely surpised me with this.. i cried to my sister that you sent me that much money and the way arthia whole floral outfit cost about 1k? you thought of the extra but you made the whole outfit for me. you made my whole month i always have been cherishing you and that will never stop you are the first person who physically gifted me actual money to support my cosplay?? ill never let you down rex and the others who are supporting me in this cosplay journey i love you as my sister thank you so much again you are the sweetest and im one of the people whos so lucky to have this moment with you<333
-                        <p align="center">
-                                <img width="600" alt="L0F_zqLA" src="https://github.com/user-attachments/assets/6ee4744d-af21-4ac8-969a-27f2e54f6b64" />
-                  <p align="center">
-                          PLSSS IM SO SCARED I DONT HAVE ARTHIA'S BACK AND SIDE IM CRYING I NEED TO LOCK THE FFFF IN  also the wig arrive the styling is on December will probably arrive at January Riri wig bakery~ UPDATEEE !! So apparently we are going to baguio in January and my parents wants me to cosplay there Arthia cosplay is early than i expected BUTTT her original design is still on summer this is just the other au ima also bring venti coat for pictures
-                           <p align="center">
-                          <img width="500" alt="1000006801" src="https://github.com/user-attachments/assets/313ab3ef-a0ac-40b5-90ec-b4748ee08d91" />        
           <p align="center">
                           Venthia Anniversary 11 / 06 / 26
                   <p align="center">
