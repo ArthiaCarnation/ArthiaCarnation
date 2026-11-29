@@ -11,12 +11,16 @@
                           <img width="100" alt="1000008073" src="https://github.com/user-attachments/assets/0ebea9da-48c2-4764-910b-5b72369c5a48" />
 <img width="95" alt="1000008074" src="https://github.com/user-attachments/assets/f0f2f291-3aac-4d25-94fb-9fa505e553d9" />
                           <p align="center">
-                                  DONT STEAL Arthia body sheet still a wip I need it for my cosplay 
-                          <p align="center">
+                                   <div align="center">
+                    <details>
+           <summary>🍃🪷</summary>
+          <p align="center">
                                   <img width="700" alt="1000008097" src="https://github.com/user-attachments/assets/427febc8-1912-4a5e-8f92-a07159ea8356" />
 <img width="700" alt="1000008096" src="https://github.com/user-attachments/assets/d75c57ec-9dd6-4cd5-a5b6-52b4e696dbf4" />
 <img width="700" alt="1000008095" src="https://github.com/user-attachments/assets/8bf5dbfb-602e-4d12-854e-792941a3c00f" />
 <img width="700" alt="1000008094" src="https://github.com/user-attachments/assets/e7ad8115-42bd-4fe0-a723-9b2fb9d0d16c" />
+                                  <img width="808" height="992" alt="Messenger_creation_A478D3CC-43F3-4A6A-927F-BB23700B58F7" src="https://github.com/user-attachments/assets/46d531a9-f4f9-4819-bdf5-59187b22c415" />
+   </details>   
                           <p align="center">
                                   I still have 7 more items...
                           <p align="center">
@@ -40,32 +44,7 @@
                   <p align="center">
                           PLSSS IM SO SCARED I DONT HAVE ARTHIA'S BACK AND SIDE IM CRYING I NEED TO LOCK THE FFFF IN  also the wig arrive the styling is on December will probably arrive at January Riri wig bakery~ UPDATEEE !! So apparently we are going to baguio in January and my parents wants me to cosplay there Arthia cosplay is early than i expected BUTTT her original design is still on summer this is just the other au ima also bring venti coat for pictures
                            <p align="center">
-                          <img width="500" alt="1000006801" src="https://github.com/user-attachments/assets/313ab3ef-a0ac-40b5-90ec-b4748ee08d91" />
-                           <div align="center">
-  <details>
-<summary>🍃🪷</summary>
-          <p align="center">
-DOCUMENTATION : DISCIPLINE AND CONSITENCY 
-                    <p align="center">
- Workout : Mon - fri ( Pilates 1h-30m ) , Sat ( Cardio GYM treadmill ) , Sunday ( Rest / Homework ) 
-                               <p align="center">
-Eating : Protein in the morning ( eggs or bread sour dough or both ) , Lunch ( Full meal ) , Night ( Less Rice but a Protein meal )   
-                             <p align="center"> 
-                                          <p align="center">
-                                 Notes : Always drink water(warm) ,  Fiberpacks everynight , Probiotics and prebiotics foods ( Banana ,  Nestle yogurt i always buy them in lunch or recess and kimchi ), lessen portion when eating snacks/sugar do not go overboard i only take once a day or once a week depends on my mood and cravings 
-                                                       <p align="center">
-                  1 week : my body feels more of adapting on the routine it burns and hurts alot but i felt my whole body less bloated i lessen 1 kg due to sweat and water out of my body
-                                                                  <p align="center">
-                                                                          2 Week : I lost another 1kg which is the goal every week since our body takes time to adapt i actually went to the gym this time to do cardio i felt very energized 
-                                                                                 <p align="center">
-                                                                                         3 Week: Okay so I did not workout this week because I got into a bad flu but I did work out right now since it was Saturday so I lost another 1kg 🥹
-                                                                                          <p align="center">
-                                                                                                  4 Week: im seeing the changes in my body heh i lost another 1kg
-                                                                                                  <align="center">
-   5 week: My mom bought me a manual treadmill so I would have to go to the gym I'm so happy I worked this Saturday and did my workout in the afternoon my body hurts tho                                         <p align="center">
-6 week : I didn't get to workout more but I did in 30mins I don't know if I lose another kg                                  <p align="center">
-        7 week : I found out that cardio doesn't really work for me when it lose weight it's more for pilates I lose another kg in that
-         </details>           
+                          <img width="500" alt="1000006801" src="https://github.com/user-attachments/assets/313ab3ef-a0ac-40b5-90ec-b4748ee08d91" />        
           <p align="center">
                           Venthia Anniversary 11 / 06 / 26
                   <p align="center">
