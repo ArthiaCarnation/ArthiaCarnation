@@ -63,7 +63,8 @@ Eating : Protein in the morning ( eggs or bread sour dough or both ) , Lunch ( F
                                                                                                   4 Week: im seeing the changes in my body heh i lost another 1kg
                                                                                                   <align="center">
    5 week: My mom bought me a manual treadmill so I would have to go to the gym I'm so happy I worked this Saturday and did my workout in the afternoon my body hurts tho                                         <p align="center">
-6 week : I didn't get to workout more but I did in 30mins I don't know if I lose another kg                                  
+6 week : I didn't get to workout more but I did in 30mins I don't know if I lose another kg                                  <p align="center">
+        7 week : I found out that cardio doesn't really work for me when it lose weight it's more for pilates I lose another kg in that
          </details>           
           <p align="center">
                           Venthia Anniversary 11 / 06 / 26
