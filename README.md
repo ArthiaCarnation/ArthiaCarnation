@@ -11,9 +11,9 @@
                           <img width="100" alt="1000008073" src="https://github.com/user-attachments/assets/0ebea9da-48c2-4764-910b-5b72369c5a48" />
 <img width="95" alt="1000008074" src="https://github.com/user-attachments/assets/f0f2f291-3aac-4d25-94fb-9fa505e553d9" />    
                           <p align="center">
-                                  Main Song
+                                  Main Song's 
                              <p align="center">
-                                     Queen & Poet — John Michael Howell
+                                     Queen & Poet ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One — John Michael Howell
                           <p align="center">
                                    <div align="center">
                     <details>
