@@ -13,7 +13,7 @@
                           <p align="center">
                                   Main Song's 
                              <p align="center">
-                                     Queen & Poet ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One — John Michael Howell
+                                     Queen & Poet ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell
                           <p align="center">
                                    <div align="center">
                     <details>
