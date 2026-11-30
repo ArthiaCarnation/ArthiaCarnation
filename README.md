@@ -24,8 +24,7 @@
 <img width="700" alt="1000008095" src="https://github.com/user-attachments/assets/8bf5dbfb-602e-4d12-854e-792941a3c00f" />
                   <img width="700" alt="1000008099" src="https://github.com/user-attachments/assets/0f7691d5-6dab-4292-a322-3934068f9a83" />
 <img width="700" alt="1000008094" src="https://github.com/user-attachments/assets/e7ad8115-42bd-4fe0-a723-9b2fb9d0d16c" />
-                                  <img width="600" alt="Messenger_creation_A478D3CC-43F3-4A6A-927F-BB23700B58F7" src="https://github.com/user-attachments/assets/46d531a9-f4f9-4819-bdf5-59187b22c415" />
-   </details>   
+                                  <img width="600" alt="Messenger_creation_A478D3CC-43F3-4A6A-927F-BB23700B58F7" src="https://github.com/user-attachments/assets/46d531a9-f4f9-4819-bdf5-59187b22c415" />   
                           <p align="center">
               <img width="717" height="582" alt="Screenshot_20261130_142625_Gallery" src="https://github.com/user-attachments/assets/1d8c46db-bb41-45eb-9756-02df35271ee5" /> 
                           <p align="center">
@@ -40,6 +39,7 @@
                                 <a href="https://github.com/3verLove" target="[M]"<strong> 3verLove</strong></a> Rex i have been friends with you for four years even like were busy all the time never expect you to come back and gift this to me undecided randomly and a late birthday gift you asked me how much was the prop for arthia cosplay and i thought you were talking about arthia sword arthia sword is only a extra prop for my cosplay and then when i came back after an hour you genuinely surpised me with this.. i cried to my sister that you sent me that much money and the way arthia whole floral outfit cost about 1k? you thought of the extra but you made the whole outfit for me. you made my whole month i always have been cherishing you and that will never stop you are the first person who physically gifted me actual money to support my cosplay?? ill never let you down rex and the others who are supporting me in this cosplay journey i love you as my sister thank you so much again you are the sweetest and im one of the people whos so lucky to have this moment with you<333
                         <p align="center">
                                 <img width="600" alt="L0F_zqLA" src="https://github.com/user-attachments/assets/6ee4744d-af21-4ac8-969a-27f2e54f6b64" />
+                                </details>
                   <p align="center"> 
                           Gifted By Miko — Art by Akiesha  " The loveliest blossom " 
                           <p align="center">
