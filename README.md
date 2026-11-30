@@ -9,7 +9,7 @@
   <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312ms4jxtdqzufcqz77w3zj72dn4&cover_image=true&theme=natemoo-re&show_offline=false&background_color=e665b0&interchange=false&profanity=false&hide_remaster=false&bar_color=ff99df&bar_color_cover=true" ![spotify-github-profile]> 
                   <p align="center">
                           <img width="100" alt="1000008073" src="https://github.com/user-attachments/assets/0ebea9da-48c2-4764-910b-5b72369c5a48" />
-<img width="95" alt="1000008074" src="https://github.com/user-attachments/assets/f0f2f291-3aac-4d25-94fb-9fa505e553d9" />
+<img width="95" alt="1000008074" src="https://github.com/user-attachments/assets/f0f2f291-3aac-4d25-94fb-9fa505e553d9" />    
                           <p align="center">
                                    <div align="center">
                     <details>
@@ -23,7 +23,7 @@
                                   <img width="600" alt="Messenger_creation_A478D3CC-43F3-4A6A-927F-BB23700B58F7" src="https://github.com/user-attachments/assets/46d531a9-f4f9-4819-bdf5-59187b22c415" />
    </details>   
                           <p align="center">
-                                  ALMOSTTTTT DEC 6 IS SO CLOSE AND THE DRESS ARRIVES TOMORROW
+              <img width="717" height="582" alt="Screenshot_20261130_142625_Gallery" src="https://github.com/user-attachments/assets/1d8c46db-bb41-45eb-9756-02df35271ee5" /> 
                           <p align="center">
                                   <img width="600" alt="1000008079" src="https://github.com/user-attachments/assets/f6789fa0-4b5c-46f2-addc-da083f2157f7" />
                   <p align="center">
