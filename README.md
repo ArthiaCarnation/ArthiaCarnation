@@ -15,7 +15,7 @@
                              <p align="center">
                                      Queen & Poet ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell
                                      <p align="center">
-                                             I LOVE QUEENX SM IT REMINDS ME OF VENTHIA I CANT WAIT FOR S2 I WAS SO HYPER OF THEM🥺 my ultimate ship kin relationship of venthia
+                                             I LOVE QUEENX SM IT REMINDS ME OF VENTHIA I CANT WAIT FOR S2 I WAS SO HYPER OF THEM🥺 my ultimate ship kin relationship of venthia + with Minnie x Mickey
                                              <p align="center">
                                                      <img width="500" alt="1000008156" src="https://github.com/user-attachments/assets/5b4a11f5-3802-4e44-97c2-47ba97926a0d" />
 <img width="500" alt="1000008153" src="https://github.com/user-attachments/assets/9c38002d-706d-450a-aed6-ef8fcb1aba2d" />
