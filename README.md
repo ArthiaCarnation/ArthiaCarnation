@@ -21,8 +21,8 @@
                                      <p align="center">
                                              <img width="300" alt="1000008158" src="https://github.com/user-attachments/assets/a0e98c3b-970a-4596-a574-d100b3fb583f" />
                                      <p align="center">
-                                             I LOVE QUEENX SM IT REMINDS ME OF VENTHIA I CANT WAIT FOR S2 I WAS SO HYPER OF THEM🥺 one of my ultimate ship kin relationship of venthia + with Minnie x Mickey / Elsa x Jack / Rose x Greg / Hiccup x Astrid
-                                             <p align="center">
+                                             I LOVE QUEENX SM IT REMINDS ME OF VENTHIA I CANT WAIT FOR S2 I WAS SO HYPER OF THEM🥺 one of my ultimate ship kin relationship of venthia + with Minnie x Mickey / Elsa x Jack / Rose x Greg / Hiccup x Astrid / Peter x Mary Jane / Miles x Gwen / Feiren x Himmel / Calhoun x Felix / Armin x Annie and Jasmin x Aladdin
+                                             <p align="center"> 
                                                      <img width="500" alt="1000008156" src="https://github.com/user-attachments/assets/5b4a11f5-3802-4e44-97c2-47ba97926a0d" />
 <img width="500" alt="1000008153" src="https://github.com/user-attachments/assets/9c38002d-706d-450a-aed6-ef8fcb1aba2d" />
                           <p align="center">
