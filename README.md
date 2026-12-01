@@ -2,7 +2,7 @@
 <p align="center"> 
 3000 / 5000
 <p align="center"> 
-        <a href="https://rentry.co/ArthiaValdren" target="[M]"<strong> 𝗔𝗥𝗧𝗛𝗜𝗔 </strong></a>  ノ   <a href="https://rentry.co/ourpromiselore" target="[M]"<strong> 𝗟𝗢𝗥𝗘 </strong></a>  ノ
+        <a href="" target="[M]"<strong> 𝗔𝗥𝗧𝗛𝗜𝗔 </strong></a>  ノ   <a href="" target="[M]"<strong> 𝗟𝗢𝗥𝗘 </strong></a>  ノ
  <a href="https://drive.google.com/drive/folders/1NZzrNNeBVdOyZfIBEYXZQ12AEawxclCP" target="[M]"<strong> 𝗔𝗥𝗧 𝗖𝗢𝗟𝗟𝗘𝗖𝗧𝗜𝗢𝗡 </strong></a>   ノ  <a href="https://primacyarthia.atabook.org/" target="[M]"<strong> 𝗔𝗧𝗔 </strong></a>  <p align="center">
       <a href="https://www.tiktok.com/@arthiaspromise" target="[M]" <strong> 𝗧𝗜𝗞𝗧𝗢𝗞 </strong></a> ノ <a href="https://www.facebook.com/arthiapromise" target="[M]"<strong> 𝗙𝗔𝗖𝗘𝗕𝗢𝗢𝗞 </strong></a> ノ <a href="https://drive.google.com/drive/folders/1BbPtFN4f-3wiq_AaSDgJzmIRz5gnqE-T" target="[M]"<strong> 𝗧𝗢𝗠𝗢𝗗𝗔𝗖𝗛𝗜 </strong></a>  
           <p align="center">
@@ -14,6 +14,10 @@
                                   Main Song's 
                              <p align="center">
                                      Queen & Poet ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell
+                                     <p align="center">
+                                             I just knew about this whole drama and omfg I'm so glad that I'm not that attached to my rentry 😭 I'll move everything to document by December + Pictures spread awareness of this 
+                                     <p align="center">
+                                             <img width="600" alt="1000008161" src="https://github.com/user-attachments/assets/fd69acb9-7271-49d0-b23d-71f039e933c2" />
                                      <p align="center">
                                              <img width="300" alt="1000008158" src="https://github.com/user-attachments/assets/a0e98c3b-970a-4596-a574-d100b3fb583f" />
                                      <p align="center">
