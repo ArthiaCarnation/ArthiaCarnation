@@ -17,6 +17,11 @@
                                      <p align="center">
 <video src="https://github.com/user-attachments/assets/9ec04992-c2c7-4f24-a359-b8646db877b7">
                                      <p align="center">
+                                             <img width="300' alt="1000008193" src="https://github.com/user-attachments/assets/16731e2a-9e9d-4c74-b499-c03ddf2d30f6" />
+                                             <p align="center">
+                                                     <img width="300" alt="1000008201" src="https://github.com/user-attachments/assets/41057604-4911-46ca-8834-37b38dd14db7" />
+<p align="center">
+                                                     <p align="center">
                                              I just knew about this whole drama and omfg I'm so glad that I'm not that attached to my rentry 😭 I'll move everything to document by late December + Pictures spread awareness of this stop using it creating and making will earn them money so it doesn't matter if you separate the creator from its art
                                      <p align="center">
                                              <img width="600" alt="1000008161" src="https://github.com/user-attachments/assets/fd69acb9-7271-49d0-b23d-71f039e933c2" />
@@ -32,9 +37,6 @@
                     <details>
            <summary>🍃🪷</summary>
           <p align="center">
-        now we wait 
-                  <p align="center">
-                          <img width="700" alt="1000008150" src="https://github.com/user-attachments/assets/1f1766fb-befa-48e5-9ab6-035b3f685eb7" />
                           <p align="center">
               <img width="717" height="582" alt="Screenshot_20261130_142625_Gallery" src="https://github.com/user-attachments/assets/1d8c46db-bb41-45eb-9756-02df35271ee5" /> 
                           <p align="center">
