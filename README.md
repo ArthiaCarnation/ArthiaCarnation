@@ -15,6 +15,8 @@
                              <p align="center">
                                      Queen & Poet ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell
                                      <p align="center">
+<video src="https://github.com/user-attachments/assets/9ec04992-c2c7-4f24-a359-b8646db877b7">
+                                     <p align="center">
                                              I just knew about this whole drama and omfg I'm so glad that I'm not that attached to my rentry 😭 I'll move everything to document by late December + Pictures spread awareness of this stop using it creating and making will earn them money so it doesn't matter if you separate the creator from its art
                                      <p align="center">
                                              <img width="600" alt="1000008161" src="https://github.com/user-attachments/assets/fd69acb9-7271-49d0-b23d-71f039e933c2" />
