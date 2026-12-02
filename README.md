@@ -17,7 +17,7 @@
                                      <p align="center">
 <video src="https://github.com/user-attachments/assets/9ec04992-c2c7-4f24-a359-b8646db877b7">
         <p align="center"> 
-                My headcanon idea : Venti was genuinely surprised when arthia listen to rock music, She always liked rock music and he only knew during their mirage. He jokely asked if he should start making rock pop
+                My headcanon idea : Venti was genuinely surprised when arthia listen to rock music, She always liked rock music and he only knew during their mirage. He jokely asked if he should start making rock pop Now he knows where the loud and Hard music that Seven put 24/7 inherited from 
                                      <p align="center">
                                              <img width="300' alt="1000008193" src="https://github.com/user-attachments/assets/16731e2a-9e9d-4c74-b499-c03ddf2d30f6" />
                                              <p align="center">
