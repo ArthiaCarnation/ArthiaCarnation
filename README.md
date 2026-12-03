@@ -18,11 +18,7 @@
 <video src="https://github.com/user-attachments/assets/9ec04992-c2c7-4f24-a359-b8646db877b7">
         <p align="center"> 
               1 headcanon (Mordern AU) : Venti was genuinely surprised when arthia listen to rock music, She always liked rock music and he only knew during their marriage. He jokely asked if he should start making rock pop Now he knows where the loud and Hard music that Seven put 24/7 inherited from 
-                  <p align="center">
-          2 Headcanon (Mordern Au) : its bad for me to say that Arthia does flavored vape........but its one of her flaws and caused of depression on being perfectionist. Before She had children during her College and Lawyer uprising to Judge she vape's quietly and secretive whenever she stress, Venti did helped her overcome it 
-                             <p align="center">
-3 Headcanon (Mordern Au) : Arthia can be egotistic sometimes again its one of her flaws, during her childhood she lacks respect towards older people who disrespected her causing her to grow up on constantly proving herself with logicalities especially with debates and answers ( She was told by her own father Ardeveus about the dark history of his father abuse and encourage her stand up even at a young age so she took it literally ) okay so now we know where Seven all bad traits came from 
-                                     <p align="center">
+                                 <p align="center">
                                              <img width="300' alt="1000008193" src="https://github.com/user-attachments/assets/16731e2a-9e9d-4c74-b499-c03ddf2d30f6" />
                                              <p align="center">
                                                      <img width="300" alt="1000008201" src="https://github.com/user-attachments/assets/41057604-4911-46ca-8834-37b38dd14db7" />
