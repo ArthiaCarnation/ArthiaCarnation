@@ -157,8 +157,6 @@ Venti’s grin grew quiet but sincere She’d seen right through him
               <p align="center">
       <img width="800" alt="1000001346" src="https://github.com/user-attachments/assets/3e17f874-6a82-4c64-9a2c-32b618109139" />
                        <p align="center">
-                     <img width="176" alt="pony-town-Bard&#39;s Goddess 💮💍 CHECK GH-sit-blinking-toy365-4x" src="https://github.com/user-attachments/assets/e7ee5f47-a26d-45f7-af9c-c7c11afc78ea" /> <img width="176" alt="pony-town-me and my woman Arthia  DNC-lie-blinking-toy362-4x" src="https://github.com/user-attachments/assets/5d16db3d-4293-482d-bee4-59c8d11dedc7" />
-                       <p align="center">
                      ART BY @TOSHIUII ON TIKTOK !!
           <p align="center">
           ────
@@ -175,8 +173,8 @@ Venti’s grin grew quiet but sincere She’d seen right through him
 <img width="360" src="https://github.com/user-attachments/assets/90b2e27c-bce5-4b14-abe1-62fcfa5f4713" alt=![tumblr_e094526814a51d4eafcdb9d060fe8f78_10f5a22b_640]>
 <img width="370" src="https://github.com/user-attachments/assets/d103ec07-d782-47da-b1b6-e6436b450669" alt=![nameless-bard]> 
                        <p align="center">
-         <img width="200" src="https://github.com/user-attachments/assets/f2d83299-a62b-4c1c-bdb9-b1c96452e1e2" alt=![pony-town-NamelessBard Lover INT !! 🎸🌺-sit-blinking-padded-toy365-4x]>
-<img width="185" src="https://github.com/user-attachments/assets/cd6caf44-ff9d-425b-9345-19e5d89fb11c" alt=![pony-town-NamelessBard x Viviana 🎸🌺-sit-blinking-padded-4x]>
+                               <img width="150" src="https://github.com/user-attachments/assets/cd6caf44-ff9d-425b-9345-19e5d89fb11c" alt=![pony-town-NamelessBard x Viviana 🎸🌺-sit-blinking-padded-4x]>
+       <img width="150" alt="pony-town-My Heaven! (NamelessBard) 💌🏹-sit-blinking-toy476-4x" src="https://github.com/user-attachments/assets/359d6f7e-9d70-4ed6-9f99-b0c380345122" />
   <p align="center">
 ────꒰ა ♡ ໒꒱────
   <p align="center">
