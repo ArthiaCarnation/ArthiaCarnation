@@ -31,8 +31,7 @@
 <img width="160" alt="disney-pixar-toy-story-4" src="https://github.com/user-attachments/assets/2c73657f-9752-408e-9680-f0cc43959b4e" /> 
  <img width="163" alt="spiderman-2099-miguel-o&#39;hara" src="https://github.com/user-attachments/assets/0766d368-eb9b-4c88-9d50-1587cc64193c" />
 <img width="163" alt="saihito-scarlet" src="https://github.com/user-attachments/assets/05792060-0c27-4c81-a533-a3bb1d04ff41" />
-
-                                                           <div align="center">
+<div align="center">
                     <details>
            <summary>🍃🪷</summary>
                                                 <p align="center">
