@@ -174,7 +174,7 @@ Venti’s grin grew quiet but sincere She’d seen right through him
 <img width="370" src="https://github.com/user-attachments/assets/d103ec07-d782-47da-b1b6-e6436b450669" alt=![nameless-bard]> 
                        <p align="center">
        <img width="130" alt="pony-town-My Heaven! (NamelessBard) 💌🏹-sit-blinking-toy476-4x" src="https://github.com/user-attachments/assets/359d6f7e-9d70-4ed6-9f99-b0c380345122" />
-                                <img width="150" src="https://github.com/user-attachments/assets/cd6caf44-ff9d-425b-9345-19e5d89fb11c" alt=![pony-town-NamelessBard x Viviana 🎸🌺-sit-blinking-padded-4x]>
+        <img width="130" alt="pony-town-My Dove! (Viviana) 🎸🌺-sit-blinking-4x" src="https://github.com/user-attachments/assets/e5aacc36-1fc2-440b-a677-03e5f79dd85a" />
   <p align="center">
 ────꒰ა ♡ ໒꒱────
   <p align="center">
