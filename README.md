@@ -20,6 +20,8 @@
  <img width="120" alt="hiccup" src="https://github.com/user-attachments/assets/634d4432-3fea-4551-bbde-d59a842e67bf" /> 
 <img width="132" alt="fs3KRn" src="https://github.com/user-attachments/assets/cd270dd6-1399-48fd-bc0e-3591877af0f0" /> 
 <img width="132" alt="disney-movies" src="https://github.com/user-attachments/assets/6d6b9e9b-1e1f-4a27-a490-6e404a5a53a0" /> 
+  <img width="132" alt="princess-peach-mario" src="https://github.com/user-attachments/assets/d8aa4648-605b-4f33-9756-77acc6815498" />
+<img width="132" alt="Screenshot 2026-12-05 035845" src="https://github.com/user-attachments/assets/4e1a526e-22b8-4708-bbaa-942adf12bdd6" />
 <img width="160" alt="elsa-jack-frost" src="https://github.com/user-attachments/assets/bd31c1b3-66f6-468f-9874-9b8cf12d0d12" /> 
 <img width="160" alt="proposal-himmel" src="https://github.com/user-attachments/assets/07786172-24b1-4efc-a035-729175df9b5a" />
 <img width="160" alt="vRjnId" src="https://github.com/user-attachments/assets/3edac9e9-f8a0-4728-9844-fa18eba728f5" /> 
@@ -28,6 +30,8 @@
 <img width="160" alt="aot-armin" src="https://github.com/user-attachments/assets/2c746559-3d60-4726-b23e-bb5f332bfd78" />
 <img width="160" alt="disney-pixar-toy-story-4" src="https://github.com/user-attachments/assets/2c73657f-9752-408e-9680-f0cc43959b4e" /> 
  <img width="163" alt="spiderman-2099-miguel-o&#39;hara" src="https://github.com/user-attachments/assets/0766d368-eb9b-4c88-9d50-1587cc64193c" />
+<img width="163" alt="saihito-scarlet" src="https://github.com/user-attachments/assets/05792060-0c27-4c81-a533-a3bb1d04ff41" />
+
                                                            <div align="center">
                     <details>
            <summary>🍃🪷</summary>
