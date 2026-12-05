@@ -165,7 +165,7 @@ Venti’s grin grew quiet but sincere She’d seen right through him
                  <p align="center">
   ART BY SERENDIPITY
          <p align="center">
-                 <img width="500" alt="1000002352" src="https://github.com/user-attachments/assets/8e130acf-bdb7-4d17-a71f-bd9308741697" />
+                 <img width="400" alt="1000002352" src="https://github.com/user-attachments/assets/8e130acf-bdb7-4d17-a71f-bd9308741697" />
         <p align="center">
                 <img width="300" alt="1000004754" src="https://github.com/user-attachments/assets/5918f67b-d16e-4ef0-881d-ff3216b73fc5" />
  <img width="300" alt="1000003505" src="https://github.com/user-attachments/assets/e4256ffb-3a53-4731-add6-bdbce6d55f37" />
@@ -173,7 +173,7 @@ Venti’s grin grew quiet but sincere She’d seen right through him
 <img width="360" src="https://github.com/user-attachments/assets/90b2e27c-bce5-4b14-abe1-62fcfa5f4713" alt=![tumblr_e094526814a51d4eafcdb9d060fe8f78_10f5a22b_640]>
 <img width="370" src="https://github.com/user-attachments/assets/d103ec07-d782-47da-b1b6-e6436b450669" alt=![nameless-bard]> 
                        <p align="center">
-       <img width="100" alt="pony-town-My Heaven! (NamelessBard) 💌🏹-sit-blinking-toy476-4x" src="https://github.com/user-attachments/assets/359d6f7e-9d70-4ed6-9f99-b0c380345122" />
+       <img width="130" alt="pony-town-My Heaven! (NamelessBard) 💌🏹-sit-blinking-toy476-4x" src="https://github.com/user-attachments/assets/359d6f7e-9d70-4ed6-9f99-b0c380345122" />
                                 <img width="150" src="https://github.com/user-attachments/assets/cd6caf44-ff9d-425b-9345-19e5d89fb11c" alt=![pony-town-NamelessBard x Viviana 🎸🌺-sit-blinking-padded-4x]>
   <p align="center">
 ────꒰ა ♡ ໒꒱────
