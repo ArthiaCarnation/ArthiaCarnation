@@ -16,8 +16,8 @@
                                      Queen & Poet ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell
                                      <p align="center">
 <img width="100" alt="download" src="https://github.com/user-attachments/assets/a264fc8b-6f42-44e7-8577-2f9b2579ba54" />
-<img width="100" alt="514b06eb6ab3e674ee9684383dcb6e14" src="https://github.com/user-attachments/assets/f8f93f6e-9e8a-4d36-9507-dcfb585fe66e" />
- <img width="100" alt="hiccup" src="https://github.com/user-attachments/assets/634d4432-3fea-4551-bbde-d59a842e67bf" />
+<img width="103" alt="514b06eb6ab3e674ee9684383dcb6e14" src="https://github.com/user-attachments/assets/f8f93f6e-9e8a-4d36-9507-dcfb585fe66e" />
+ <img width="120" alt="hiccup" src="https://github.com/user-attachments/assets/634d4432-3fea-4551-bbde-d59a842e67bf" />
 <img width="130" alt="fs3KRn" src="https://github.com/user-attachments/assets/cd270dd6-1399-48fd-bc0e-3591877af0f0" />
 <img width="130" alt="disney-movies" src="https://github.com/user-attachments/assets/6d6b9e9b-1e1f-4a27-a490-6e404a5a53a0" />
 <img width="130" alt="elsa-jack-frost" src="https://github.com/user-attachments/assets/bd31c1b3-66f6-468f-9874-9b8cf12d0d12" />
