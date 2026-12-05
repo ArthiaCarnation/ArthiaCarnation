@@ -17,10 +17,11 @@
                                      <p align="center">
 <img width="99" alt="download" src="https://github.com/user-attachments/assets/a264fc8b-6f42-44e7-8577-2f9b2579ba54" /> 
 <img width="100" alt="514b06eb6ab3e674ee9684383dcb6e14" src="https://github.com/user-attachments/assets/f8f93f6e-9e8a-4d36-9507-dcfb585fe66e" /> 
-<img width="97" alt="Screenshot 2026-12-05 035845" src="https://github.com/user-attachments/assets/4e1a526e-22b8-4708-bbaa-942adf12bdd6" />
+<img width="97" alt="730613675-4e1a526e-22b8-4708-bbaa-942adf12bdd6" src="https://github.com/user-attachments/assets/04fa94ec-fe9b-4132-a005-256994ad9269" />
  <img width="120" alt="hiccup" src="https://github.com/user-attachments/assets/634d4432-3fea-4551-bbde-d59a842e67bf" /> 
  <img width="105" alt="princess-peach-mario" src="https://github.com/user-attachments/assets/d8aa4648-605b-4f33-9756-77acc6815498" />
 <img width="132" alt="fs3KRn" src="https://github.com/user-attachments/assets/cd270dd6-1399-48fd-bc0e-3591877af0f0" /> 
+          <img width="132" alt="jessie-pokemon-james-pokemon" src="https://github.com/user-attachments/assets/3f9c8c92-94c6-450e-9196-924c660e3f16" />               
 <img width="132" alt="disney-movies" src="https://github.com/user-attachments/assets/6d6b9e9b-1e1f-4a27-a490-6e404a5a53a0" /> 
 <img width="160" alt="elsa-jack-frost" src="https://github.com/user-attachments/assets/bd31c1b3-66f6-468f-9874-9b8cf12d0d12" /> 
 <img width="160" alt="proposal-himmel" src="https://github.com/user-attachments/assets/07786172-24b1-4efc-a035-729175df9b5a" />
@@ -30,8 +31,7 @@
 <img width="160" alt="aot-armin" src="https://github.com/user-attachments/assets/2c746559-3d60-4726-b23e-bb5f332bfd78" />
 <img width="160" alt="disney-pixar-toy-story-4" src="https://github.com/user-attachments/assets/2c73657f-9752-408e-9680-f0cc43959b4e" /> 
  <img width="163" alt="spiderman-2099-miguel-o&#39;hara" src="https://github.com/user-attachments/assets/0766d368-eb9b-4c88-9d50-1587cc64193c" />
-<img width="163" alt="scarlet-scarlet-el-vandimion" src="https://github.com/user-attachments/assets/3cb817d9-58d3-4d5d-86d2-c9d55cc56972" />
- <img width="160"alt="team-rocket-teamrocket" src="https://github.com/user-attachments/assets/3f9d3322-2d66-4e50-9001-ebe2765036e5" />
+<img width="160" alt="scarlet-scarlet-el-vandimion" src="https://github.com/user-attachments/assets/3cb817d9-58d3-4d5d-86d2-c9d55cc56972" />
 <img width="160" alt="okarun-momo" src="https://github.com/user-attachments/assets/96d01430-6b67-42d3-abe5-00a944c0aca0" />
     <div align="center">
                     <details>
