@@ -31,8 +31,8 @@
 <img width="160" alt="aot-armin" src="https://github.com/user-attachments/assets/2c746559-3d60-4726-b23e-bb5f332bfd78" />
 <img width="160" alt="disney-pixar-toy-story-4" src="https://github.com/user-attachments/assets/2c73657f-9752-408e-9680-f0cc43959b4e" /> 
  <img width="163" alt="spiderman-2099-miguel-o&#39;hara" src="https://github.com/user-attachments/assets/0766d368-eb9b-4c88-9d50-1587cc64193c" />
-<img width="160" alt="scarlet-scarlet-el-vandimion" src="https://github.com/user-attachments/assets/3cb817d9-58d3-4d5d-86d2-c9d55cc56972" />
-<img width="160" alt="okarun-momo" src="https://github.com/user-attachments/assets/96d01430-6b67-42d3-abe5-00a944c0aca0" />
+<img width="178" alt="scarlet-scarlet-el-vandimion" src="https://github.com/user-attachments/assets/3cb817d9-58d3-4d5d-86d2-c9d55cc56972" />
+<img width="178" alt="okarun-momo" src="https://github.com/user-attachments/assets/96d01430-6b67-42d3-abe5-00a944c0aca0" />
     <div align="center">
                     <details>
            <summary>🍃🪷</summary>
