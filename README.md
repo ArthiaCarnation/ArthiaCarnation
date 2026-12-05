@@ -15,18 +15,18 @@
                              <p align="center">
                                      Queen & Poet ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell
                                      <p align="center">
-<img width="100" alt="download" src="https://github.com/user-attachments/assets/a264fc8b-6f42-44e7-8577-2f9b2579ba54" />
-<img width="100" alt="514b06eb6ab3e674ee9684383dcb6e14" src="https://github.com/user-attachments/assets/f8f93f6e-9e8a-4d36-9507-dcfb585fe66e" />
- <img width="120" alt="hiccup" src="https://github.com/user-attachments/assets/634d4432-3fea-4551-bbde-d59a842e67bf" />
-<img width="120" alt="fs3KRn" src="https://github.com/user-attachments/assets/cd270dd6-1399-48fd-bc0e-3591877af0f0" />
-<img width="120" alt="disney-movies" src="https://github.com/user-attachments/assets/6d6b9e9b-1e1f-4a27-a490-6e404a5a53a0" />
-<img width="130" alt="elsa-jack-frost" src="https://github.com/user-attachments/assets/bd31c1b3-66f6-468f-9874-9b8cf12d0d12" />
-<img width="130" alt="proposal-himmel" src="https://github.com/user-attachments/assets/07786172-24b1-4efc-a035-729175df9b5a" />
-<img width="130" alt="vRjnId" src="https://github.com/user-attachments/assets/3edac9e9-f8a0-4728-9844-fa18eba728f5" />
-<img width="130" alt="across-the-spider-verse-miles-morales" src="https://github.com/user-attachments/assets/6679406e-0170-4019-ae9f-d68e0eb1ea18" />
-<img width="130" alt="greg-beija-rose-steven-universe" src="https://github.com/user-attachments/assets/7bb6867e-e74f-432c-aeca-a74a43a54010" />
-<img width="130" alt="aot-armin" src="https://github.com/user-attachments/assets/2c746559-3d60-4726-b23e-bb5f332bfd78" />
-<img width="130" alt="disney-pixar-toy-story-4" src="https://github.com/user-attachments/assets/2c73657f-9752-408e-9680-f0cc43959b4e" />
+<img width="110" alt="download" src="https://github.com/user-attachments/assets/a264fc8b-6f42-44e7-8577-2f9b2579ba54" />
+<img width="110" alt="514b06eb6ab3e674ee9684383dcb6e14" src="https://github.com/user-attachments/assets/f8f93f6e-9e8a-4d36-9507-dcfb585fe66e" />
+ <img width="130" alt="hiccup" src="https://github.com/user-attachments/assets/634d4432-3fea-4551-bbde-d59a842e67bf" />
+<img width="130" alt="fs3KRn" src="https://github.com/user-attachments/assets/cd270dd6-1399-48fd-bc0e-3591877af0f0" />
+<img width="150" alt="disney-movies" src="https://github.com/user-attachments/assets/6d6b9e9b-1e1f-4a27-a490-6e404a5a53a0" />
+<img width="150" alt="elsa-jack-frost" src="https://github.com/user-attachments/assets/bd31c1b3-66f6-468f-9874-9b8cf12d0d12" />
+<img width="150" alt="proposal-himmel" src="https://github.com/user-attachments/assets/07786172-24b1-4efc-a035-729175df9b5a" />
+<img width="150" alt="vRjnId" src="https://github.com/user-attachments/assets/3edac9e9-f8a0-4728-9844-fa18eba728f5" />
+<img width="150" alt="across-the-spider-verse-miles-morales" src="https://github.com/user-attachments/assets/6679406e-0170-4019-ae9f-d68e0eb1ea18" />
+<img width="150" alt="greg-beija-rose-steven-universe" src="https://github.com/user-attachments/assets/7bb6867e-e74f-432c-aeca-a74a43a54010" />
+<img width="150" alt="aot-armin" src="https://github.com/user-attachments/assets/2c746559-3d60-4726-b23e-bb5f332bfd78" />
+<img width="150" alt="disney-pixar-toy-story-4" src="https://github.com/user-attachments/assets/2c73657f-9752-408e-9680-f0cc43959b4e" />
                                                 <p align="center">
 <video src="https://github.com/user-attachments/assets/9ec04992-c2c7-4f24-a359-b8646db877b7">
         <p align="center"> 
