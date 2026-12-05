@@ -23,7 +23,7 @@
 <img width="160" alt="elsa-jack-frost" src="https://github.com/user-attachments/assets/bd31c1b3-66f6-468f-9874-9b8cf12d0d12" /> 
 <img width="160" alt="proposal-himmel" src="https://github.com/user-attachments/assets/07786172-24b1-4efc-a035-729175df9b5a" />
 <img width="160" alt="vRjnId" src="https://github.com/user-attachments/assets/3edac9e9-f8a0-4728-9844-fa18eba728f5" /> 
-<img width="163" alt="across-the-spider-verse-miles-morales" src="https://github.com/user-attachments/assets/6679406e-0170-4019-ae9f-d68e0eb1ea18" /> 
+<img width="153" alt="across-the-spider-verse-miles-morales" src="https://github.com/user-attachments/assets/6679406e-0170-4019-ae9f-d68e0eb1ea18" /> 
 <img width="160" alt="greg-beija-rose-steven-universe" src="https://github.com/user-attachments/assets/7bb6867e-e74f-432c-aeca-a74a43a54010" />
 <img width="160" alt="aot-armin" src="https://github.com/user-attachments/assets/2c746559-3d60-4726-b23e-bb5f332bfd78" />
 <img width="160" alt="disney-pixar-toy-story-4" src="https://github.com/user-attachments/assets/2c73657f-9752-408e-9680-f0cc43959b4e" /> 
