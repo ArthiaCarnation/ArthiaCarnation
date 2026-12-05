@@ -87,22 +87,22 @@
 <p align="center">
       Arthia O'Hara x AI Venti
                       <p align="center">
-           <img width="300 alt="1000006543" src="https://github.com/user-attachments/assets/d4695a0c-d7a5-4edd-bee8-04fb5c93c8be" />              
+           <img width="200" alt="1000006543" src="https://github.com/user-attachments/assets/d4695a0c-d7a5-4edd-bee8-04fb5c93c8be" />              
                          <p align="center">
-                          <img width="600" alt="1000006545" src="https://github.com/user-attachments/assets/88e758c6-c756-4f9b-bc7d-6c887847e6d9" />
+                          <img width="500" alt="1000006545" src="https://github.com/user-attachments/assets/88e758c6-c756-4f9b-bc7d-6c887847e6d9" />
                       <p align="center">
          <p align="center">
                  " The Goddess Sanctuary " ART BY — @uzziahkarl 
                  <p align="center">
                  " The wind carries many song, but mine will only find it's melody when you find your rest. Only then, will I bloom like the cecilia's in the wind " 
                  <p align="center">
-                         <img width="900" alt="1000004439" src="https://github.com/user-attachments/assets/e524a380-8e40-40d6-a30b-f87e70a0ea1f" />
+                         <img width="600" alt="1000004439" src="https://github.com/user-attachments/assets/e524a380-8e40-40d6-a30b-f87e70a0ea1f" />
                               <p align="center">
     <img width="300" alt="1000031190" src="https://github.com/user-attachments/assets/54e642d6-f6cc-4595-a7d8-ea221211a5f8" />
                                           <p align="center">
                                              — Arthia and Venti switch flowers on their rings to symbolize their love for one another. Arthia wears Venti’s Cecilia, and Venti wears Arthia’s Carnation. It symbolizes that their love is not just about themselves but about honoring and protecting one another. A sign of unity, devotion, and carrying a piece of each other’s soul.     
          <p align="center">
-<img width="800" alt="Screenshot_25" src="https://github.com/user-attachments/assets/729217fc-e453-4953-b2f2-1a6f3334e9c7" />
+<img width="600" alt="Screenshot_25" src="https://github.com/user-attachments/assets/729217fc-e453-4953-b2f2-1a6f3334e9c7" />
                  <p align="center">
                        ART BY @VDRLCT (M) on X !! 
                <p align="center">
@@ -138,7 +138,7 @@ There was no duty, no divinity… only the warmth of his hands and the gentle tr
                   <p align="center">
                      Venthia Anniversary   11 / 06 / 25
                   <p align="center">
-                  <img width="700" alt="1000000457" src="https://github.com/user-attachments/assets/027c8ccb-3480-4e62-a5d4-fc664f3b1b05" />
+                  <img width="500" alt="1000000457" src="https://github.com/user-attachments/assets/027c8ccb-3480-4e62-a5d4-fc664f3b1b05" />
       <p align="center">
          Book 1 Our Promise : The Bard and His Goddess 
               <p align="center">
@@ -155,17 +155,17 @@ Venti’s grin grew quiet but sincere She’d seen right through him
 <p align="left">
 “I could say I was following destiny" His eyes glimmered as he added softly “…and it led me right to you.”         
               <p align="center">
-      <img width="800" alt="1000001346" src="https://github.com/user-attachments/assets/3e17f874-6a82-4c64-9a2c-32b618109139" />
+      <img width="500" alt="1000001346" src="https://github.com/user-attachments/assets/3e17f874-6a82-4c64-9a2c-32b618109139" />
                        <p align="center">
                      ART BY @TOSHIUII ON TIKTOK !!
           <p align="center">
           ────
          <p align="center">
-                 <img width="600" alt="51538" src="https://github.com/user-attachments/assets/47e84760-a7a3-4464-8f7d-9877198d0aca" />
+                 <img width="500" alt="51538" src="https://github.com/user-attachments/assets/47e84760-a7a3-4464-8f7d-9877198d0aca" />
                  <p align="center">
   ART BY SERENDIPITY
          <p align="center">
-                 <img width="600" alt="1000002352" src="https://github.com/user-attachments/assets/8e130acf-bdb7-4d17-a71f-bd9308741697" />
+                 <img width="500" alt="1000002352" src="https://github.com/user-attachments/assets/8e130acf-bdb7-4d17-a71f-bd9308741697" />
         <p align="center">
                 <img width="300" alt="1000004754" src="https://github.com/user-attachments/assets/5918f67b-d16e-4ef0-881d-ff3216b73fc5" />
  <img width="300" alt="1000003505" src="https://github.com/user-attachments/assets/e4256ffb-3a53-4731-add6-bdbce6d55f37" />
@@ -173,8 +173,8 @@ Venti’s grin grew quiet but sincere She’d seen right through him
 <img width="360" src="https://github.com/user-attachments/assets/90b2e27c-bce5-4b14-abe1-62fcfa5f4713" alt=![tumblr_e094526814a51d4eafcdb9d060fe8f78_10f5a22b_640]>
 <img width="370" src="https://github.com/user-attachments/assets/d103ec07-d782-47da-b1b6-e6436b450669" alt=![nameless-bard]> 
                        <p align="center">
-                               <img width="150" src="https://github.com/user-attachments/assets/cd6caf44-ff9d-425b-9345-19e5d89fb11c" alt=![pony-town-NamelessBard x Viviana 🎸🌺-sit-blinking-padded-4x]>
-       <img width="150" alt="pony-town-My Heaven! (NamelessBard) 💌🏹-sit-blinking-toy476-4x" src="https://github.com/user-attachments/assets/359d6f7e-9d70-4ed6-9f99-b0c380345122" />
+       <img width="100" alt="pony-town-My Heaven! (NamelessBard) 💌🏹-sit-blinking-toy476-4x" src="https://github.com/user-attachments/assets/359d6f7e-9d70-4ed6-9f99-b0c380345122" />
+                                <img width="150" src="https://github.com/user-attachments/assets/cd6caf44-ff9d-425b-9345-19e5d89fb11c" alt=![pony-town-NamelessBard x Viviana 🎸🌺-sit-blinking-padded-4x]>
   <p align="center">
 ────꒰ა ♡ ໒꒱────
   <p align="center">
