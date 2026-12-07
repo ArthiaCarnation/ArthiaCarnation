@@ -33,6 +33,13 @@
 <img width="160" alt="aot-armin" src="https://github.com/user-attachments/assets/2c746559-3d60-4726-b23e-bb5f332bfd78" />
 <img width="160" alt="disney-pixar-toy-story-4" src="https://github.com/user-attachments/assets/2c73657f-9752-408e-9680-f0cc43959b4e" /> 
  <img width="163" alt="spiderman-2099-miguel-o&#39;hara" src="https://github.com/user-attachments/assets/0766d368-eb9b-4c88-9d50-1587cc64193c" />
+                                                 <p align="center">
+                                                         <img width="409" height="61" alt="Screenshot_2026-12-06_090043" src="https://github.com/user-attachments/assets/e613c083-11e1-4175-b2b4-932e9451fe2a" />
+                                                 <p align="center">
+                                                         IMPORTANT !!! ( Please do not attack or harass anyone mentioned or i'll be reporting i simply want to reassure and warn people )
+ <p align="center">
+I want to address this problem I had last night, even though I don't want to bring up the past again. A random person suddenly whispered me about this I am not going to name them or reveal their pony, and I couldn't get a reply from them because they went offline before I saw it early. I am putting this up temporarily because two more people messaged me after that saying they noticed the same thing. I want to say that I don't care anymore if she has started taking inspiration from me again. That is her life and her own choice, and I am not responsible for her actions any longer. I forced myself to forgive her and let go of my anger because holding grudges only hurts, so I stopped carrying it. Please do not blame me if people start noticing the similarities I am not the one who brought it up in the first place. While I appreciate the people who let me know, it is no longer my place to tell her what is right or wrong.
+     <p align="center">
     <div align="center">
                     <details>
            <summary>🍃🪷</summary>
