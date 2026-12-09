@@ -47,28 +47,21 @@ I want to address this problem I had last night, even though I don't want to bri
                                                 <p align="center">
 <video src="https://github.com/user-attachments/assets/9ec04992-c2c7-4f24-a359-b8646db877b7">
         <p align="center"> 
-              1 headcanon (Mordern AU) : Venti was genuinely surprised when arthia listen to rock music, She always liked rock music and he only knew during their marriage. He jokely asked if he should start making rock pop Now he knows where the loud and Hard music that Seven put 24/7 inherited from                            
-<p align="center">
-                                                     <p align="center">
-                                             I just knew about this whole drama and omfg I'm so glad that I'm not that attached to my rentry 😭 I'll move everything to document by late December + Pictures spread awareness of this stop using it creating and making will earn them money so it doesn't matter if you separate the creator from its art
-                                                                 <p align="center">
-                                                                         <img width="164" height="173" alt="Screenshot 2026-12-08 050214" src="https://github.com/user-attachments/assets/4c3f7a66-31ab-40f5-b226-7250ef4f0f82" />
-                                     <p align="center">
-                                             <img width="600" alt="1000008161" src="https://github.com/user-attachments/assets/fd69acb9-7271-49d0-b23d-71f039e933c2" />
-                                     <p align="center">
-                                             <img width="300" alt="1000008158" src="https://github.com/user-attachments/assets/a0e98c3b-970a-4596-a574-d100b3fb583f" />
                           <p align="center">
-          <p align="center">
-                          <p align="center">
-              <img width="717" height="582" alt="Screenshot_20261130_142625_Gallery" src="https://github.com/user-attachments/assets/1d8c46db-bb41-45eb-9756-02df35271ee5" /> 
-                          <p align="center">
-                                  <img width="600" alt="1000008079" src="https://github.com/user-attachments/assets/f6789fa0-4b5c-46f2-addc-da083f2157f7" />
+                                  <img width="2245" height="3006" alt="1000008289" src="https://github.com/user-attachments/assets/5a011c62-79a8-4517-97a4-642dff027ea6" /><img width="2245" height="3006" alt="1000008290" src="https://github.com/user-attachments/assets/2983fcc1-09c5-4650-8bcf-f15cd334c97e" />
+<img width="2245" height="3006" alt="1000008292" src="https://github.com/user-attachments/assets/a39bf08c-1bcb-4072-8c49-885a5081d958" />
+<img width="2245" height="3006" alt="1000008293" src="https://github.com/user-attachments/assets/5decc7cf-30f2-4614-b988-2cc7da79fcab" />
+<img width="2245" height="3006" alt="1000008291" src="https://github.com/user-attachments/assets/8c077e41-3d22-4201-b854-88af6a5d5eb5" />
+<img width="2245" height="3006" alt="1000008295" src="https://github.com/user-attachments/assets/693162d9-4a92-4d58-8840-a4dfae74e715" />
+<img width="2245" height="3006" alt="1000008294" src="https://github.com/user-attachments/assets/6faafa4c-70bc-4b41-b2cd-216a05ef7d87" />
+<img width="2245" height="3006" alt="1000008296" src="https://github.com/user-attachments/assets/0436263b-bb71-442c-bf88-11f8ecdbaf1f" />
+<img width="2245" height="3006" alt="1000008297" src="https://github.com/user-attachments/assets/23c07584-866d-4b2b-88df-7892f76fe96d" />
                   <p align="center">
                           so cute
                   <p align="center">
-                          <img width="700" alt="1000008070" src="https://github.com/user-attachments/assets/2548baed-98b4-45ed-b4c9-28f7cdc4fd2e" />
+                          <img width="500" alt="1000008070" src="https://github.com/user-attachments/assets/2548baed-98b4-45ed-b4c9-28f7cdc4fd2e" />
                    <p align="center"> 
-                          <img width="700" alt="Screenshot 2026-11-27 081829" src="https://github.com/user-attachments/assets/d4d46658-aa7d-46e1-a2d5-e45533c819e7" />
+                          <img width="500" alt="Screenshot 2026-11-27 081829" src="https://github.com/user-attachments/assets/d4d46658-aa7d-46e1-a2d5-e45533c819e7" />
                             <p align="center">
                                 <a href="https://github.com/3verLove" target="[M]"<strong> 3verLove</strong></a> Rex i have been friends with you for four years even like were busy all the time never expect you to come back and gift this to me undecided randomly and a late birthday gift you asked me how much was the prop for arthia cosplay and i thought you were talking about arthia sword arthia sword is only a extra prop for my cosplay and then when i came back after an hour you genuinely surpised me with this.. i cried to my sister that you sent me that much money and the way arthia whole floral outfit cost about 1k? you thought of the extra but you made the whole outfit for me. you made my whole month i always have been cherishing you and that will never stop you are the first person who physically gifted me actual money to support my cosplay?? ill never let you down rex and the others who are supporting me in this cosplay journey i love you as my sister thank you so much again you are the sweetest and im one of the people whos so lucky to have this moment with you<333
                         <p align="center">
