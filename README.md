@@ -81,7 +81,7 @@ I want to address this problem I had last night, even though I don't want to bri
           <p align="center">
                           Venthia Anniversary 11 / 06 / 26
                   <p align="center">
-                          " Come , my goddess! Our four windborne have set the stage for us. " — Art by Xingzhu 
+                          " Come , my goddess! Our four windborne have set the stage for us. " — Art by Xingzhu / Svezda  
                   <p align="center">
                 <img width="3792" height="1779" alt="1000006596" src="https://github.com/user-attachments/assets/558b5b90-06af-442d-bc24-b21f9247a195" />
                           <p align="center">
