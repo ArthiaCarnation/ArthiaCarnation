@@ -45,7 +45,7 @@ I want to address this problem I had last night, even though I don't want to bri
                     <details>
            <summary>🍃🪷</summary>
                                                 <p align="center">
-<video src="https://github.com/user-attachments/assets/9ec04992-c2c7-4f24-a359-b8646db877b7">
+My rentry is down due to the website being problematic please do not support rentry unless you support pro-Israel / Zionist Do not excuse me with separating the art from the creator the creator themselves can gain money from ppl using it 
         <p align="center"> 
                           <p align="center">
                                   <img width="2245" height="3006" alt="1000008289" src="https://github.com/user-attachments/assets/5a011c62-79a8-4517-97a4-642dff027ea6" /><img width="2245" height="3006" alt="1000008290" src="https://github.com/user-attachments/assets/2983fcc1-09c5-4650-8bcf-f15cd334c97e" />
@@ -272,4 +272,4 @@ Venti’s grin grew quiet but sincere She’d seen right through him
  <video src=https://github.com/user-attachments/assets/dee438c9-bbf4-45eb-927c-741d7bb092e4>
         <p align="center">
                  <video src="https://github.com/user-attachments/assets/25c9d17a-34de-4bb9-b7b8-c33fd20ffbb8"> 
-
+<video src="https://github.com/user-attachments/assets/9ec04992-c2c7-4f24-a359-b8646db877b7">
