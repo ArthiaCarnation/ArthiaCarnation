@@ -104,7 +104,7 @@ She only drops by Teyvat once every 500 years and when she does she spends most 
          <p align="center">
 <img width="600" alt="Screenshot_25" src="https://github.com/user-attachments/assets/729217fc-e453-4953-b2f2-1a6f3334e9c7" />
                  <p align="center">
-                       ART BY @VDRLCT (M) on X !! 
+                       ART BY Xingzhu / Svezda !! 
                <p align="center">
                      Our Promise : Their Love and Devotion
                        <p align="center">
