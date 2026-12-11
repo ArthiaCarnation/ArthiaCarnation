@@ -9,7 +9,7 @@
   <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312ms4jxtdqzufcqz77w3zj72dn4&cover_image=true&theme=natemoo-re&show_offline=false&background_color=e665b0&interchange=false&profanity=false&hide_remaster=false&bar_color=ff99df&bar_color_cover=true" ![spotify-github-profile]> 
                   <p align="center">
                           <img width="100" alt="pony-town-Venti&#39;s Schneeflocke _ S-🎄-dance move 4-blinking-4x" src="https://github.com/user-attachments/assets/11c37b9d-6fa5-444d-9e8f-d07b2052ffff" />
-                          <img width="100" alt="pony-town-Arthia&#39;s Snezhinka _ S-🎄-dance move 3-blinking-4x" src="https://github.com/user-attachments/assets/144a52fc-d7bb-4bff-9396-9d64dadb070f" />
+                          <img width="98" alt="pony-town-Arthia&#39;s Snezhinka _ S-🎄-dance move 3-blinking-4x" src="https://github.com/user-attachments/assets/144a52fc-d7bb-4bff-9396-9d64dadb070f" />
                           <p align="center">
                                   Main Song's 
                              <p align="center">
