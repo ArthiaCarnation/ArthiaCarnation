@@ -42,7 +42,7 @@
                     <details>
            <summary>🍃🪷</summary>
                             <p align="center">
-                                    aren't you commission banned rn? your supposed to save up personal things. The personal things: 😭😭
+                                    aren't you commission banned rn? your supposed to save up personal things. The personal things: 😭😭 I CANT. I NEED TO STOP. I DELETED TIKTOK FOR THIS I'll be out for like a week until I fully recovered from all
                                     <p align="center">
                                             <img width="700" alt="1000008405" src="https://github.com/user-attachments/assets/f4d45d55-3f34-480b-a373-3290ea4cb409" />
                                     <p align="center">
