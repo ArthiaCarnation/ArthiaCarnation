@@ -1,5 +1,6 @@
 ![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=ArthiaCarnation&color=fdcddf&style=flat-square&label=OurPromise)
-<img width="50" src="https://github.com/user-attachments/assets/31a49874-7fce-4873-8e61-8fa1e7408672" alt=![1000923423]>
+<p align="center">
+<img width="50" src="https://github.com/user-attachments/assets/7912e46b-3214-4be5-8b2a-bb7b54045169" alt =![ezgif-7-f864e75b8b]>
 <p align="center"> 
 3500 / 3300
 <p align="center"> 
