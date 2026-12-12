@@ -1,4 +1,5 @@
 ![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=ArthiaCarnation&color=fdcddf&style=flat-square&label=OurPromise)
+<img width="50" src="https://github.com/user-attachments/assets/31a49874-7fce-4873-8e61-8fa1e7408672" alt=![1000923423]>
 <p align="center"> 
 3500 / 3300
 <p align="center"> 
@@ -184,12 +185,6 @@ Venti’s grin grew quiet but sincere She’d seen right through him
                  <p align="center">
            <video src="https://github.com/user-attachments/assets/617333fa-3d49-42ad-83df-2f71889d0e32">    
 ────꒰ ᧔ෆ᧓ ꒱────
-  <p align="center">
-ʚ 💍🌸 x 🍃🍎ɞ
-  <p align="center">
- 𝙒𝘢𝘳𝘳𝘪𝘰𝘳 ✗ 𝘽𝘢𝘳𝘥 │ 𝓐𝘳𝘵𝘩𝘪𝘢 ✗ 𝓥𝘦𝘯𝘵𝘪  ╭ 𝘉𝘢𝘳𝘣𝘢𝘵𝘰𝘴 ╯
-  <p align="center">
-𝙻𝚘𝚝𝚞𝚜𝚆𝚒𝚗𝚍 ノ 𝙰𝚙𝚙𝚕𝚎𝙱𝚕𝚘𝚜𝚜𝚘𝚖
          <p align="center">
                 <a href="https://open.spotify.com/playlist/5zwJNv1uIQBtxEjyAF0Pcv?si=DzjieVg3TPulUaWFgKTX3Q" target="[M]"<strong> 𝘝𝘌𝘕𝘛𝘏𝘐𝘈 </strong></a> 
               <p align="center">
