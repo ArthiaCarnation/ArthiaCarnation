@@ -13,6 +13,8 @@
                           <img width="100" alt="pony-town-Venti&#39;s Schneeflocke _ S-🎄-dance move 4-blinking-4x" src="https://github.com/user-attachments/assets/11c37b9d-6fa5-444d-9e8f-d07b2052ffff" />
                           <img width="97" alt="pony-town-Arthia&#39;s Snezhinka _ S-🎄-dance move 3-blinking-4x" src="https://github.com/user-attachments/assets/144a52fc-d7bb-4bff-9396-9d64dadb070f" />
                           <p align="center">
+                                  <img width="200" alt="1000008354" src="https://github.com/user-attachments/assets/9b7331df-f6a1-4ec2-a980-828e8de16c44" />
+                          <p align="center">
                                   Main Song's 
                              <p align="center">
                                      Queen & Poet ノ The Wind ノ Magic ノ Disney Movie ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell
