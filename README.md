@@ -41,6 +41,11 @@
     <div align="center">
                     <details>
            <summary>🍃🪷</summary>
+                            <p align="center">
+                                    aren't you commission banned rn? your supposed to save up personal things. The personal things: 😭😭
+                                    <p align="center">
+                                            <img width="700" alt="1000008405" src="https://github.com/user-attachments/assets/f4d45d55-3f34-480b-a373-3290ea4cb409" />
+                                    <p align="center">
                                                 <p align="center">
 My rentry is down due to the website being problematic please do not support rentry unless you support pro-Israel / Zionist Do not excuse me with separating the art from the creator the creator themselves can gain money from ppl using it 
                                                         <p align="center">
