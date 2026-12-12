@@ -46,17 +46,7 @@ Primeval is short for primordial. Yes  Arthia is an outlander of Teyvat. she ref
 She only drops by Teyvat once every 500 years and when she does she spends most of her time tagging along with Venti She'll even do random commissions just to pay off his tavern tabs since she doesn't mind him drinking it helps him unwind and stay happy. With their massive size difference (she has 9inch fingers and can literally palm his entire face btw HELPP), it's effortless for her to just scoop him up and take care of him When a fight actually starts her long dress disappears so she has full range of motion. she disguises her insane natural strength as just a heavy "physical-build Geo" setup so people just assume she hits like a truck because of Geo, not because she's a literal Primacy 😭 And instead of just throwing punches, she mostly fights with her legs. her kicks have massive reach and ridiculous power 300-800+ tons of force just imagine getting hit by a massive heavy truck that's how it feels 
                <p align="center">
                        ART BY ME DO NOT TRACE/INSPO/COPY know your own self worth
-        <p align="center"> 
-                          <p align="center">
-                                  <img width="2245" height="3006" alt="1000008289" src="https://github.com/user-attachments/assets/5a011c62-79a8-4517-97a4-642dff027ea6" />
-                                  <img width="2245" height="3006" alt="1000008296" src="https://github.com/user-attachments/assets/0436263b-bb71-442c-bf88-11f8ecdbaf1f" />
-<img width="2245" height="3006" alt="1000008297" src="https://github.com/user-attachments/assets/23c07584-866d-4b2b-88df-7892f76fe96d" />
-                                  <img width="2245" height="3006" alt="1000008290" src="https://github.com/user-attachments/assets/2983fcc1-09c5-4650-8bcf-f15cd334c97e" />
-<img width="2245" height="3006" alt="1000008292" src="https://github.com/user-attachments/assets/a39bf08c-1bcb-4072-8c49-885a5081d958" />
-<img width="2245" height="3006" alt="1000008293" src="https://github.com/user-attachments/assets/5decc7cf-30f2-4614-b988-2cc7da79fcab" />
-<img width="2245" height="3006" alt="1000008291" src="https://github.com/user-attachments/assets/8c077e41-3d22-4201-b854-88af6a5d5eb5" />
-<img width="2245" height="3006" alt="1000008295" src="https://github.com/user-attachments/assets/693162d9-4a92-4d58-8840-a4dfae74e715" />
-<img width="2245" height="3006" alt="1000008294" src="https://github.com/user-attachments/assets/6faafa4c-70bc-4b41-b2cd-216a05ef7d87" />
+                       <img width="2912" height="2317" alt="1000008399" src="https://github.com/user-attachments/assets/c1035d07-7a64-4920-b7b4-d53bdcf6dac2" />
                   <p align="center">
                           so cute
                   <p align="center">
