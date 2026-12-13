@@ -52,8 +52,6 @@ WIP ART BY KURO
                             <p align="center">
 <img width="400" alt="1001001178" src="https://github.com/user-attachments/assets/b902a969-0e99-4244-848e-6509e49eddd6" />
                             <p align="center">
-  <img width="720" height="1640" alt="1001001178" src="https://github.com/user-attachments/assets/8b0d9b24-e532-42f6-a123-2621df352c92" />
-                            <p align="center">
                                     aren't you commission banned rn? your supposed to save up personal things. The personal things: 😭😭 I CANT. I NEED TO STOP. I DELETED TIKTOK FOR THIS I'll be out for like a week until I fully recovered from all
                                     <p align="center">
                                             <img width="700" alt="1000008405" src="https://github.com/user-attachments/assets/f4d45d55-3f34-480b-a373-3290ea4cb409" />
