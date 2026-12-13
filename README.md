@@ -42,6 +42,18 @@
                     <details>
            <summary>🍃🪷</summary>
                             <p align="center">
+                                    ART BY RURU THANK YOU SO SO MUCH
+                            <p align="center">
+                                    <img width="400" alt="1001002122" src="https://github.com/user-attachments/assets/04f585e0-d78b-4827-a6e4-f9225345ef5b" />
+                                    <p align="center">                       
+                                            ART BY MIKYI TYSM LILL SIS BUTTERFLY ARTHIA
+                                    <p align="center">                                           <img width="500" alt="1001001544" src="https://github.com/user-attachments/assets/4fdd5f8d-a6e4-4703-8b4c-1e06915dfa70" />                                              <p align="center">
+WIP ART BY KURO                   
+                            <p align="center">
+<img width="400" alt="1001001178" src="https://github.com/user-attachments/assets/b902a969-0e99-4244-848e-6509e49eddd6" />
+                            <p align="center">
+  <img width="720" height="1640" alt="1001001178" src="https://github.com/user-attachments/assets/8b0d9b24-e532-42f6-a123-2621df352c92" />
+                            <p align="center">
                                     aren't you commission banned rn? your supposed to save up personal things. The personal things: 😭😭 I CANT. I NEED TO STOP. I DELETED TIKTOK FOR THIS I'll be out for like a week until I fully recovered from all
                                     <p align="center">
                                             <img width="700" alt="1000008405" src="https://github.com/user-attachments/assets/f4d45d55-3f34-480b-a373-3290ea4cb409" />
