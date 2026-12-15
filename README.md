@@ -41,6 +41,7 @@
     <div align="center">
                     <details>
            <summary>🍃🪷</summary>
+                               <p align="center">
 <video src="https://github.com/user-attachments/assets/41f2eb82-61bb-49ec-91e7-384f0167e515">
                             <p align="center">
                                     aren't you commission banned rn? your supposed to save up personal things. The personal things: 😭😭 let's stop.....
