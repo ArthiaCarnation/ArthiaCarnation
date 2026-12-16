@@ -39,6 +39,8 @@
 <img width="160" alt="disney-pixar-toy-story-4" src="https://github.com/user-attachments/assets/2c73657f-9752-408e-9680-f0cc43959b4e" /> 
  <img width="163" alt="spiderman-2099-miguel-o&#39;hara" src="https://github.com/user-attachments/assets/0766d368-eb9b-4c88-9d50-1587cc64193c" />
     <div align="center">
+             <p align="center">
+                     okay i want to talk about venti's new voice line towards tsaritsa since it has been pissing me for the last few days i saw the leak i thought it was a joke but clearly it wasnt because they changed and added more. i like tsaritsa really in like shes cool whatever but wtf is turning a blind eye to the fatui shit doing now i get the unaccountable queen controversy because lets not forget THAT TSARITSA WAS THE BOSS OF ALL OF THESE SHIT let alone her fatui's dying. tsaritsa voice line to venti "he drinks too much" God of love btw i remember venti voice line to tsaritsa before that they were close until the archon war or something that she turned cold and cut ties with venti now venti is comparing decaradian prime to tsaritsa and stating she was all loving gentle god smh venti how can you forget how the fatui try to inslave mondstandt citizen even CHILDREN how can you be a god of freedom call your people children and let your people be slaves to the fatui while their boss was completely oblivious and call her gentle HOYO FIX YOUR FUCKASS GAME i was about to write a scenario of venthia that she accompany venti on snezhnaya but ig not just stay in priscusmal arthia come back about 500 years smt im not letting her witness these bullshit
                     <details>
            <summary>🍃🪷</summary>
                                <p align="center">
