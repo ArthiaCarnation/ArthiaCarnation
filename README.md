@@ -10,8 +10,8 @@
           <p align="center">
   <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312ms4jxtdqzufcqz77w3zj72dn4&cover_image=true&theme=natemoo-re&show_offline=false&background_color=e665b0&interchange=false&profanity=false&hide_remaster=false&bar_color=ff99df&bar_color_cover=true" ![spotify-github-profile]> 
                   <p align="center">
-                          <img width="100" alt="pony-town-Venti&#39;s Schneeflocke _ S-🎄-dance move 4-blinking-4x" src="https://github.com/user-attachments/assets/11c37b9d-6fa5-444d-9e8f-d07b2052ffff" />
-                          <img width="97" alt="pony-town-Arthia&#39;s Snezhinka _ S-🎄-dance move 3-blinking-4x" src="https://github.com/user-attachments/assets/144a52fc-d7bb-4bff-9396-9d64dadb070f" />
+                          <img width="100" alt="pony-town-Bard&#39;s Goddess-dance-1-a-blinking-toy476-4x" src="https://github.com/user-attachments/assets/e4a9a1f9-3d56-4d3e-b1de-587a255d0147" />
+<img width="97" alt="pony-town-Intruso , Arthia&#39;s Bard 🌼-dance-1-a-blinking-toy364-4x" src="https://github.com/user-attachments/assets/ed0bee13-c429-43d1-896b-0601600ee21e" />
                           <p align="center">
                                   <img width="200" alt="1000008354" src="https://github.com/user-attachments/assets/9b7331df-f6a1-4ec2-a980-828e8de16c44" />
                           <p align="center">
