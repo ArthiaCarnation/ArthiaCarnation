@@ -13,7 +13,7 @@
                           <img width="100" alt="pony-town-Bard&#39;s Goddess-dance-1-a-blinking-toy476-4x" src="https://github.com/user-attachments/assets/e4a9a1f9-3d56-4d3e-b1de-587a255d0147" />
 <img width="90" alt="pony-town-Intruso , Arthia&#39;s Bard 🌼-dance-1-a-blinking-toy364-4x" src="https://github.com/user-attachments/assets/ed0bee13-c429-43d1-896b-0601600ee21e" />
                           <p align="center">
-                                  <img width="200" alt="1000008354" src="https://github.com/user-attachments/assets/9b7331df-f6a1-4ec2-a980-828e8de16c44" /> <img width="160" alt="Screenshot 2026-12-12 213133" src="https://github.com/user-attachments/assets/d4b60876-4113-4fe3-85fa-a05cce4e16ff" />
+                                  <img width="200" alt="1000008354" src="https://github.com/user-attachments/assets/9b7331df-f6a1-4ec2-a980-828e8de16c44" /> <img width="165" alt="Screenshot 2026-12-12 213133" src="https://github.com/user-attachments/assets/d4b60876-4113-4fe3-85fa-a05cce4e16ff" />
                           <p align="center">
                                   Main Song's 
                              <p align="center">
