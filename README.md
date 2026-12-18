@@ -26,7 +26,7 @@
  <img width="120" alt="hiccup" src="https://github.com/user-attachments/assets/634d4432-3fea-4551-bbde-d59a842e67bf" /> 
  <img width="105" alt="princess-peach-mario" src="https://github.com/user-attachments/assets/d8aa4648-605b-4f33-9756-77acc6815498" />
 <img width="132" alt="fs3KRn" src="https://github.com/user-attachments/assets/cd270dd6-1399-48fd-bc0e-3591877af0f0" /> 
-          <img width="131" alt="jessie-pokemon-james-pokemon" src="https://github.com/user-attachments/assets/3f9c8c92-94c6-450e-9196-924c660e3f16" />               
+          <img width="131" alt="jessie-pokemon-james-pokemon" src="https://github.com/user-attachments/assets/3f9c8c92-94c6-450e-9196-924c660e3f16" />           
 <img width="132" alt="disney-movies" src="https://github.com/user-attachments/assets/6d6b9e9b-1e1f-4a27-a490-6e404a5a53a0" /> 
 <img width="178" alt="scarlet-scarlet-el-vandimion" src="https://github.com/user-attachments/assets/3cb817d9-58d3-4d5d-86d2-c9d55cc56972" />
 <img width="178" alt="okarun-momo" src="https://github.com/user-attachments/assets/96d01430-6b67-42d3-abe5-00a944c0aca0" />
@@ -41,6 +41,8 @@
     <div align="center">
                     <details>
            <summary>🍃🪷</summary>
+                               <p align="center">
+                                       <img width="900" alt="received_1168605359227886" src="https://github.com/user-attachments/assets/f292395a-9da4-4318-b796-2d137a77010f" />
                                <p align="center">
 <video src="https://github.com/user-attachments/assets/41f2eb82-61bb-49ec-91e7-384f0167e515">
                             <p align="center">
