@@ -42,6 +42,11 @@
                     <details>
            <summary>🍃🪷</summary>
                                <p align="center">
+                                       so I redo hair bcs I actually didn't like it it felt rushed to me this time Im was trying to make it the same concept as cloudy/wavy at the end of the hair while taking some references and floryn hair so glad I haven't posted Arthia body sheet yet cause I feel like there is still going to be changes while Im very satisfied how I did her clothes 
+                                <p align="center">
+                                               <img width="400" alt="1000008500" src="https://github.com/user-attachments/assets/2802b761-3114-4575-86f4-1083ec390bc7" />
+<img width="400" alt="1000008499" src="https://github.com/user-attachments/assets/b798e02d-4ce0-4869-b4a0-4ee4515ffe62" />
+                                       <p align="center">
                                        <img width="900" alt="received_1168605359227886" src="https://github.com/user-attachments/assets/f292395a-9da4-4318-b796-2d137a77010f" />
                                <p align="center">
 <video src="https://github.com/user-attachments/assets/41f2eb82-61bb-49ec-91e7-384f0167e515">
