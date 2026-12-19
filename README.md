@@ -41,12 +41,9 @@
     <div align="center">
                     <details>
            <summary>🍃🪷</summary>
-                               <p align="center">
-                                       so I redo her hair bcs I actually didn't like it it felt rushed to me this time I was trying to make it the same concept as cloudy/wavy at the end of the hair while taking some references and floryn hair so I'm glad I haven't posted Arthia body sheet yet cause I feel like there is still going to be changes while Im very satisfied how I did her clothes 
-                                <p align="center">
-                                               <img width="400" alt="1000008500" src="https://github.com/user-attachments/assets/2802b761-3114-4575-86f4-1083ec390bc7" />
-<img width="400" alt="1000008499" src="https://github.com/user-attachments/assets/b798e02d-4ce0-4869-b4a0-4ee4515ffe62" />
                                        <p align="center">
+                                               <img width="700" alt="1000008522" src="https://github.com/user-attachments/assets/2ff017db-7ac7-489d-a485-14bc9b874411" />
+                                               <p align="center">
                                        <img width="900" alt="received_1168605359227886" src="https://github.com/user-attachments/assets/f292395a-9da4-4318-b796-2d137a77010f" />
                                <p align="center">
 <video src="https://github.com/user-attachments/assets/41f2eb82-61bb-49ec-91e7-384f0167e515">
@@ -64,7 +61,8 @@ Primeval is short for primordial. Yes  Arthia is an outlander of Teyvat. she ref
 She only drops by Teyvat once every 500 years and when she does she spends most of her time tagging along with Venti She'll even do random commissions just to pay off his tavern tabs since she doesn't mind him drinking it helps him unwind and stay happy. With their massive size difference (she has 9inch fingers and can literally palm his entire face btw HELPP), it's effortless for her to just scoop him up and take care of him When a fight actually starts her long dress disappears so she has full range of motion. she disguises her insane natural strength as just a heavy "physical-build Geo" setup so people just assume she hits like a truck because of Geo, not because she's a literal Primacy 😭 And instead of just throwing punches, she mostly fights with her legs. her kicks have massive reach and ridiculous power 300-800+ tons of force just imagine getting hit by a massive heavy truck that's how it feels 
                <p align="center">
                        ART BY ME DO NOT TRACE/INSPO/COPY know your own self worth
-                       <img width="2912" height="2317" alt="1000008399" src="https://github.com/user-attachments/assets/c1035d07-7a64-4920-b7b4-d53bdcf6dac2" />
+                       <p align="center">
+                               <img width="2912" height="2317" alt="1000008524" src="https://github.com/user-attachments/assets/73947d60-dc7d-47b7-a0ad-18912c57c36b" />                
                   <p align="center">
                           so cute
                   <p align="center">
