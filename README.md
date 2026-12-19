@@ -42,7 +42,7 @@
                     <details>
            <summary>🍃🪷</summary>
                                        <p align="center">
-                                               <img width="700" alt="1000008522" src="https://github.com/user-attachments/assets/2ff017db-7ac7-489d-a485-14bc9b874411" />
+                                               <img width="400" alt="1000008522" src="https://github.com/user-attachments/assets/2ff017db-7ac7-489d-a485-14bc9b874411" />
                                                <p align="center">
                                        <img width="900" alt="received_1168605359227886" src="https://github.com/user-attachments/assets/f292395a-9da4-4318-b796-2d137a77010f" />
                                <p align="center">
