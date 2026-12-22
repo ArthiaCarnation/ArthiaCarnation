@@ -42,9 +42,6 @@
                     <details>
            <summary>🍃🪷</summary>
                             <p align="center">
-                                    MY WIFE MY WIFEEEEEEEE 
-                                    <p align="center">
-                                    <img width="700" alt="1000008561" src="https://github.com/user-attachments/assets/447c6b94-6f6f-4217-86db-66be715316c6" />
                                                <p align="center">
                                        <img width="900" alt="received_1168605359227886" src="https://github.com/user-attachments/assets/f292395a-9da4-4318-b796-2d137a77010f" />
                                <p align="center">
