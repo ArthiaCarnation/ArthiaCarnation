@@ -41,6 +41,7 @@
                     <details>
            <summary>🍃🪷</summary>
                             <p align="center">
+                                    <img width="900" alt="1000008616" src="https://github.com/user-attachments/assets/ddcd8e7f-2173-4eb4-9d66-fac07ce32253" />
                                                <p align="center">
                                        <img width="900" alt="received_1168605359227886" src="https://github.com/user-attachments/assets/f292395a-9da4-4318-b796-2d137a77010f" />
                                <p align="center">
