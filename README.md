@@ -11,7 +11,7 @@
   <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312ms4jxtdqzufcqz77w3zj72dn4&cover_image=true&theme=natemoo-re&show_offline=false&background_color=e665b0&interchange=false&profanity=false&hide_remaster=false&bar_color=ff99df&bar_color_cover=true" ![spotify-github-profile]> 
                   <p align="center">
 <img width="100" alt="pony-town-Bard&#39;s Goddess-laugh-blush-blinking-4x" src="https://github.com/user-attachments/assets/e3368769-ec4d-4b23-8d0d-2f98704f1829" />
-<img width="97" alt="pony-town-NonShare Arthia ! 💍🍃-dance move 3-hearts-blinking-4x" src="https://github.com/user-attachments/assets/370df0c3-2b88-4629-8c39-42f546f9ecf8" />
+<img width="100" alt="pony-town-NonShare Arthia ! 💍🍃-dance move 3-hearts-blinking-4x" src="https://github.com/user-attachments/assets/370df0c3-2b88-4629-8c39-42f546f9ecf8" />
                           <p align="center">
                                   <img width="200" alt="1000008354" src="https://github.com/user-attachments/assets/9b7331df-f6a1-4ec2-a980-828e8de16c44" /> <img width="164" alt="Screenshot 2026-12-12 213133" src="https://github.com/user-attachments/assets/d4b60876-4113-4fe3-85fa-a05cce4e16ff" />
                           <p align="center">
