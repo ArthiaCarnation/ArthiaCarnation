@@ -2,7 +2,7 @@
 <p align="center">
 <img width="50" src="https://github.com/user-attachments/assets/7912e46b-3214-4be5-8b2a-bb7b54045169" alt =![ezgif-7-f864e75b8b]>
 <p align="center"> 
-3500 / 3300 — 700 / 2800
+3300 / 3300 — 1000 / 2800
 <p align="center"> 
         <a href="" target="[M]"<strong> 𝗔𝗥𝗧𝗛𝗜𝗔 </strong></a>  ノ   <a href="" target="[M]"<strong> 𝗟𝗢𝗥𝗘 </strong></a>  ノ
  <a href="https://drive.google.com/drive/folders/1NZzrNNeBVdOyZfIBEYXZQ12AEawxclCP" target="[M]"<strong> 𝗔𝗥𝗧 𝗖𝗢𝗟𝗟𝗘𝗖𝗧𝗜𝗢𝗡 </strong></a>   ノ  <a href="https://primacyarthia.atabook.org/" target="[M]"<strong> 𝗔𝗧𝗔 </strong></a>  <p align="center">
@@ -41,6 +41,8 @@
     <div align="center">
                     <details>
            <summary>🍃🪷</summary>
+                            <p align="center">
+        saving up for my plushie wife so I could cuddle her 
                             <p align="center">
                                 I want to talk about something kind of embarrassing, but also a feeling I got after my friends encouraged me to confess.
 I honestly thought me being non-sharing about Arthia, my own creation, was just a joke I put out there I didn't want to seem weird for being possessive over my own character. From the beginning, I never liked Venti as extremely as a part of me did, or it's just not that deep. What is deep is that I see myself through him. I've always kinned him ever since I learned how he is. Throughout Arthia's past development, I always focused on her it just felt right to me, like something I naturally wanted to do, because even now it's hard for me to make Venti
