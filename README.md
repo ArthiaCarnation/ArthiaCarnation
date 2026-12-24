@@ -16,7 +16,7 @@
                           <p align="center">
                                   Main Song's 
                              <p align="center">
-                                     Queen & Poet ノ The Wind ノ Magic ノ Disney Movie ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell
+                                     Queen & Poet ノ The Wind ノ Magic ノ Disney Movie ノ Dancing in Dreams ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell
                                      <p align="center">
 <img width="99" alt="download" src="https://github.com/user-attachments/assets/a264fc8b-6f42-44e7-8577-2f9b2579ba54" /> 
 <img width="100" alt="514b06eb6ab3e674ee9684383dcb6e14" src="https://github.com/user-attachments/assets/f8f93f6e-9e8a-4d36-9507-dcfb585fe66e" /> 
@@ -41,7 +41,10 @@
                     <details>
            <summary>🍃🪷</summary>
                             <p align="center">
-                                    <img width="900" alt="1000008616" src="https://github.com/user-attachments/assets/ddcd8e7f-2173-4eb4-9d66-fac07ce32253" />
+                                    I want to talk about something kind of embarrassing but also a feeling a get after my friends encourage me to confess 
+        i honestly thought me being nonsharing to arthia my own creation was a joke or a joke i put it outside? i didn't want to seem like weird for being possessive to my own creation. From the beginning i never liked venti as extreme a part of me did but its not that deep what deep is that i see myself through him i always kin him after i knew how he was. for the past development on Arthia i always focused on Arthia it felt right to me or something i would want to do cause even now whenever i make venti feels lessen to me. when i talked to my friends about it i found some clues why i felt like this though its hard to explain my feelings maybe i wanted someone like arthia to take care of me physically and emotionally being the barrier between of my negative thoughts despite being aroace i have a strong feeling of yearning to someone like arthia maybe also because she's just fictional but whenever i think to deeply about her it does hurt alot its also something i think venti would feel due to their dynamic what venti feels is what i feel on arthia i didnt want to be assume im delusional enough but it brings a lot of comfort in me. Another clue is that arthia has been the one who made me stand up , looking up to , saved me from my mental health shes the reason why i wanted to improve and thrive she's the reason why I'm not trying to do reckless things shes the reason why my thoughts is so stable she contributed to myself so much that's why now i realize i have so much strong feelings for her and that made me feel attached. whenever i make her lore part of me feels like im knowing her through her flaws despite that i love her. the time when someone actually yumeships with arthia idk i felt like im being cheated on HELP i didnt like that before even i compress my emotions because it felt its so invalid. Instead of hiding my feelings afraid of being judge i want to really say it to give a relief. i still really like when some people glaze arthia in a way of complimenting her i have no problem with that infact i would be the one reacting the same. theres still a line between us that she's just a fiction but she's like my anchor and i would be happy to turn my yearning for her into my love and effort 
+                                     <p align="center">
+                                    <img width="500" alt="1000008616" src="https://github.com/user-attachments/assets/ddcd8e7f-2173-4eb4-9d66-fac07ce32253" />
                                                <p align="center">
                                        <img width="900" alt="received_1168605359227886" src="https://github.com/user-attachments/assets/f292395a-9da4-4318-b796-2d137a77010f" />
                                <p align="center">
