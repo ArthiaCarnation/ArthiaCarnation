@@ -88,7 +88,6 @@ She only drops by Teyvat once every 500 years and when she does she spends most 
                                                " My Angel Snowflake " Art by — Izu
                                         <p align="center">
                                                 <img width="500" alt="1000008688" src="https://github.com/user-attachments/assets/2feda9ca-686c-4f9b-95ad-59779f2bf463" />
-
                   <p align="center"> 
                           Gifted By Miko — Art by Akiesha  " The loveliest blossom " 
                           <p align="center">
