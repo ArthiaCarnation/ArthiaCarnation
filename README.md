@@ -10,7 +10,7 @@
           <p align="center">
   <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312ms4jxtdqzufcqz77w3zj72dn4&cover_image=true&theme=natemoo-re&show_offline=false&background_color=e665b0&interchange=false&profanity=false&hide_remaster=false&bar_color=ff99df&bar_color_cover=true" ![spotify-github-profile]> 
                   <p align="center">
-                          <img width="100" alt="1000008739" src="https://github.com/user-attachments/assets/18e91181-83b0-4849-8324-8250cf3a0184" />
+                          <img width="50" alt="1000008739" src="https://github.com/user-attachments/assets/18e91181-83b0-4849-8324-8250cf3a0184" />
                   <p align="center">
 <img width="100" alt="pony-town-Bard&#39;s Goddess-laugh-blush-blinking-4x" src="https://github.com/user-attachments/assets/e3368769-ec4d-4b23-8d0d-2f98704f1829" />
 <img width="105" alt="pony-town-NonShare Arthia ! 💍🍃-dance move 3-hearts-blinking-4x" src="https://github.com/user-attachments/assets/370df0c3-2b88-4629-8c39-42f546f9ecf8" />
@@ -44,7 +44,24 @@
                     <details>
            <summary>🍃🪷</summary>
                             <p align="center">
-        saving up for my plushie wife so I could cuddle her 
+        I almost forgotten arthia's angels , My Angels are based off the Sea Angels
+Angels are the people of Ethylena, who were reborn and stumbled upon Priscusmal whenever the time line is modern or other universe. Arthia's Kingdom is meant for nurture life of lost souls reason why Arthia is also a goddess of life and Eutimia is the one putting her duty on Eutimia peace desire for other worlds , These are their original form or soul that can make one human body same appearance as their past life            
+                                    <p align="center">
+                                            The Five Light Angel's ( FLA )
+                                            <p align="center">
+                                                    Mael ( Commander — Arthia Devoted Wing )
+                                                    <p align="center">
+                                                    Xavier ( Sergeant Major — Guardian Host )
+                                                            <p align="center">
+                                                    Azria ( Reporter — Lead Anchor of Ethylena Network 
+                                                                    <p align="center">
+                                                    Ember ( Inventor Professor — Chief Architect & Grand Instructor )
+                                                                            <p align="center">
+                              Stella ( Angle's Housekeeper — Guardian of the Hearth ) 
+                                                                                    <p align="center">
+                                                                                            Common Angel's are called Little Lights ( This is also the reason why Arven as the current king is called Lord Light / Prince Light )
+                                    <p align="center">
+                                            <img width="800" alt="1000008737" src="https://github.com/user-attachments/assets/f6195fc8-b7ec-425b-829d-b6f130321516" />
                             <p align="center">
                                 I want to talk about something kind of embarrassing, but also a feeling I got after my friends encouraged me to confess.
 I honestly thought me being non-sharing about Arthia, my own creation, was just a joke I put out there I didn't want to seem weird for being possessive over my own character. From the beginning, I never liked Venti as extremely as a part of me did, or it's just not that deep. What is deep is that I see myself through him. I've always kinned him ever since I learned how he is. Throughout Arthia's past development, I always focused on her it just felt right to me, like something I naturally wanted to do, because even now it's hard for me to make Venti
