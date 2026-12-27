@@ -11,7 +11,7 @@
 <img width="100" alt="pony-town-Bard&#39;s Goddess-laugh-blush-blinking-4x" src="https://github.com/user-attachments/assets/e3368769-ec4d-4b23-8d0d-2f98704f1829" />
 <img width="105" alt="pony-town-NonShare Arthia ! 💍🍃-dance move 3-hearts-blinking-4x" src="https://github.com/user-attachments/assets/370df0c3-2b88-4629-8c39-42f546f9ecf8" />
                                      <p align="center">
-                                             <img width="200" alt="Screenshot 2026-12-12 212702" src="https://github.com/user-attachments/assets/06d43ad6-b813-4efc-a785-f32e652ef6e7" />
+                                             <img width="200" alt="Screenshot 2026-12-12 212702" src="https://github.com/user-attachments/assets/06d43ad6-b813-4efc-a785-f32e652ef6e7" /> <img width="164" alt="Screenshot 2026-12-12 213133" src="https://github.com/user-attachments/assets/29c90b52-0ca4-4c01-bdd5-c1bb700b2b3d" />
                           <p align="center">
                                   Main Song's 
                              <p align="center">
