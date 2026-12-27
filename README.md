@@ -13,8 +13,6 @@
 <img width="100" alt="pony-town-Bard&#39;s Goddess-laugh-blush-blinking-4x" src="https://github.com/user-attachments/assets/e3368769-ec4d-4b23-8d0d-2f98704f1829" />
 <img width="105" alt="pony-town-NonShare Arthia ! 💍🍃-dance move 3-hearts-blinking-4x" src="https://github.com/user-attachments/assets/370df0c3-2b88-4629-8c39-42f546f9ecf8" />
                           <p align="center">
-                                  <img width="200" alt="1000008354" src="https://github.com/user-attachments/assets/9b7331df-f6a1-4ec2-a980-828e8de16c44" /> <img width="164" alt="Screenshot 2026-12-12 213133" src="https://github.com/user-attachments/assets/d4b60876-4113-4fe3-85fa-a05cce4e16ff" />
-                          <p align="center">
                                   Main Song's 
                              <p align="center">
                                      Queen & Poet ノ The Wind ノ Magic ノ Disney Movie ノ Dancing in Dreams ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell
