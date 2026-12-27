@@ -46,7 +46,7 @@
                                <p align="center">
                                        <img width="500" alt="8d6b2a8d4bab7059e220808e82162d87" src="https://github.com/user-attachments/assets/af69ea15-253c-41cc-ab09-f327d97bc93e" />
                                          <p align="center">
-                                                 WELCOME TO ETHYLENA KINGDOM ノ LAND OF LAWTHREN ノ WOLRD OF PRISCUSMAL 
+                                                 WELCOME TO ETHYLENA KINGDOM ノ LAND OF LAWTHREN ノ WORLD OF PRISCUSMAL 
                                                    <p align="center">
                                                            STARTED AT DEC 27 2026 — ENDS AT FEB 1 2027
   <p align="center">
