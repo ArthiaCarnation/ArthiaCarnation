@@ -50,7 +50,7 @@
                                                    <p align="center">
                                                            STARTED AT DEC 27 2026 — ENDS AT FEB 1 2027
   <p align="center">
-          Be part of Arthia's Community as Angel's | Will draw everyone at the end of feb 1 — Chances to be canon in Arthia's Story , Scenarios & Drawings !! 
+          Be part of Arthia's Community as Angel's | Will draw everyone at the end of feb 1 — Chances to be canon in Arthia's Story , Scenarios & Drawings
                               <p align="center">        
 Message me on my ATA or PT requires discord or email to send your drawing  | My Base can be traced over ノ One or more are allowed ノ Make sure to add noticeable features and colors ノ Taken Characters will not be duplicated  | You may put your design's in any platform as long as i'm mentioned  ノ Purpose of this event is to be seen and be apart of Arthia's Community ~ 
  <p align="center">     
