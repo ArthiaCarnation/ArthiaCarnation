@@ -50,9 +50,12 @@ Angels are the people of Ethylena who were reborn and stumbled upon Priscusmal w
                                             <p align="center">
                                                     Mael (Aoki) : Commander — Arthia Devoted Wing  │ Xavier ( Vether ) : Sergeant Major — Guardian Host │ Azria ( Reporter — Lead Anchor of Ethylena Network │ Ember ( Xene ) Inventor Professor — Chief Architect & Grand Instructor ) │ Stella ( Lemoni ) : Angel's Housekeeper — Guardian of the Hearth ) 
                                                                                     <p align="center">
-                                                                                            Common Angels are called Little Lights ( LL ) Message me to join The Angels as part of arthia's world you could be canon and mentioned to Arthia story / Scenarios !!     
+                                                                                            Common Angels are called Little Lights ( LL ) Message me to join The Angels as part of arthia's world you could be canon and mentioned to Arthia Story / Scenarios !!    
+                            <p align="center">                                                Haruka & Wanderer  | Mikyi & Rafayel | Avelina & Lohen                                     
                             <p align="center">
-<img width="100" alt="1000008744" src="https://github.com/user-attachments/assets/9c83cc4e-26e6-410a-8f51-899df321ca6a" />
+<img width="100" alt="1000008744" src="https://github.com/user-attachments/assets/9c83cc4e-26e6-410a-8f51-899df321ca6a" /> <img width="100" alt="1000008747" src="https://github.com/user-attachments/assets/9093593b-44b8-4c3d-afd6-8832f884f8a3" />
+<img width="100" alt="1000008749" src="https://github.com/user-attachments/assets/efda5441-e938-43df-834c-633c2c57824d" />
+
                                                                        <p align="center">
                                                                                BASE : Can be traced over , pair or one is allowed , make sure to add their noticable features and colors !!
                                     <p align="center">
