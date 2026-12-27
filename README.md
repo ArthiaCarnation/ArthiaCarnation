@@ -44,7 +44,7 @@
                     <details>
            <summary>🍃🪷</summary>
                             <p align="center">
-        I almost forgotten arthia's angels , My Angels are based off the Sea Angels
+Angels are based off the Sea Angels
 Angels are the people of Ethylena, who were reborn and stumbled upon Priscusmal whenever the time line is modern or other universe. Arthia's Kingdom is meant for nurture life of lost souls reason why Arthia is also a goddess of life and Eutimia is the one putting her duty on Eutimia peace desire for other worlds , These are their original form or soul that can make one human body same appearance as their past life            
                                     <p align="center">
                                             The Five Light Angel's ( FLA )
