@@ -40,12 +40,10 @@
 <img width="160" alt="aot-armin" src="https://github.com/user-attachments/assets/2c746559-3d60-4726-b23e-bb5f332bfd78" />
 <img width="160" alt="disney-pixar-toy-story-4" src="https://github.com/user-attachments/assets/2c73657f-9752-408e-9680-f0cc43959b4e" /> 
  <img width="163" alt="spiderman-2099-miguel-o&#39;hara" src="https://github.com/user-attachments/assets/0766d368-eb9b-4c88-9d50-1587cc64193c" />
-    <div align="center">
-                    <details>
-           <summary>🍃🪷</summary>
                             <p align="center">
-Angels are based off the Sea Angels
-Angels are the people of Ethylena, who were reborn and stumbled upon Priscusmal whenever the time line is modern or other universe. Arthia's Kingdom is meant for nurture life of lost souls reason why Arthia is also a goddess of life and Eutimia is the one putting her duty on Eutimia peace desire for other worlds , These are their original form or soul that can make one human body same appearance as their past life            
+Sea Angels
+                                    <p align="center">
+Angels are the people of Ethylena who were reborn and stumbled upon Priscusmal whenever the time line is modern or other universe. Arthia's Kingdom is meant for nurture life of lost souls , Eutimia created this kingdom as her desire for peace on other worlds before she left. These are their original form that can make one human body same appearance as their past life            
                                     <p align="center">
                                             The Five Light Angel's ( FLA )
                                             <p align="center">
@@ -59,9 +57,14 @@ Angels are the people of Ethylena, who were reborn and stumbled upon Priscusmal 
                                                                             <p align="center">
                               Stella ( Angle's Housekeeper — Guardian of the Hearth ) 
                                                                                     <p align="center">
-                                                                                            Common Angel's are called Little Lights ( This is also the reason why Arven as the current king is called Lord Light / Prince Light )
+                                                                                            Common Angels are called Little Lights ( LL ) 
+<p align="center">                                                                                            Fill Free to join the Angels as part of arthia's world !!                                                                                  <p align="center">
+<img width="200" alt="1000008744" src="https://github.com/user-attachments/assets/9c83cc4e-26e6-410a-8f51-899df321ca6a" />
                                     <p align="center">
                                             <img width="800" alt="1000008737" src="https://github.com/user-attachments/assets/f6195fc8-b7ec-425b-829d-b6f130321516" />
+                                            <div align="center">
+                    <details>
+           <summary>🍃🪷</summary>
                             <p align="center">
                                 I want to talk about something kind of embarrassing, but also a feeling I got after my friends encouraged me to confess.
 I honestly thought me being non-sharing about Arthia, my own creation, was just a joke I put out there I didn't want to seem weird for being possessive over my own character. From the beginning, I never liked Venti as extremely as a part of me did, or it's just not that deep. What is deep is that I see myself through him. I've always kinned him ever since I learned how he is. Throughout Arthia's past development, I always focused on her it just felt right to me, like something I naturally wanted to do, because even now it's hard for me to make Venti
