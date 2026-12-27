@@ -59,6 +59,8 @@ Message me on my ATA or PT requires discord or email to send your drawing  | My 
 Haruka & Wanderer  | Mikyi & Rafayel | Avelina & Lohen             
  <p align="center">
 <img width="100" alt="1000008744" src="https://github.com/user-attachments/assets/9c83cc4e-26e6-410a-8f51-899df321ca6a" /> <img width="100" alt="1000008749" src="https://github.com/user-attachments/assets/efda5441-e938-43df-834c-633c2c57824d" /><img width="150" alt="1000008747" src="https://github.com/user-attachments/assets/9093593b-44b8-4c3d-afd6-8832f884f8a3" />
+          <p align="center">
+         ────ა ♡ ໒────
          <p align="center">
                  BASE : You may create your own Sea Angel type as a choice !
                  <p align="center">
