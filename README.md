@@ -60,7 +60,7 @@ Angels are the people of Ethylena who were reborn and stumbled upon Priscusmal w
                                                                                             Common Angels are called Little Lights ( LL ) Message me to join The Angels as part of arthia's world you could be canon and mentioned to Arthia story !!                                                                                  <p align="center">
 <img width="100" alt="1000008744" src="https://github.com/user-attachments/assets/9c83cc4e-26e6-410a-8f51-899df321ca6a" />
                                                                        <p align="center">
-                                                                               BASE : Can be traced over , pair or one is allowed, make sure to add their noticable features !!
+                                                                               BASE : Can be traced over , pair or one is allowed , make sure to add their noticable features and colors !!
   <p align="center">                                                                                    Participants : Wanderer & Haruka
                                     <p align="center">
                                             <img width="500" alt="1000008737" src="https://github.com/user-attachments/assets/f6195fc8-b7ec-425b-829d-b6f130321516" />
