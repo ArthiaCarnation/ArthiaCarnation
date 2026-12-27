@@ -43,8 +43,6 @@
                           <img width="200" alt="1000008739" src="https://github.com/user-attachments/assets/18e91181-83b0-4849-8324-8250cf3a0184" />
                                          <p align="center">
                                                  WELCOME TO ETHYLENA KINGDOM ノ LAND OF LAWTHREN ノ WORLD OF PRISCUSMAL 
-                                                   <p align="center">
-                                                           STARTED AT DEC 27 2026 — ENDS AT FEB 1 2027
   <p align="center">
           Be part of Arthia's Community as Angel's | Will draw everyone at the end of feb 1 — Chances to be canon in Arthia's Story , Scenarios & Drawings
                               <p align="center">        
