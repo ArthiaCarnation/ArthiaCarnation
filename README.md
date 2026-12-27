@@ -70,16 +70,8 @@ Another clue is that Arthia has been the one who made me stand up, someone I loo
 The time when someone actually yumeshipped with Arthia, idk I felt like I was being cheated on HELP. I didn't like that before, and I even suppressed my emotions because it felt so invalid. Instead of hiding my feelings out of fear of being judged, I really want to say it to get some relief. I still really like it when people glaze Arthia by complimenting her I have no problem with that in fact, I'd be the one reacting the same way. There's still a line between us where I know she's just fiction, but she's like my anchor, and I'd be happy to turn my yearning for her into love and effort. For now on, I'll show my love for Arthia like Venti will.
                                        <p align="center">
                                                For this PLEASE do not act like venti or arthia Infront of me or act like in a relationship i would be weirdly disgusted 
-                                     <p align="center">
-                                    <img width="500" alt="1000008616" src="https://github.com/user-attachments/assets/ddcd8e7f-2173-4eb4-9d66-fac07ce32253" />
                                                <p align="center">
                                        <img width="900" alt="received_1168605359227886" src="https://github.com/user-attachments/assets/f292395a-9da4-4318-b796-2d137a77010f" />
-                               <p align="center">
-<video src="https://github.com/user-attachments/assets/41f2eb82-61bb-49ec-91e7-384f0167e515">
-                            <p align="center">
-                                    aren't you commission banned rn? your supposed to save up personal things. The personal things: 😭😭 let's stop.....
-                                    <p align="center">
-                                            <img width="700" alt="1000008405" src="https://github.com/user-attachments/assets/f4d45d55-3f34-480b-a373-3290ea4cb409" />
                                     <p align="center">
                                                 <p align="center">
 My rentry is down due to the website being problematic please do not support rentry unless you support pro-Israel / Zionist Do not excuse me with separating the art from the creator the creator themselves can gain money from ppl using it 
