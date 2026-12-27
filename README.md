@@ -20,6 +20,8 @@
                                   Main Song's 
                              <p align="center">
                                      Queen & Poet ノ The Wind ノ Magic ノ Disney Movie ノ Dancing in Dreams ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell
+                                           <details>
+           <summary> 💐 </summary>
                                      <p align="center">
 <img width="99" alt="download" src="https://github.com/user-attachments/assets/a264fc8b-6f42-44e7-8577-2f9b2579ba54" /> 
 <img width="100" alt="514b06eb6ab3e674ee9684383dcb6e14" src="https://github.com/user-attachments/assets/f8f93f6e-9e8a-4d36-9507-dcfb585fe66e" /> 
@@ -40,6 +42,7 @@
 <img width="160" alt="aot-armin" src="https://github.com/user-attachments/assets/2c746559-3d60-4726-b23e-bb5f332bfd78" />
 <img width="160" alt="disney-pixar-toy-story-4" src="https://github.com/user-attachments/assets/2c73657f-9752-408e-9680-f0cc43959b4e" /> 
  <img width="163" alt="spiderman-2099-miguel-o&#39;hara" src="https://github.com/user-attachments/assets/0766d368-eb9b-4c88-9d50-1587cc64193c" />
+                                                   </details>
                                              <div align="center">
                     <details>
            <summary> 🏰⛅ </summary>
