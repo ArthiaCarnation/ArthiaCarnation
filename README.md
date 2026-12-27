@@ -8,10 +8,10 @@
           <p align="center">
   <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312ms4jxtdqzufcqz77w3zj72dn4&cover_image=true&theme=natemoo-re&show_offline=false&background_color=e665b0&interchange=false&profanity=false&hide_remaster=false&bar_color=ff99df&bar_color_cover=true" ![spotify-github-profile]> 
                   <p align="center">
-                          <img width="100" alt="1000008739" src="https://github.com/user-attachments/assets/18e91181-83b0-4849-8324-8250cf3a0184" />
-                  <p align="center">
 <img width="100" alt="pony-town-Bard&#39;s Goddess-laugh-blush-blinking-4x" src="https://github.com/user-attachments/assets/e3368769-ec4d-4b23-8d0d-2f98704f1829" />
 <img width="105" alt="pony-town-NonShare Arthia ! 💍🍃-dance move 3-hearts-blinking-4x" src="https://github.com/user-attachments/assets/370df0c3-2b88-4629-8c39-42f546f9ecf8" />
+                                     <p align="center">
+                                             <img width="200" alt="Screenshot 2026-12-12 212702" src="https://github.com/user-attachments/assets/06d43ad6-b813-4efc-a785-f32e652ef6e7" />
                           <p align="center">
                                   Main Song's 
                              <p align="center">
@@ -41,6 +41,8 @@
            <summary> 🏰⛅ </summary>
                                <p align="center">
                                        <img width="500" alt="8d6b2a8d4bab7059e220808e82162d87" src="https://github.com/user-attachments/assets/af69ea15-253c-41cc-ab09-f327d97bc93e" />
+                                          <p align="center">
+                          <img width="200" alt="1000008739" src="https://github.com/user-attachments/assets/18e91181-83b0-4849-8324-8250cf3a0184" />
                                          <p align="center">
                                                  WELCOME TO ETHYLENA KINGDOM ノ LAND OF LAWTHREN ノ WORLD OF PRISCUSMAL 
                                                    <p align="center">
@@ -54,7 +56,7 @@ Message me on my ATA or PT requires discord or email to send your drawing  | My 
     <p align="center">     
 Haruka & Wanderer  | Mikyi & Rafayel | Avelina & Lohen             
  <p align="center">
-<img width="100" alt="1000008744" src="https://github.com/user-attachments/assets/9c83cc4e-26e6-410a-8f51-899df321ca6a" /> <img width="100" alt="1000008749" src="https://github.com/user-attachments/assets/efda5441-e938-43df-834c-633c2c57824d" /><img width="150" alt="1000008747" src="https://github.com/user-attachments/assets/9093593b-44b8-4c3d-afd6-8832f884f8a3" />
+<img width="100" alt="1000008744" src="https://github.com/user-attachments/assets/9c83cc4e-26e6-410a-8f51-899df321ca6a" /> <img width="100" alt="Untitled665_20261227205107" src="https://github.com/user-attachments/assets/6d31cd9a-357f-407a-8922-9483b73cd245" /> <img width="150" alt="1000008747" src="https://github.com/user-attachments/assets/9093593b-44b8-4c3d-afd6-8832f884f8a3" />
           <p align="center">
          ────ა ♡ ໒────
          <p align="center">
