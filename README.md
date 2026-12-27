@@ -44,7 +44,7 @@
                                          <p align="center">
                                                  WELCOME TO ETHYLENA KINGDOM ノ LAND OF LAWTHREN ノ WORLD OF PRISCUSMAL 
   <p align="center">
-          Be part of Arthia's Community as Angel's | Will draw everyone at the end of feb 1 — Chances to be canon in Arthia's Story , Scenarios & Drawings
+          Be part of Arthia's Community as Angel's | Will draw everyone at the end of feb 1 — to be seen in Arthia's Story , Scenarios & Drawings
                               <p align="center">        
 Message me on my ATA or PT requires discord or email to send your drawing  | My Base can be traced over ノ One or more are allowed ノ Make sure to add noticeable features and colors ノ Taken Characters will not be duplicated  | You may put your Angel's in any platform as long as i'm mentioned  ノ Purpose of this event is to be seen and be apart of Arthia's Community ~ 
  <p align="center">     
@@ -52,7 +52,7 @@ Message me on my ATA or PT requires discord or email to send your drawing  | My 
     <p align="center">     
 Haruka & Wanderer  | Mikyi & Rafayel | Avelina & Lohen             
  <p align="center">
-<img width="200" alt="1000008744" src="https://github.com/user-attachments/assets/9c83cc4e-26e6-410a-8f51-899df321ca6a" /> <img width="200" alt="Untitled665_20261227205107" src="https://github.com/user-attachments/assets/6d31cd9a-357f-407a-8922-9483b73cd245" /> <img width="250" alt="1000008747" src="https://github.com/user-attachments/assets/9093593b-44b8-4c3d-afd6-8832f884f8a3" />
+<img width="200" alt="1000008744" src="https://github.com/user-attachments/assets/9c83cc4e-26e6-410a-8f51-899df321ca6a" /> <img width="200" alt="Untitled665_20261227205107" src="https://github.com/user-attachments/assets/6d31cd9a-357f-407a-8922-9483b73cd245" /> <img width="290" alt="1000008747" src="https://github.com/user-attachments/assets/9093593b-44b8-4c3d-afd6-8832f884f8a3" />
           <p align="center">
          ────ა ♡ ໒────
          <p align="center">
