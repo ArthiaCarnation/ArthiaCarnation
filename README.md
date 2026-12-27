@@ -39,8 +39,6 @@
                                              <div align="center">
                     <details>
            <summary> 🏰⛅ </summary>
-                               <p align="center">
-                                       <img width="500" alt="8d6b2a8d4bab7059e220808e82162d87" src="https://github.com/user-attachments/assets/af69ea15-253c-41cc-ab09-f327d97bc93e" />
                                           <p align="center">
                           <img width="200" alt="1000008739" src="https://github.com/user-attachments/assets/18e91181-83b0-4849-8324-8250cf3a0184" />
                                          <p align="center">
