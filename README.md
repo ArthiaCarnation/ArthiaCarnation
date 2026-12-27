@@ -40,6 +40,9 @@
 <img width="160" alt="aot-armin" src="https://github.com/user-attachments/assets/2c746559-3d60-4726-b23e-bb5f332bfd78" />
 <img width="160" alt="disney-pixar-toy-story-4" src="https://github.com/user-attachments/assets/2c73657f-9752-408e-9680-f0cc43959b4e" /> 
  <img width="163" alt="spiderman-2099-miguel-o&#39;hara" src="https://github.com/user-attachments/assets/0766d368-eb9b-4c88-9d50-1587cc64193c" />
+                                             <div align="center">
+                    <details>
+           <summary> 🏰⛅ </summary>
                                     <p align="center">
 Angels are the people of Ethylena who were reborn and stumbled upon Priscusmal whenever the time line is modern or other universe. Arthia's Kingdom is meant for nurture life of lost souls , Eutimia created this kingdom as her desire for peace on other worlds before she left. These are their original form that can make one human body same appearance as their past life            
                                     <p align="center">
@@ -47,13 +50,15 @@ Angels are the people of Ethylena who were reborn and stumbled upon Priscusmal w
                                             <p align="center">
                                                     Mael (Aoki) : Commander — Arthia Devoted Wing  │ Xavier ( Vether ) : Sergeant Major — Guardian Host │ Azria ( Reporter — Lead Anchor of Ethylena Network │ Ember ( Xene ) Inventor Professor — Chief Architect & Grand Instructor ) │ Stella ( Lemoni ) : Angel's Housekeeper — Guardian of the Hearth ) 
                                                                                     <p align="center">
-                                                                                            Common Angels are called Little Lights ( LL ) Message me to join The Angels as part of arthia's world you could be canon and mentioned to Arthia story / Scenarios !!                                                                                  <p align="center">
+                                                                                            Common Angels are called Little Lights ( LL ) Message me to join The Angels as part of arthia's world you could be canon and mentioned to Arthia story / Scenarios !!     
+                            <p align="center">                                                                                    Participants : Wanderer & Haruka
+                            <p align="center">
 <img width="100" alt="1000008744" src="https://github.com/user-attachments/assets/9c83cc4e-26e6-410a-8f51-899df321ca6a" />
                                                                        <p align="center">
                                                                                BASE : Can be traced over , pair or one is allowed , make sure to add their noticable features and colors !!
-  <p align="center">                                                                                    Participants : Wanderer & Haruka
                                     <p align="center">
                                             <img width="500" alt="1000008737" src="https://github.com/user-attachments/assets/f6195fc8-b7ec-425b-829d-b6f130321516" />
+                                            </details>
                                             <div align="center">
                     <details>
            <summary>🍃🪷</summary>
@@ -86,8 +91,7 @@ She only drops by Teyvat once every 500 years and when she does she spends most 
                <p align="center">
                        ART BY ME DO NOT TRACE/INSPO/COPY know your own self worth
                        <p align="center">
-                               <img width="2912" height="2317" alt="1000008524" src="https://github.com/user-attachments/assets/73947d60-dc7d-47b7-a0ad-18912c57c36b" />                
-                  <p align="center">
+                               <img width="2912" height="2317" alt="1000008524" src="https://github.com/user-attachments/assets/73947d60-dc7d-47b7-a0ad-18912c57c36b" />             <p align="center">
                           so cute
                   <p align="center">
                           <img width="500" alt="1000008070" src="https://github.com/user-attachments/assets/2548baed-98b4-45ed-b4c9-28f7cdc4fd2e" />
