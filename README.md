@@ -51,7 +51,6 @@ Angels are the people of Ethylena who were reborn and stumbled upon Priscusmal w
                                                     Mael (Aoki) : Commander — Arthia Devoted Wing  │ Xavier ( Vether ) : Sergeant Major — Guardian Host │ Azria ( Reporter — Lead Anchor of Ethylena Network │ Ember ( Xene ) Inventor Professor — Chief Architect & Grand Instructor ) │ Stella ( Lemoni ) : Angel's Housekeeper — Guardian of the Hearth ) 
                                                                                     <p align="center">
                                                                                             Common Angels are called Little Lights ( LL ) Message me to join The Angels as part of arthia's world you could be canon and mentioned to Arthia story / Scenarios !!     
-                            <p align="center">                                                                                    Participants : Wanderer & Haruka
                             <p align="center">
 <img width="100" alt="1000008744" src="https://github.com/user-attachments/assets/9c83cc4e-26e6-410a-8f51-899df321ca6a" />
                                                                        <p align="center">
