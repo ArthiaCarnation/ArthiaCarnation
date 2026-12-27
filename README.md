@@ -20,8 +20,8 @@
                                   Main Song's 
                              <p align="center">
                                      Queen & Poet ノ The Wind ノ Magic ノ Disney Movie ノ Dancing in Dreams ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell
-                                           <details>
                                                      <div align="center">
+                                                                   <details>
            <summary> 💐 </summary>
                                      <p align="center">
 <img width="99" alt="download" src="https://github.com/user-attachments/assets/a264fc8b-6f42-44e7-8577-2f9b2579ba54" /> 
