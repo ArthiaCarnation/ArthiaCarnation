@@ -38,8 +38,10 @@
  <img width="163" alt="spiderman-2099-miguel-o&#39;hara" src="https://github.com/user-attachments/assets/0766d368-eb9b-4c88-9d50-1587cc64193c" />
                                              <img width="160" alt="1000008786" src="https://github.com/user-attachments/assets/30f6b4b2-5584-4234-92d7-89608165c347" />
                                              <p align="center">
-                                                     <img width="720" height="515" alt="1000008806" src="https://github.com/user-attachments/assets/93ef482f-6804-45a1-a03a-c625ce50e1bd" />
-<img width="720" height="581" alt="1000008805" src="https://github.com/user-attachments/assets/ea0ca9d6-884c-422b-b88f-db6226200e39" /
+                                                     Haru??? Irene?? and kev ig..
+                                             <p align="center">
+                                                     <img width="300"alt="1000008806" src="https://github.com/user-attachments/assets/93ef482f-6804-45a1-a03a-c625ce50e1bd" />
+<img width="300"alt="1000008805" src="https://github.com/user-attachments/assets/ea0ca9d6-884c-422b-b88f-db6226200e39" />
                                                      <p align="center">
                                              <div align="center">
                     <details>
