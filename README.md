@@ -74,8 +74,6 @@ Haruka & Wanderer  | Mikyi & Rafayel | Avelina & Lohen
                             <p align="center">
 <img width="500" alt="1000008788" src="https://github.com/user-attachments/assets/d292609d-7141-4a1c-83b8-06d1dea06246" />
                             <p align="center">
-                                <img width="900" alt="1000008804" src="https://github.com/user-attachments/assets/23b2683d-c885-434d-aa9b-68faaf76f5e0" />
-                            <p align="center">
                                                      Haru??? Irene?? and kev ig..
                                              <p align="center">
                                                      <img width="300"alt="1000008806" src="https://github.com/user-attachments/assets/93ef482f-6804-45a1-a03a-c625ce50e1bd" />
