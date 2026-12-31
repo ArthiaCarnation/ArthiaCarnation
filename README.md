@@ -70,6 +70,13 @@ Haruka & Wanderer  | Mikyi & Rafayel | Avelina & Lohen
                     <details>
            <summary>🍃🪷</summary>
                             <p align="center">
+                                    WIP HOK STYLE — VAL MY FAV COMMISSION AMD FRIEND!!
+                            <p align="center">
+<img width="400"alt="1000008837" src="https://github.com/user-attachments/assets/e66c4932-8fe0-414a-9fbe-3eaff9cc57c8" />
+<img width="400" alt="1000008830" src="https://github.com/user-attachments/assets/8d20556d-c3ba-4830-be1c-8d4045858a78" />
+                                    <p align="center">
+                                            <img width="300" alt="1000008826" src="https://github.com/user-attachments/assets/1e9f2e5d-e4ce-4aad-a509-d5247ff7fe30" />
+                            <p align="center">
                                     <img width="500" alt="1000008810" src="https://github.com/user-attachments/assets/febe27ca-4ce8-4484-9f54-ade5f59b6a0a" />
                                                                 <p align="center">                                             <img width="2400" height="316" alt="1001003201" src="https://github.com/user-attachments/assets/7b88ccd2-ab34-40b0-b248-0e15ead16da0" />
                             <p align="center">                                                    Haru??? Irene?? and kev ig..                                             <p align="center">
