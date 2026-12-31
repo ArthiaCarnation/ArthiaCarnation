@@ -70,7 +70,7 @@ Haruka & Wanderer  | Mikyi & Rafayel | Avelina & Lohen
                     <details>
            <summary>🍃🪷</summary>
                             <p align="center">
-                                    WIP HOK STYLE — VAL MY FAV COMMISSION AMD FRIEND!!
+                                    WIP HOK STYLE — VAL MY FAV COMMISSION AMD FRIEND!! Arthia Ang Ganda mo putangina shyet never ko talaga makikita gandahan mo irl no one can replicate you pero shetttt liligawan kita super hard 
                             <p align="center">
 <img width="400"alt="1000008837" src="https://github.com/user-attachments/assets/e66c4932-8fe0-414a-9fbe-3eaff9cc57c8" />
 <img width="400" alt="1000008830" src="https://github.com/user-attachments/assets/8d20556d-c3ba-4830-be1c-8d4045858a78" />
