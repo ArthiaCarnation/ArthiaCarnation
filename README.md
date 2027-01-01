@@ -17,19 +17,19 @@
 <div align="center">
 <table>
 <tr>
-      <td align="center"  width="30%">
-<img width="99" alt="download" src="https://github.com/user-attachments/assets/a264fc8b-6f42-44e7-8577-2f9b2579ba54" />
+    <td align="center"  width="50%">
+<img width="120" alt="download" src="https://github.com/user-attachments/assets/a264fc8b-6f42-44e7-8577-2f9b2579ba54" />
     Queen x Hero X
- <td align="center"  width="30%">
-<img width="100" alt="514b06eb6ab3e674ee9684383dcb6e14" src="https://github.com/user-attachments/assets/f8f93f6e-9e8a-4d36-9507-dcfb585fe66e" /> 
+    <td align="center"  width="50%">
+<img width="120" alt="514b06eb6ab3e674ee9684383dcb6e14" src="https://github.com/user-attachments/assets/f8f93f6e-9e8a-4d36-9507-dcfb585fe66e" /> 
           Sora x Floryn
-  <td align="center"  width="30%">
+    <td align="center"  width="50%">
 <img width="97" alt="730613675-4e1a526e-22b8-4708-bbaa-942adf12bdd6" src="https://github.com/user-attachments/assets/04fa94ec-fe9b-4132-a005-256994ad9269" />
                  WonderWoman x Steve Trevor
- <td align="center"  width="30%">
+    <td align="center"  width="50%">
 <img width="112" alt="Screenshot 2026-12-07 014833" src="https://github.com/user-attachments/assets/59d0bfdc-f8d1-4a08-81ae-b5183ba034ef" />
              Mikyi x Rafayel
- <td align="center"  width="30%">
+    <td align="center"  width="50%">
  <img width="120" alt="hiccup" src="https://github.com/user-attachments/assets/634d4432-3fea-4551-bbde-d59a842e67bf" />
             Hiccup x Astrid
    <td align="center"  width="30%">
@@ -59,6 +59,9 @@
        <td align="center"  width="50%">
 <img width="160" alt="vRjnId" src="https://github.com/user-attachments/assets/3edac9e9-f8a0-4728-9844-fa18eba728f5" /> 
                MJ x Peter 
+                <td align="center"  width="30%">
+<img width="160" alt="1000008786" src="https://github.com/user-attachments/assets/30f6b4b2-5584-4234-92d7-89608165c347" />
+         Hyuna x Luka
  <td align="center"  width="30%">
 <img width="153" alt="across-the-spider-verse-miles-morales" src="https://github.com/user-attachments/assets/6679406e-0170-4019-ae9f-d68e0eb1ea18" />
          Miles x Gwen
@@ -74,9 +77,6 @@
     <td align="center"  width="30%">
  <img width="163" alt="spiderman-2099-miguel-o&#39;hara" src="https://github.com/user-attachments/assets/0766d368-eb9b-4c88-9d50-1587cc64193c" />
             Miguel x Lyla
- <td align="center"  width="30%">
-<img width="160" alt="1000008786" src="https://github.com/user-attachments/assets/30f6b4b2-5584-4234-92d7-89608165c347" />
-         Hyuna x Luka
 </td>
 </tr>
 </table>
