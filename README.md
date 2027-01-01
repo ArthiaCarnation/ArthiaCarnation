@@ -17,7 +17,7 @@
 <div align="center">
 <table>
 <tr>
-    <td align="center"  width="50%">
+    <td align="center"  width="80%">
 <img width="120" alt="download" src="https://github.com/user-attachments/assets/a264fc8b-6f42-44e7-8577-2f9b2579ba54" />
     Queen x Hero X
     <td align="center"  width="50%">
