@@ -227,8 +227,9 @@ Venti’s grin grew quiet but sincere She’d seen right through him
                  <p align="center">
            <video src="https://github.com/user-attachments/assets/617333fa-3d49-42ad-83df-2f71889d0e32">    
 ────꒰ ᧔ෆ᧓ ꒱────
-         <p align="center">
-                <a href="https://open.spotify.com/playlist/5zwJNv1uIQBtxEjyAF0Pcv?si=DzjieVg3TPulUaWFgKTX3Q" target="[M]"<strong> 𝘝𝘌𝘕𝘛𝘏𝘐𝘈 </strong></a> 
+                                  <div align="center">
+                    <details>
+           <summary>  <a href="https://open.spotify.com/playlist/5zwJNv1uIQBtxEjyAF0Pcv?si=DzjieVg3TPulUaWFgKTX3Q" target="[M]"<strong> 𝘝𝘌𝘕𝘛𝘏𝘐𝘈 </strong></a> </summary>
               <p align="center">
             <img width="100" src="https://github.com/user-attachments/assets/31a49874-7fce-4873-8e61-8fa1e7408672" alt=![1000923423]>
 <p align="center">
@@ -301,3 +302,4 @@ Venti’s grin grew quiet but sincere She’d seen right through him
         <p align="center">
                  <video src="https://github.com/user-attachments/assets/25c9d17a-34de-4bb9-b7b8-c33fd20ffbb8"> 
 <video src="https://github.com/user-attachments/assets/9ec04992-c2c7-4f24-a359-b8646db877b7">
+</details>
