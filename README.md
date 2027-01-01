@@ -14,70 +14,105 @@
                                   Main Song's 
                              <p align="center">
                                      Queen & Poet ノ Fairy ノ The Wind ノ Magic ノ Disney Movie ノ Dancing in Dreams ノ Once in a lifetime ノ 10,000 foes ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell
+                                      <div align="center"> 
+               <details>
+                         <summary> Relationship Kins </summary>
 <div align="center">
 <table>
-<tr>
-    <td align="center" width="50%">
-<img width="97" alt="download" src="https://github.com/user-attachments/assets/a264fc8b-6f42-44e7-8577-2f9b2579ba54" /> Queen x Hero X
-    <td align="center" width="50%">
-<img width="90" alt="514b06eb6ab3e674ee9684383dcb6e14" src="https://github.com/user-attachments/assets/f8f93f6e-9e8a-4d36-9507-dcfb585fe66e" /> Sora x Floryn
-    <td align="center" width="50%">
-<img width="90" alt="Screenshot 2026-12-07 014833" src="https://github.com/user-attachments/assets/59d0bfdc-f8d1-4a08-81ae-b5183ba034ef" /> Mikyii x Rafayel 
- <td align="center"  width="50%">
-<img width="97" alt="730613675-4e1a526e-22b8-4708-bbaa-942adf12bdd6" src="https://github.com/user-attachments/assets/04fa94ec-fe9b-4132-a005-256994ad9269" />
-                 WonderWoman x Steve Trevor
-    <td align="center"  width="50%">
- <img width="120" alt="hiccup" src="https://github.com/user-attachments/assets/634d4432-3fea-4551-bbde-d59a842e67bf" />
-            Hiccup x Astrid
-   <td align="center"  width="30%">
- <img width="105" alt="princess-peach-mario" src="https://github.com/user-attachments/assets/d8aa4648-605b-4f33-9756-77acc6815498" />
-           Princess Peach x Mario
- <td align="center"  width="30%">
-<img width="132" alt="fs3KRn" src="https://github.com/user-attachments/assets/cd270dd6-1399-48fd-bc0e-3591877af0f0" /> 
-         Mickey Mouse x Mini Mouse
-  <td align="center"  width="30%">
-<img width="131" alt="jessie-pokemon-james-pokemon" src="https://github.com/user-attachments/assets/3f9c8c92-94c6-450e-9196-924c660e3f16" />  
-          Jessie x James
- <td align="center"  width="30%">
-<img width="132" alt="disney-movies" src="https://github.com/user-attachments/assets/6d6b9e9b-1e1f-4a27-a490-6e404a5a53a0" /> 
-         Felix x Calhoun
-   <td align="center"  width="30%">
-<img width="178" alt="scarlet-scarlet-el-vandimion" src="https://github.com/user-attachments/assets/3cb817d9-58d3-4d5d-86d2-c9d55cc56972" />
-           Scarlet x Julius
-     <td align="center"  width="30%">
-<img width="178" alt="okarun-momo" src="https://github.com/user-attachments/assets/96d01430-6b67-42d3-abe5-00a944c0aca0" />
-             Momo and Okarun
- <td align="center"  width="30%">
-<img width="160" alt="elsa-jack-frost" src="https://github.com/user-attachments/assets/bd31c1b3-66f6-468f-9874-9b8cf12d0d12" /> 
-         Elsa x Jack
-   <td align="center"  width="30%">
-<img width="160" alt="proposal-himmel" src="https://github.com/user-attachments/assets/07786172-24b1-4efc-a035-729175df9b5a" />
-           Frieren x Himmel
-       <td align="center"  width="50%">
-<img width="160" alt="vRjnId" src="https://github.com/user-attachments/assets/3edac9e9-f8a0-4728-9844-fa18eba728f5" /> 
-               MJ x Peter 
-                <td align="center"  width="30%">
-<img width="160" alt="1000008786" src="https://github.com/user-attachments/assets/30f6b4b2-5584-4234-92d7-89608165c347" />
-         Hyuna x Luka
- <td align="center"  width="30%">
-<img width="153" alt="across-the-spider-verse-miles-morales" src="https://github.com/user-attachments/assets/6679406e-0170-4019-ae9f-d68e0eb1ea18" />
-         Miles x Gwen
-   <td align="center"  width="30%">
-<img width="160" alt="greg-beija-rose-steven-universe" src="https://github.com/user-attachments/assets/7bb6867e-e74f-432c-aeca-a74a43a54010" />
-           Rose x Greg
-        <td align="center"  width="30%">
-<img width="160" alt="aot-armin" src="https://github.com/user-attachments/assets/2c746559-3d60-4726-b23e-bb5f332bfd78" />
-                Armin x Annie
-   <td align="center"  width="30%">
-<img width="160" alt="disney-pixar-toy-story-4" src="https://github.com/user-attachments/assets/2c73657f-9752-408e-9680-f0cc43959b4e" /> 
-           Woody x Bo peep
-    <td align="center"  width="30%">
- <img width="163" alt="spiderman-2099-miguel-o&#39;hara" src="https://github.com/user-attachments/assets/0766d368-eb9b-4c88-9d50-1587cc64193c" />
-            Miguel x Lyla
-</td>
-</tr>
+  <tr>
+    <td align="center" width="180">
+      <img src="https://github.com/user-attachments/assets/a264fc8b-6f42-44e7-8577-2f9b2579ba54" width="160" alt="Queen x Hero X" /><br>
+      Queen x Hero X
+    </td>
+    <td align="center" width="180">
+      <img src="https://github.com/user-attachments/assets/f8f93f6e-9e8a-4d36-9507-dcfb585fe66e" width="160" alt="Sora x Floryn" /><br>
+      Sora x Floryn
+    </td>
+    <td align="center" width="180">
+      <img src="https://github.com/user-attachments/assets/59d0bfdc-f8d1-4a08-81ae-b5183ba034ef" width="160" alt="Mikyii x Rafayel" /><br>
+      Mikyii x Rafayel
+    </td>
+    <td align="center" width="180">
+      <img src="https://github.com/user-attachments/assets/04fa94ec-fe9b-4132-a005-256994ad9269" width="160" alt="WonderWoman x Steve Trevor" /><br>
+      WonderWoman x Steve Trevor
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="180">
+      <img src="https://github.com/user-attachments/assets/634d4432-3fea-4551-bbde-d59a842e67bf" width="160" alt="Hiccup x Astrid" /><br>
+      Hiccup x Astrid
+    </td>
+    <td align="center" width="180">
+      <img src="https://github.com/user-attachments/assets/d8aa4648-605b-4f33-9756-77acc6815498" width="160" alt="Princess Peach x Mario" /><br>
+      Princess Peach x Mario
+    </td>
+    <td align="center" width="180">
+      <img src="https://github.com/user-attachments/assets/cd270dd6-1399-48fd-bc0e-3591877af0f0" width="160" alt="Mickey Mouse x Mini Mouse" /><br>
+      Mickey Mouse x Mini Mouse
+    </td>
+    <td align="center" width="180">
+      <img src="https://github.com/user-attachments/assets/3f9c8c92-94c6-450e-9196-924c660e3f16" width="160" alt="Jessie x James" /><br>
+      Jessie x James
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="180">
+      <img src="https://github.com/user-attachments/assets/6d6b9e9b-1e1f-4a27-a490-6e404a5a53a0" width="160" alt="Felix x Calhoun" /><br>
+      Felix x Calhoun
+    </td>
+    <td align="center" width="180">
+      <img src="https://github.com/user-attachments/assets/3cb817d9-58d3-4d5d-86d2-c9d55cc56972" width="160" alt="Scarlet x Julius" /><br>
+      Scarlet x Julius
+    </td>
+    <td align="center" width="180">
+      <img src="https://github.com/user-attachments/assets/96d01430-6b67-42d3-abe5-00a944c0aca0" width="160" alt="Momo and Okarun" /><br>
+      Momo and Okarun
+    </td>
+    <td align="center" width="180">
+      <img src="https://github.com/user-attachments/assets/bd31c1b3-66f6-468f-9874-9b8cf12d0d12" width="160" alt="Elsa x Jack" /><br>
+      Elsa x Jack
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="180">
+      <img src="https://github.com/user-attachments/assets/07786172-24b1-4efc-a035-729175df9b5a" width="160" alt="Frieren x Himmel" /><br>
+      Frieren x Himmel
+    </td>
+    <td align="center" width="180">
+      <img src="https://github.com/user-attachments/assets/3edac9e9-f8a0-4728-9844-fa18eba728f5" width="160" alt="MJ x Peter" /><br>
+      MJ x Peter
+    </td>
+    <td align="center" width="180">
+      <img src="https://github.com/user-attachments/assets/30f6b4b2-5584-4234-92d7-89608165c347" width="160" alt="Hyuna x Luka" /><br>
+      Hyuna x Luka
+    </td>
+    <td align="center" width="180">
+      <img src="https://github.com/user-attachments/assets/6679406e-0170-4019-ae9f-d68e0eb1ea18" width="160" alt="Miles x Gwen" /><br>
+      Miles x Gwen
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="180">
+      <img src="https://github.com/user-attachments/assets/7bb6867e-e74f-432c-aeca-a74a43a54010" width="160" alt="Rose x Greg" /><br>
+      Rose x Greg
+    </td>
+    <td align="center" width="180">
+      <img src="https://github.com/user-attachments/assets/2c746559-3d60-4726-b23e-bb5f332bfd78" width="160" alt="Armin x Annie" /><br>
+      Armin x Annie
+    </td>
+    <td align="center" width="180">
+      <img src="https://github.com/user-attachments/assets/2c73657f-9752-408e-9680-f0cc43959b4e" width="160" alt="Woody x Bo peep" /><br>
+      Woody x Bo peep
+    </td>
+    <td align="center" width="180">
+      <img src="https://github.com/user-attachments/assets/0766d368-eb9b-4c88-9d50-1587cc64193c" width="160" alt="Miguel x Lyla" /><br>
+      Miguel x Lyla
+    </td>
+  </tr>
 </table>
-        
+</div>
+               </details>
+    <div align="center"> 
 ────꒰ ᧔ෆ᧓ ꒱────
                   <div align="center"> 
                <details>
