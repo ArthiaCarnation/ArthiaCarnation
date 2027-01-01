@@ -17,17 +17,16 @@
 <div align="center">
 <table>
 <tr>
-    <td align="center"  width="80%">
-<img width="120" alt="download" src="https://github.com/user-attachments/assets/a264fc8b-6f42-44e7-8577-2f9b2579ba54" />
-    Queen x Hero X
     <td align="center"  width="50%">
-<img width="120" alt="514b06eb6ab3e674ee9684383dcb6e14" src="https://github.com/user-attachments/assets/f8f93f6e-9e8a-4d36-9507-dcfb585fe66e" /> 
+<img width="300" alt="download" src="https://github.com/user-attachments/assets/a264fc8b-6f42-44e7-8577-2f9b2579ba54" /> Queen x Hero X
+    <td align="center"  width="50%">
+<img width="300" alt="514b06eb6ab3e674ee9684383dcb6e14" src="https://github.com/user-attachments/assets/f8f93f6e-9e8a-4d36-9507-dcfb585fe66e" /> 
           Sora x Floryn
     <td align="center"  width="50%">
 <img width="97" alt="730613675-4e1a526e-22b8-4708-bbaa-942adf12bdd6" src="https://github.com/user-attachments/assets/04fa94ec-fe9b-4132-a005-256994ad9269" />
                  WonderWoman x Steve Trevor
     <td align="center"  width="50%">
-<img width="112" alt="Screenshot 2026-12-07 014833" src="https://github.com/user-attachments/assets/59d0bfdc-f8d1-4a08-81ae-b5183ba034ef" />
+<img width="300" alt="Screenshot 2026-12-07 014833" src="https://github.com/user-attachments/assets/59d0bfdc-f8d1-4a08-81ae-b5183ba034ef" />
              Mikyi x Rafayel
     <td align="center"  width="50%">
  <img width="120" alt="hiccup" src="https://github.com/user-attachments/assets/634d4432-3fea-4551-bbde-d59a842e67bf" />
