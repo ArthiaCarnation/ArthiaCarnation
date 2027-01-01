@@ -10,39 +10,88 @@
                   <p align="center">
 <img width="100" alt="pony-town-Bard&#39;s Goddess-laugh-blush-blinking-4x" src="https://github.com/user-attachments/assets/e3368769-ec4d-4b23-8d0d-2f98704f1829" />
 <img width="105" alt="pony-town-NonShare Arthia ! 💍🍃-dance move 3-hearts-blinking-4x" src="https://github.com/user-attachments/assets/370df0c3-2b88-4629-8c39-42f546f9ecf8" />
-                                     <p align="center">
-                                             <img width="200" alt="Screenshot 2026-12-12 212702" src="https://github.com/user-attachments/assets/06d43ad6-b813-4efc-a785-f32e652ef6e7" /> <img width="164" alt="Screenshot 2026-12-12 213133" src="https://github.com/user-attachments/assets/29c90b52-0ca4-4c01-bdd5-c1bb700b2b3d" />
                           <p align="center">
                                   Main Song's 
                              <p align="center">
-                                     Queen & Poet ノ Fairy ノ The Wind ノ Magic ノ Disney Movie ノ Dancing in Dreams ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell
-                                     <p align="center">
-<img width="99" alt="download" src="https://github.com/user-attachments/assets/a264fc8b-6f42-44e7-8577-2f9b2579ba54" /> 
+                                     Queen & Poet ノ Fairy ノ The Wind ノ Magic ノ Disney Movie ノ Dancing in Dreams ノ Once in a lifetime ノ 10,000 foes ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell
+<div align="center">
+<table>
+<tr>
+      <td align="center"  width="30%">
+<img width="99" alt="download" src="https://github.com/user-attachments/assets/a264fc8b-6f42-44e7-8577-2f9b2579ba54" />
+    Queen x Hero X
+ <td align="center"  width="30%">
 <img width="100" alt="514b06eb6ab3e674ee9684383dcb6e14" src="https://github.com/user-attachments/assets/f8f93f6e-9e8a-4d36-9507-dcfb585fe66e" /> 
+          Sora x Floryn
+  <td align="center"  width="30%">
 <img width="97" alt="730613675-4e1a526e-22b8-4708-bbaa-942adf12bdd6" src="https://github.com/user-attachments/assets/04fa94ec-fe9b-4132-a005-256994ad9269" />
+                 WonderWoman x Steve Trevor
+ <td align="center"  width="30%">
 <img width="112" alt="Screenshot 2026-12-07 014833" src="https://github.com/user-attachments/assets/59d0bfdc-f8d1-4a08-81ae-b5183ba034ef" />
- <img width="120" alt="hiccup" src="https://github.com/user-attachments/assets/634d4432-3fea-4551-bbde-d59a842e67bf" /> 
+             Mikyi x Rafayel
+ <td align="center"  width="30%">
+ <img width="120" alt="hiccup" src="https://github.com/user-attachments/assets/634d4432-3fea-4551-bbde-d59a842e67bf" />
+            Hiccup x Astrid
+   <td align="center"  width="30%">
  <img width="105" alt="princess-peach-mario" src="https://github.com/user-attachments/assets/d8aa4648-605b-4f33-9756-77acc6815498" />
+           Princess Peach x Mario
+ <td align="center"  width="30%">
 <img width="132" alt="fs3KRn" src="https://github.com/user-attachments/assets/cd270dd6-1399-48fd-bc0e-3591877af0f0" /> 
-<img width="131" alt="jessie-pokemon-james-pokemon" src="https://github.com/user-attachments/assets/3f9c8c92-94c6-450e-9196-924c660e3f16" />           
+         Mickey Mouse x Mini Mouse
+  <td align="center"  width="30%">
+<img width="131" alt="jessie-pokemon-james-pokemon" src="https://github.com/user-attachments/assets/3f9c8c92-94c6-450e-9196-924c660e3f16" />  
+          Jessie x James
+ <td align="center"  width="30%">
 <img width="132" alt="disney-movies" src="https://github.com/user-attachments/assets/6d6b9e9b-1e1f-4a27-a490-6e404a5a53a0" /> 
+         Felix x Calhoun
+   <td align="center"  width="30%">
 <img width="178" alt="scarlet-scarlet-el-vandimion" src="https://github.com/user-attachments/assets/3cb817d9-58d3-4d5d-86d2-c9d55cc56972" />
+           Scarlet x Julius
+     <td align="center"  width="30%">
 <img width="178" alt="okarun-momo" src="https://github.com/user-attachments/assets/96d01430-6b67-42d3-abe5-00a944c0aca0" />
+             Momo and Okarun
+ <td align="center"  width="30%">
 <img width="160" alt="elsa-jack-frost" src="https://github.com/user-attachments/assets/bd31c1b3-66f6-468f-9874-9b8cf12d0d12" /> 
+         Elsa x Jack
+   <td align="center"  width="30%">
 <img width="160" alt="proposal-himmel" src="https://github.com/user-attachments/assets/07786172-24b1-4efc-a035-729175df9b5a" />
+           Frieren x Himmel
+       <td align="center"  width="50%">
 <img width="160" alt="vRjnId" src="https://github.com/user-attachments/assets/3edac9e9-f8a0-4728-9844-fa18eba728f5" /> 
-<img width="153" alt="across-the-spider-verse-miles-morales" src="https://github.com/user-attachments/assets/6679406e-0170-4019-ae9f-d68e0eb1ea18" /> 
+               MJ x Peter 
+ <td align="center"  width="30%">
+<img width="153" alt="across-the-spider-verse-miles-morales" src="https://github.com/user-attachments/assets/6679406e-0170-4019-ae9f-d68e0eb1ea18" />
+         Miles x Gwen
+   <td align="center"  width="30%">
 <img width="160" alt="greg-beija-rose-steven-universe" src="https://github.com/user-attachments/assets/7bb6867e-e74f-432c-aeca-a74a43a54010" />
+           Rose x Greg
+        <td align="center"  width="30%">
 <img width="160" alt="aot-armin" src="https://github.com/user-attachments/assets/2c746559-3d60-4726-b23e-bb5f332bfd78" />
+                Armin x Annie
+   <td align="center"  width="30%">
 <img width="160" alt="disney-pixar-toy-story-4" src="https://github.com/user-attachments/assets/2c73657f-9752-408e-9680-f0cc43959b4e" /> 
+           Woody x Bo peep
+    <td align="center"  width="30%">
  <img width="163" alt="spiderman-2099-miguel-o&#39;hara" src="https://github.com/user-attachments/assets/0766d368-eb9b-4c88-9d50-1587cc64193c" />
-                                             <img width="160" alt="1000008786" src="https://github.com/user-attachments/assets/30f6b4b2-5584-4234-92d7-89608165c347" />
-                                             <div align="center">
-                    <details>
-           <summary> 🏰⛅ </summary>
-                                          <p align="center">
-                          <img width="260" alt="1000008739" src="https://github.com/user-attachments/assets/18e91181-83b0-4849-8324-8250cf3a0184" />
-                                         <p align="center">
+            Miguel x Lyla
+ <td align="center"  width="30%">
+<img width="160" alt="1000008786" src="https://github.com/user-attachments/assets/30f6b4b2-5584-4234-92d7-89608165c347" />
+         Hyuna x Luka
+</td>
+</tr>
+</table>
+        
+────꒰ ᧔ෆ᧓ ꒱────
+                  <div align="center"> 
+               <details>
+           <summary>   <table border="0"> <tr/> <td align="center" align="left" width="50%">  <img width="160" alt="1000008739" src="https://github.com/user-attachments/assets/18e91181-83b0-4849-8324-8250cf3a0184" /> </td> <td align="center" valign="middle" width="50%">     <img width="165" alt="1000003957" src="https://github.com/user-attachments/assets/2480a70c-7307-4ed0-8016-334998bccede" />
+      </td>
+    </tr>
+  </table> </summary>
+<table border="0"> 
+    <tr/>
+      <td align="center" align="middle" width="30%">
+                                        <br/><br/>
                                                  WELCOME TO ETHYLENA KINGDOM ノ LAND OF LAWTHREN ノ WORLD OF PRISCUSMAL 
   <p align="center">
           Be part of Arthia's Community as Angel's | Will draw everyone at the end of feb 1 — to be seen in Arthia's Story , Scenarios & Drawings
@@ -64,83 +113,80 @@ Haruka & Wanderer  | Mikyi & Rafayel | Avelina & Lohen
                                          <p align="center">
                                             The Five Light Angel's ( FLA )
                                             <p align="center">
-                                                    Mael (Aoki) : Commander — Arthia Devoted Wing  │ Xavier ( Vether ) : Sergeant Major — Guardian Host │ Azria ( Reporter — Lead Anchor of Ethylena Network │ Ember ( Xene ) Inventor Professor — Chief Architect & Grand Instructor ) │ Stella ( Lemoni ) : Angel's Housekeeper — Guardian of the Hearth )                   
-                                            </details>
-                                            <div align="center">
-                    <details>
-           <summary>🍃🪷</summary>
-                            <p align="center">
-                                    WIP HOK STYLE — VAL MY FAV COMMISSION AMD FRIEND!! Arthia Ang Ganda mo putangina shyet never ko talaga makikita gandahan mo irl no one can replicate you pero shetttt liligawan kita super hard I might be drunk later and crying about Arthia parang heartbroken ako I'll always yearn for her Hindi ma kaya ipigil Ang ibig ko sa kanya!!!
-                            <p align="center">
-<img width="400"alt="1000008837" src="https://github.com/user-attachments/assets/e66c4932-8fe0-414a-9fbe-3eaff9cc57c8" />
-<img width="400" alt="1000008830" src="https://github.com/user-attachments/assets/8d20556d-c3ba-4830-be1c-8d4045858a78" />
-                                    <p align="center">
-                                            <img width="300" alt="1000008826" src="https://github.com/user-attachments/assets/1e9f2e5d-e4ce-4aad-a509-d5247ff7fe30" />
-                            <p align="center">
-                                    <img width="500" alt="1000008810" src="https://github.com/user-attachments/assets/febe27ca-4ce8-4484-9f54-ade5f59b6a0a" />
-                                                                <p align="center">                                             <img width="2400" height="316" alt="1001003201" src="https://github.com/user-attachments/assets/7b88ccd2-ab34-40b0-b248-0e15ead16da0" />
-                            <p align="center">                                                    Haru??? Irene?? and kev ig..                                             <p align="center">
-                                                     <img width="300"alt="1000008806" src="https://github.com/user-attachments/assets/93ef482f-6804-45a1-a03a-c625ce50e1bd" />
-<img width="300"alt="1000008805" src="https://github.com/user-attachments/assets/ea0ca9d6-884c-422b-b88f-db6226200e39" />
-                                                     <p align="center">
-                            <p align="center">
-                                    I want to talk about something kind of embarrassing, but also a feeling I got after my friends encouraged me to confess. I honestly thought me being non-sharing about Arthia, my own creation, was just a joke I put out there I didn't want to seem weird for being possessive over my own character. From the beginning, I never liked Venti as extremely as a part of me did, or it's just not that deep. What is deep is that I see myself through him. I've always kinned him ever since I learned how he is. Throughout Arthia's past development, I always focused on her it just felt right to me, like something I naturally wanted to do, because even now it's hard for me to make Venti When I talked to my friends about it, I found some clues as to why I felt like this, though it's hard to explain my feelings. Maybe I wanted someone like Arthia to take care of me physically and emotionally, to be the barrier between me and my negative thoughts. Despite being aroace, I have a strong feeling of yearning for someone like Arthia maybe also because she's just fictional. Whenever I think too deeply about her, it hurts a lot. It's also something I think Venti would feel due to their dynamic what Venti feels is what I feel for Arthia. I don't want to assume I'm delusional, but it brings me a lot of comfort. Another clue is that Arthia has been the one who made me stand up, someone I look up to, who saved me from my mental health struggles. She's the reason I want to improve and thrive, the reason I'm not trying to do reckless things, and the reason my thoughts are so stable. She contributed to myself so much that now I realize I have really strong feelings for her, and that made me feel attached. Whenever I make her lore, a part of me feels like I'm getting to know her through her flaws, and despite that, I love her. The time when someone actually yumeshipped with Arthia, idk I felt like I was being cheated on HELP. I didn't like that before, and I even suppressed my emotions because it felt so invalid. Instead of hiding my feelings out of fear of being judged, I really want to say it to get some relief. I still really like it when people glaze Arthia by complimenting her I have no problem with that in fact, I'd be the one reacting the same way. There's still a line between us where I know she's just fiction, but she's like my anchor, and I'd be happy to turn my yearning for her into love and effort. For now on, I'll show my love for Arthia like Venti will. For this please do not act like venti or arthia Infront of me or act like in a relationship i would be weirdly disgusted
-                                    <p align="center">
-<video src="https://github.com/user-attachments/assets/0c3c7adb-0dd1-4961-bb8f-369fb31a6013">
-                            <p align="center">
-                                    My rentry is down due to the website being problematic please do not support rentry unless you support pro-Israel / Zionist Do not excuse me with separating the art from the creator the creator themselves can gain money from ppl using it
-                                                        <p align="center">
+                                                    Mael (Aoki) : Commander — Arthia Devoted Wing  │ Xavier ( Vether ) : Sergeant Major — Guardian Host │ Azria ( Reporter — Lead Anchor of Ethylena Network │ Ember ( Xene ) Inventor Professor — Chief Architect & Grand Instructor ) │ Stella ( Lemoni ) : Angel's Housekeeper — Guardian of the Hearth )  
+ </td>
+      <td align="center" valign="middle" width="50%">
+                       <br/><br/>       
 Sovereign of Primeval Primacy │ Valkyrie Bride │ The Fifth Primeval │ Supreme Ruler │ Priscusmal's Faith │ Goddess of Eternal Promises - Devotion , Faith , Hope , Trust , and Loyalty │ Former Queen / Ruler of Ethylena Valer │ Descender Goddess (Teyvat Title) │ The Warrior Song │ Embodiment of Life and Law │ Patron of Redemption │ Daughter of Death and Life │ Eutimia Descendant │ The Wind's Bride  
 <p align="center">
 Primeval is short for primordial. Yes  Arthia is an outlander of Teyvat. she refuses to use any of her otherworldly powers while she's there ever since becoming the Primacy, she realized that connecting her true power in a world ruled by Celestia could potentially backfire and put her homeworld, Priscusmal and her people at risk Plus, fighting with just her actual body is a huge advantage for her Because she has deep PTSD from dying in the past the thought of being weak is a massive trigger so relying purely on her natural strength guarantees she'll never be helpless in any situation even if her powers are ever taken away. And standing at 7'1 (7'5 in heels) she doesn't even need magic to take down enemies.
 She only drops by Teyvat once every 500 years and when she does she spends most of her time tagging along with Venti She'll even do random commissions just to pay off his tavern tabs since she doesn't mind him drinking it helps him unwind and stay happy. With their massive size difference (she has 9inch fingers and can literally palm his entire face btw HELPP), it's effortless for her to just scoop him up and take care of him When a fight actually starts her long dress disappears so she has full range of motion. she disguises her insane natural strength as just a heavy "physical-build Geo" setup so people just assume she hits like a truck because of Geo, not because she's a literal Primacy and instead of just throwing punches, she mostly fights with her legs. her kicks have massive reach and ridiculous power 300-800+ tons of force just imagine getting hit by a massive heavy truck that's how it feels 
                <p align="center">
-                               <img width="2912" height="2317" alt="1000008524" src="https://github.com/user-attachments/assets/73947d60-dc7d-47b7-a0ad-18912c57c36b" />
-                                </details>
-                                        <p align="center">
+                               <img width="900" alt="1000008524" src="https://github.com/user-attachments/assets/73947d60-dc7d-47b7-a0ad-18912c57c36b" />    
+   <p align="center">
+              ────   
+                                      <p align="center">
+                       <video src="https://github.com/user-attachments/assets/0c3c7adb-0dd1-4961-bb8f-369fb31a6013">
+ </a>
+      </td>
+    </tr>
+  </table>
+</div>
+<div align="center">
+</details>
+
+        
+<div align="center">        
+<table border="0"> 
+    <tr/>
+      <td align="center" align="middle" width="50%">
+                                        <br/><br/>
                                                " My Angel Snowflake " Art by — Izu
-                                        <p align="center">
+                                     <br/><br/>
                                                 <img width="500" alt="1000008688" src="https://github.com/user-attachments/assets/2feda9ca-686c-4f9b-95ad-59779f2bf463" />
-                  <p align="center"> 
+                 <br/><br/>
                           Gifted By Miko — Art by Akiesha  " The loveliest blossom " 
-                          <p align="center">
+                            <br/><br/>
                                   <img width="400" alt="1000999770" src="https://github.com/user-attachments/assets/79ca5a43-b021-47d8-8ab1-907c47c647d3" />
-          <p align="center">
+           <br/><br/>
                           Venthia Anniversary 11 / 06 / 26
-                  <p align="center">
+                   <br/><br/>
                           " Come , my goddess! Our four windborne have set the stage for us. " — Art by Xingzhu / Svezda  
-                  <p align="center">
+                   <br/><br/>
                 <img width="3792" height="1779" alt="1000006596" src="https://github.com/user-attachments/assets/558b5b90-06af-442d-bc24-b21f9247a195" />
-                          <p align="center">
+                        <br/><br/>
                                   Five years since our promise has began — Art by Val 
-                          <p align="center">     
+                      <br/><br/>   
                                   <img width="500" alt="1000006601" src="https://github.com/user-attachments/assets/adb39c34-1bec-4c51-9e20-89e0825e8b63" />
-                                  <p align="center">
-                                          <img width="100" alt="1000008071" src="https://github.com/user-attachments/assets/a8df3d43-a022-4454-a14a-368ad6726bb5" />
-                                          
-<img width="100" alt="1000008072" src="https://github.com/user-attachments/assets/49358c0b-3fdd-4955-85d6-b7ce2c7bbc1f" />
-<p align="center">
+                               <br/><br/>
       Arthia O'Hara x AI Venti
-                      <p align="center">
+                  <br/><br/>
            <img width="200" alt="1000006543" src="https://github.com/user-attachments/assets/d4695a0c-d7a5-4edd-bee8-04fb5c93c8be" />              
-                         <p align="center">
+                          <br/><br/>
                           <img width="500" alt="1000006545" src="https://github.com/user-attachments/assets/88e758c6-c756-4f9b-bc7d-6c887847e6d9" />
-                      <p align="center">
-         <p align="center">
+                    <br/><br/>
                  " The Goddess Sanctuary " ART BY — @uzziahkarl 
-                 <p align="center">
+              <br/><br/>
                  " The wind carries many song, but mine will only find it's melody when you find your rest. Only then, will I bloom like the cecilia's in the wind " 
-                 <p align="center">
+          <br/><br/>
                          <img width="600" alt="1000004439" src="https://github.com/user-attachments/assets/e524a380-8e40-40d6-a30b-f87e70a0ea1f" />
-                              <p align="center">
-    <img width="300" alt="1000031190" src="https://github.com/user-attachments/assets/54e642d6-f6cc-4595-a7d8-ea221211a5f8" />
-                                          <p align="center">
-                                             — Arthia and Venti switch flowers on their rings to symbolize their love for one another. Arthia wears Venti’s Cecilia, and Venti wears Arthia’s Carnation. It symbolizes that their love is not just about themselves but about honoring and protecting one another. A sign of unity, devotion, and carrying a piece of each other’s soul.     
-         <p align="center">
-<img width="600" alt="Screenshot_25" src="https://github.com/user-attachments/assets/729217fc-e453-4953-b2f2-1a6f3334e9c7" />
-                 <p align="center">
-                       ART BY Xingzhu / Svezda !! 
                <p align="center">
+                     ART BY @TOSHIUII ON TIKTOK !!
+        <br/><br/>
+          ────
+          <br/><br/>
+                 <img width="500" alt="51538" src="https://github.com/user-attachments/assets/47e84760-a7a3-4464-8f7d-9877198d0aca" />
+             </td>
+      <td align="center" valign="middle" width="50%">
+                       <br/><br/>
+    <img width="300" alt="1000031190" src="https://github.com/user-attachments/assets/54e642d6-f6cc-4595-a7d8-ea221211a5f8" />
+                                          <br/><br/>
+                                             — Arthia and Venti switch flowers on their rings to symbolize their love for one another. Arthia wears Venti’s Cecilia, and Venti wears Arthia’s Carnation. It symbolizes that their love is not just about themselves but about honoring and protecting one another. A sign of unity, devotion, and carrying a piece of each other’s soul.     
+         <br/><br/>
+<img width="600" alt="Screenshot_25" src="https://github.com/user-attachments/assets/729217fc-e453-4953-b2f2-1a6f3334e9c7" />
+                  <br/><br/>
+                       ART BY Xingzhu / Svezda !! 
+               <br/><br/>
                      Our Promise : Their Love and Devotion
                        <p align="center">
                          ────
@@ -153,34 +199,33 @@ I became her sanctuary her light, her warmth , her peace.
                                                    <p align="center">
 Only I can soothe her with a song crafted from my heart, sung meant for only her alone..
 She is the world’s strength…for I am the one who holds her when she finally lets herself be fragile.
-   <p align="center">
+    <br/><br/>
             <img width="500" alt="1000001989" src="https://github.com/user-attachments/assets/2e5749ac-ed9c-439a-8a85-f7328ca630af" />
-            <p align="center">
+      <br/><br/>
       ART BY @Mmags Sy (FB)
-      <p align="center">
+      <br/><br/>
                      Only Us From Our Scared Vows
-                       <p align="center">
+                      <br/><br/>
                          ────
-                <p align="center">
+              <br/><br/>
                       I felt the world fall apart until only he remained.
 His breath brushed my skin like a prayer warm, steady, unhurried, as if touching me was the most sacred.
-                      <p align="center">
+                     <br/><br/>
 Every part of me softened.
 Every doubt, every burden, every storm inside me melted.
-                            <p align="center">
+                         <br/><br/>
 There was no duty, no divinity… only the warmth of his hands and the gentle truth of being seen. In that fragile warmth I let myself fall into him completely.                         
-        <p align="center">
-                  <p align="center">
+        <br/><br/>
                      Venthia Anniversary   11 / 06 / 25
-                  <p align="center">
+               <br/><br/>
                   <img width="500" alt="1000000457" src="https://github.com/user-attachments/assets/027c8ccb-3480-4e62-a5d4-fc664f3b1b05" />
-      <p align="center">
+      <br/><br/>
          Book 1 Our Promise : The Bard and His Goddess 
-              <p align="center">
+              <br/><br/>
     Freedom was supposed to mean following your own heart... but right now his heart was pointing straight toward her.
-                      <p align="center">
+                     <br/><br/>
     ────
-            <p align="right">
+          <br/><br/>
     “Venti…” she repeated tasting the name like it carried weight Her eyes softened “You seem… different I can feel something within you only gods carry that kind of power”
 <p align="left">
 Venti’s grin grew quiet but sincere She’d seen right through him
@@ -189,45 +234,47 @@ Venti’s grin grew quiet but sincere She’d seen right through him
 “Your voice” Arthia replied “The way you sang for the children this morning it carried warmth, not just melody You gave them peace.” Her tone softened almost like she was confessing admiration. Then turning her gaze away again she asked “What are you doing here truly?” Her words hit him deeper than he expected He wasn’t used to being seen like that not for what he gave but for what he meant. He chuckled softly leaning back with a sigh
 <p align="left">
 “I could say I was following destiny" His eyes glimmered as he added softly “…and it led me right to you.”         
-              <p align="center">
-      <img width="500" alt="1000001346" src="https://github.com/user-attachments/assets/3e17f874-6a82-4c64-9a2c-32b618109139" />
-                       <p align="center">
-                     ART BY @TOSHIUII ON TIKTOK !!
-          <p align="center">
-          ────
-         <p align="center">
-                 <img width="500" alt="51538" src="https://github.com/user-attachments/assets/47e84760-a7a3-4464-8f7d-9877198d0aca" />
-                 <p align="center">
+         <br/><br/>
+         <img width="600" alt="1000001346" src="https://github.com/user-attachments/assets/3e17f874-6a82-4c64-9a2c-32b618109139" />
+  </a>
+      </td>
+    </tr>
+  </table>
+</div>
+ <div align="center">
+<div align="center">
+<table border="0"> 
+    <tr/>
+      <td align="center" align="middle" width="50%">
   ART BY SERENDIPITY
-         <p align="center">
+            <br/><br/>
                  <img width="400" alt="1000002352" src="https://github.com/user-attachments/assets/8e130acf-bdb7-4d17-a71f-bd9308741697" />
-        <p align="center">
+         <br/><br/>
                 <img width="300" alt="1000004754" src="https://github.com/user-attachments/assets/5918f67b-d16e-4ef0-881d-ff3216b73fc5" />
  <img width="300" alt="1000003505" src="https://github.com/user-attachments/assets/e4256ffb-3a53-4731-add6-bdbce6d55f37" />
-              <p align="center">
+                  <br/><br/>
 <img width="360" src="https://github.com/user-attachments/assets/90b2e27c-bce5-4b14-abe1-62fcfa5f4713" alt=![tumblr_e094526814a51d4eafcdb9d060fe8f78_10f5a22b_640]>
 <img width="370" src="https://github.com/user-attachments/assets/d103ec07-d782-47da-b1b6-e6436b450669" alt=![nameless-bard]> 
-                       <p align="center">
+                       <br/><br/>
        <img width="130" alt="pony-town-My Heaven! (NamelessBard) 💌🏹-sit-blinking-toy476-4x" src="https://github.com/user-attachments/assets/359d6f7e-9d70-4ed6-9f99-b0c380345122" />
         <img width="130" alt="pony-town-My Dove! (Viviana) 🎸🌺-sit-blinking-4x" src="https://github.com/user-attachments/assets/e5aacc36-1fc2-440b-a677-03e5f79dd85a" />
-  <p align="center">
+    <br/><br/>
 ────꒰ა ♡ ໒꒱────
-  <p align="center">
+    <br/><br/>
 ʚ 💌🌺 x 🏹🕊️ ɞ
-  <p align="center">
+    <br/><br/>
 𝙈𝚊𝚒𝚍𝚎𝚗 ✗ 𝙍𝚎𝚋𝚎𝚕 │ 𝓥𝘪𝘷𝘪𝘢𝘯𝘢 ✗ 𝓝𝘢𝘮𝘦𝘭𝘦𝘴𝘴 𝓑𝘢𝘳𝘥  ╭ 𝘏𝘪𝘮𝘮𝘦𝘭 ╯
-  <p align="center">
+    <br/><br/>
 𝙻𝚘𝚟𝚎𝙰𝚛𝚛𝚘𝚠 
-<p align="center">
+    <br/><br/>
    Lowkey ─ NIKI ノ I hear a symphony ─ CODY FRY ノ About you ─ The 1975 ノ Roi / Mai ─ Videoclub
-<p align="left">
- " If this is our last night , will you sing to me one last time? "
-<p align="Right">
-" I’ll sing of you, Of the girl who taught a rebel to believe in the morning sky even beyond the storm barrier. "
-                 <p align="center">
-           <video src="https://github.com/user-attachments/assets/617333fa-3d49-42ad-83df-2f71889d0e32">    
-────꒰ ᧔ෆ᧓ ꒱────
-                                  <div align="center">
+               </a>
+      </td>
+    </tr>
+  </table>
+</div>
+<div align="center">
+<div align="center">
                     <details>
            <summary>  <a href="https://open.spotify.com/playlist/5zwJNv1uIQBtxEjyAF0Pcv?si=DzjieVg3TPulUaWFgKTX3Q" target="[M]"<strong> 𝘝𝘌𝘕𝘛𝘏𝘐𝘈 </strong></a> </summary>
               <p align="center">
@@ -271,9 +318,7 @@ Venti’s grin grew quiet but sincere She’d seen right through him
                          <p align="center">
               <img width="400" src="https://github.com/user-attachments/assets/35432c07-b908-4346-8f3d-3e7e685ae1f0" alt=![1000935713]>
                                  <p align="center">
-                 <img width="400" alt="1000003957" src="https://github.com/user-attachments/assets/2480a70c-7307-4ed0-8016-334998bccede" />
-                                 <p align="center">
-                 <img width="600" alt="1000004757" src="https://github.com/user-attachments/assets/b532bd6f-c953-4abd-834c-371b84002409" />
+                                          <img width="500"" alt="1000004757" src="https://github.com/user-attachments/assets/b532bd6f-c953-4abd-834c-371b84002409" 
          <p align="center">            
                                                          <p align="center">
                                 <img width="487" height="262" alt="Screenshot_12" src="https://github.com/user-attachments/assets/026ac43a-2b22-4049-a0d5-351adfc7caba" />
