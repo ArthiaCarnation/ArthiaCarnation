@@ -270,7 +270,7 @@ Venti’s grin grew quiet but sincere She’d seen right through him
                          <p align="center">
               <img width="400" src="https://github.com/user-attachments/assets/35432c07-b908-4346-8f3d-3e7e685ae1f0" alt=![1000935713]>
                                  <p align="center">
-                 <img width="500" alt="1000004134" src="https://github.com/user-attachments/assets/f94caa1b-e315-455f-9788-8f7af9855264" />
+                 <img width="400" alt="1000003957" src="https://github.com/user-attachments/assets/2480a70c-7307-4ed0-8016-334998bccede" />
                                  <p align="center">
                  <img width="600" alt="1000004757" src="https://github.com/user-attachments/assets/b532bd6f-c953-4abd-834c-371b84002409" />
          <p align="center">            
