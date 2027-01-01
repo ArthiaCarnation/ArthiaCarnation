@@ -112,8 +112,9 @@
 </table>
 </div>
                </details>
-    <div align="center"> 
+  <p align="center">   
 ────꒰ ᧔ෆ᧓ ꒱────
+            <p align="center">
                   <div align="center"> 
                <details>
            <summary>   <table border="0"> <tr/> <td align="center" align="left" width="50%">  <img width="160" alt="1000008739" src="https://github.com/user-attachments/assets/18e91181-83b0-4849-8324-8250cf3a0184" /> </td> <td align="center" valign="middle" width="50%">     <img width="165" alt="1000003957" src="https://github.com/user-attachments/assets/2480a70c-7307-4ed0-8016-334998bccede" />
