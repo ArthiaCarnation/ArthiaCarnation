@@ -102,8 +102,9 @@
             $\textcolor{#F9FFDA}{\textsf{--}}\textcolor{#FCECE5}{\textsf{-- }}\textcolor{#FFDAEF}{\textsf{<}}\textcolor{#C2EAF7}{\textsf{3}}\textcolor{#78FFF6}{\textsf{ --}}\textcolor{#77FFD8}{\textsf{--}}\textcolor{#77FFBF}{\textsf{}}$<br><br>
             $\textcolor{#F9FFDA}{\textsf{BASE : You }}\textcolor{#FCECE5}{\textsf{may create your}}$<br>
             $\textcolor{#FFDAEF}{\textsf{own Sea Angel }}\textcolor{#C2EAF7}{\textsf{type as a }}\textcolor{#78FFF6}{\textsf{choi}}\textcolor{#77FFD8}{\textsf{ce }}\textcolor{#77FFBF}{\textsf{!}}$<br><br>
-            <img width="500" alt="1000008737" src="https://github.com/user-attachments/assets/18737a8c-c3ff-488e-b604-cae0e3fb41ce"><br><br>
-            $\textcolor{#F9FFDA}{\textsf{Th}}\textcolor{#FCECE5}{\textsf{e }}\textcolor{#FFDAEF}{\textsf{Fi}}\textcolor{#C2EAF7}{\textsf{ve }}\textcolor{#78FFF6}{\textsf{Li}}\textcolor{#77FFD8}{\textsf{ght }}\textcolor{#77FFBF}{\textsf{Angel's ( FLA )}}$<br><br>
+           <img width="400" alt="760879686-18737a8c-c3ff-488e-b604-cae0e3fb41ce-transparent" src="https://github.com/user-attachments/assets/ebf5e278-c903-4727-b30d-f8f707d35aa8" />
+><br><br>
+        $\textcolor{#F9FFDA}{\textsf{Th}}\textcolor{#FCECE5}{\textsf{e }}\textcolor{#FFDAEF}{\textsf{Fi}}\textcolor{#C2EAF7}{\textsf{ve }}\textcolor{#78FFF6}{\textsf{Li}}\textcolor{#77FFD8}{\textsf{ght }}\textcolor{#77FFBF}{\textsf{Angel's ( FLA )}}$<br><br>
             $\textcolor{#F9FFDA}{\textsf{Mael (Aoki) : Commander - Arthia Devoted Wing}}$<br>
             $\textcolor{#FCECE5}{\textsf{Xavier ( Vether ) : Sergeant Major - Guardian Host}}$<br>
             $\textcolor{#FFDAEF}{\textsf{Azria ( Reporter - Lead Anchor of Ethylena Network )}}$<br>
