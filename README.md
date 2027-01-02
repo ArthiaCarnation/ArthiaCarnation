@@ -230,73 +230,107 @@
   </details>
 </div>
 <p align="center">$\textcolor{#F9FFDA}{\textsf{──}}\textcolor{#FCECE5}{\textsf{──}}\textcolor{#FFDAEF}{\textsf{꒰ }}\textcolor{#C2EAF7}{\textsf{᧔ෆ᧓}}\textcolor{#78FFF6}{\textsf{ ꒱}}\textcolor{#77FFD8}{\textsf{──}}\textcolor{#77FFBF}{\textsf{──}}$ </p>
+
 <div align="center">
   <table>
     <tr>
       <td align="center" width="50%">
         $\textcolor{#F9FFDA}{\textsf{" My }}\textcolor{#FCECE5}{\textsf{Angel }}\textcolor{#FFDAEF}{\textsf{Snowflake "}}\textcolor{#C2EAF7}{\textsf{ Art }}\textcolor{#78FFF6}{\textsf{by }}\textcolor{#77FFD8}{\textsf{— }}\textcolor{#77FFBF}{\textsf{Izu}}$<br><br>
-        <img width="500" alt="1000008688" src="https://github.com/user-attachments/assets/2feda9ca-686c-4f9b-95ad-59779f2bf463"><br><br>
-        $\textcolor{#F9FFDA}{\textsf{Gifted By }}\textcolor{#FCECE5}{\textsf{Miko — }}\textcolor{#FFDAEF}{\textsf{Art by }}\textcolor{#C2EAF7}{\textsf{Akiesha }}\textcolor{#78FFF6}{\textsf{" The }}\textcolor{#77FFD8}{\textsf{loveliest }}\textcolor{#77FFBF}{\textsf{blossom "}}$<br><br>
-        <img width="400" alt="1000999770" src="https://github.com/user-attachments/assets/79ca5a43-b021-47d8-8ab1-907c47c647d3"><br><br>
+        <img width="320" alt="1000008688" src="https://github.com/user-attachments/assets/2feda9ca-686c-4f9b-95ad-59779f2bf463"><br><br>
+        $\textcolor{#F9FFDA}{\textsf{Gifted By }}\textcolor{#FCECE5}{\textsf{Miko — }}\textcolor{#FFDAEF}{\textsf{Art by }}\textcolor{#C2EAF7}{\textsf{Akiesha}}$<br>
+        $\textcolor{#78FFF6}{\textsf{" The }}\textcolor{#77FFD8}{\textsf{loveliest }}\textcolor{#77FFBF}{\textsf{blossom "}}$<br><br>
+        <img width="300" alt="1000999770" src="https://github.com/user-attachments/assets/79ca5a43-b021-47d8-8ab1-907c47c647d3"><br><br>
         $\textcolor{#F9FFDA}{\textsf{Ven}}\textcolor{#FCECE5}{\textsf{thia }}\textcolor{#FFDAEF}{\textsf{Anni}}\textcolor{#C2EAF7}{\textsf{versa}}\textcolor{#78FFF6}{\textsf{ry }}\textcolor{#77FFD8}{\textsf{11 / 06}}\textcolor{#77FFBF}{\textsf{ / 26}}$<br><br>
-        $\textcolor{#F9FFDA}{\textsf{" Come, my goddess! }}\textcolor{#FCECE5}{\textsf{Our four windborne }}\textcolor{#FFDAEF}{\textsf{have set the }}\textcolor{#C2EAF7}{\textsf{stage for us. " }}\textcolor{#78FFF6}{\textsf{— Art by }}\textcolor{#77FFD8}{\textsf{Xingzhu / }}\textcolor{#77FFBF}{\textsf{Svezda}}$<br><br>
-        <img width="3792" height="1779" alt="1000006596" src="https://github.com/user-attachments/assets/558b5b90-06af-442d-bc24-b21f9247a195"><br><br>
-        $\textcolor{#F9FFDA}{\textsf{Five years }}\textcolor{#FCECE5}{\textsf{since our }}\textcolor{#FFDAEF}{\textsf{promise has }}\textcolor{#C2EAF7}{\textsf{began — }}\textcolor{#78FFF6}{\textsf{Art }}\textcolor{#77FFD8}{\textsf{by }}\textcolor{#77FFBF}{\textsf{Val}}$<br><br>
-        <img width="500" alt="1000006601" src="https://github.com/user-attachments/assets/adb39c34-1bec-4c51-9e20-89e0825e8b63"><br><br>
+        $\textcolor{#F9FFDA}{\textsf{" Come, my goddess! }}\textcolor{#FCECE5}{\textsf{Our four windborne}}$<br>
+        $\textcolor{#FFDAEF}{\textsf{have set the }}\textcolor{#C2EAF7}{\textsf{stage for us. "}}$<br>
+        $\textcolor{#78FFF6}{\textsf{— Art by }}\textcolor{#77FFD8}{\textsf{Xingzhu / }}\textcolor{#77FFBF}{\textsf{Svezda}}$<br><br>
+        <img width="340" alt="1000006596" src="https://github.com/user-attachments/assets/558b5b90-06af-442d-bc24-b21f9247a195"><br><br>
+        $\textcolor{#F9FFDA}{\textsf{Five years }}\textcolor{#FCECE5}{\textsf{since our }}\textcolor{#FFDAEF}{\textsf{promise has}}$<br>
+        $\textcolor{#C2EAF7}{\textsf{began — }}\textcolor{#78FFF6}{\textsf{Art }}\textcolor{#77FFD8}{\textsf{by }}\textcolor{#77FFBF}{\textsf{Val}}$<br><br>
+        <img width="320" alt="1000006601" src="https://github.com/user-attachments/assets/adb39c34-1bec-4c51-9e20-89e0825e8b63"><br><br>
         $\textcolor{#F9FFDA}{\textsf{Ar}}\textcolor{#FCECE5}{\textsf{thia }}\textcolor{#FFDAEF}{\textsf{O'Ha}}\textcolor{#C2EAF7}{\textsf{ra x }}\textcolor{#78FFF6}{\textsf{AI }}\textcolor{#77FFD8}{\textsf{Ven}}\textcolor{#77FFBF}{\textsf{ti}}$<br><br>
-        <img width="200" alt="1000006543" src="https://github.com/user-attachments/assets/d4695a0c-d7a5-4edd-bee8-04fb5c93c8be">
-        <img width="500" alt="1000006545" src="https://github.com/user-attachments/assets/88e758c6-c756-4f9b-bc7d-6c887847e6d9"><br><br>
-        $\textcolor{#F9FFDA}{\textsf{" The }}\textcolor{#FCECE5}{\textsf{Goddess }}\textcolor{#FFDAEF}{\textsf{Sanctuary " }}\textcolor{#C2EAF7}{\textsf{ART }}\textcolor{#78FFF6}{\textsf{BY — }}\textcolor{#77FFD8}{\textsf{@uzziah}}\textcolor{#77FFBF}{\textsf{karl}}$<br><br>
-        $\textcolor{#F9FFDA}{\textsf{" The wind carries many song, }}\textcolor{#FCECE5}{\textsf{but mine will only find it's melody }}\textcolor{#FFDAEF}{\textsf{when you find your rest. }}\textcolor{#C2EAF7}{\textsf{Only then, will I bloom }}\textcolor{#78FFF6}{\textsf{like the }}\textcolor{#77FFD8}{\textsf{cecilia's in }}\textcolor{#77FFBF}{\textsf{the wind "}}$<br><br>
-        <img width="600" alt="1000004439" src="https://github.com/user-attachments/assets/e524a380-8e40-40d6-a30b-f87e70a0ea1f"><br>
+        <img width="140" alt="1000006543" src="https://github.com/user-attachments/assets/d4695a0c-d7a5-4edd-bee8-04fb5c93c8be">
+        <img width="200" alt="1000006545" src="https://github.com/user-attachments/assets/88e758c6-c756-4f9b-bc7d-6c887847e6d9"><br><br>
+        $\textcolor{#F9FFDA}{\textsf{" The }}\textcolor{#FCECE5}{\textsf{Goddess }}\textcolor{#FFDAEF}{\textsf{Sanctuary "}}$<br>
+        $\textcolor{#C2EAF7}{\textsf{ART }}\textcolor{#78FFF6}{\textsf{BY — }}\textcolor{#77FFD8}{\textsf{@uzziah}}\textcolor{#77FFBF}{\textsf{karl}}$<br><br>
+        $\textcolor{#F9FFDA}{\textsf{" The wind carries many song,}}$<br>
+        $\textcolor{#FCECE5}{\textsf{but mine will only find it's melody}}$<br>
+        $\textcolor{#FFDAEF}{\textsf{when you find your rest.}}$<br>
+        $\textcolor{#C2EAF7}{\textsf{Only then, will I bloom}}$<br>
+        $\textcolor{#78FFF6}{\textsf{like the }}\textcolor{#77FFD8}{\textsf{cecilia's in }}\textcolor{#77FFBF}{\textsf{the wind "}}$<br><br>
+        <img width="340" alt="1000004439" src="https://github.com/user-attachments/assets/e524a380-8e40-40d6-a30b-f87e70a0ea1f"><br>
         $\textcolor{#F9FFDA}{\textsf{ART }}\textcolor{#FCECE5}{\textsf{BY }}\textcolor{#FFDAEF}{\textsf{@TOS}}\textcolor{#C2EAF7}{\textsf{HIUII }}\textcolor{#78FFF6}{\textsf{ON }}\textcolor{#77FFD8}{\textsf{TIK}}\textcolor{#77FFBF}{\textsf{TOK !!}}$<br><br>
         $\textcolor{#F9FFDA}{\textsf{─}}\textcolor{#FCECE5}{\textsf{─}}\textcolor{#FFDAEF}{\textsf{─}}\textcolor{#C2EAF7}{\textsf{─}}\textcolor{#78FFF6}{\textsf{─}}\textcolor{#77FFD8}{\textsf{─}}\textcolor{#77FFBF}{\textsf{─}}$<br><br>
-        <img width="500" alt="51538" src="https://github.com/user-attachments/assets/47e84760-a7a3-4464-8f7d-9877198d0aca">
+        <img width="320" alt="51538" src="https://github.com/user-attachments/assets/47e84760-a7a3-4464-8f7d-9877198d0aca">
       </td>
       <td align="center" valign="middle" width="50%">
-        <img width="300" alt="1000031190" src="https://github.com/user-attachments/assets/54e642d6-f6cc-4595-a7d8-ea221211a5f8"><br><br>
-        $\textcolor{#F9FFDA}{\textsf{— Arthia and Venti switch flowers on their rings to symbolize their love for one another. }}\textcolor{#FCECE5}{\textsf{Arthia wears Venti’s Cecilia, and Venti wears Arthia’s Carnation. }}\textcolor{#FFDAEF}{\textsf{It symbolizes that their love is not just about themselves }}\textcolor{#C2EAF7}{\textsf{but about honoring and protecting one another. }}\textcolor{#78FFF6}{\textsf{A sign of unity, }}\textcolor{#77FFD8}{\textsf{devotion, and carrying }}\textcolor{#77FFBF}{\textsf{a piece of each other’s soul.}}$<br><br>
-        <img width="600" alt="Screenshot_25" src="https://github.com/user-attachments/assets/729217fc-e453-4953-b2f2-1a6f3334e9c7"><br><br>
+        <img width="260" alt="1000031190" src="https://github.com/user-attachments/assets/54e642d6-f6cc-4595-a7d8-ea221211a5f8"><br><br>
+        $\textcolor{#F9FFDA}{\textsf{— Arthia and Venti switch flowers}}$<br>
+        $\textcolor{#FCECE5}{\textsf{on their rings to symbolize their love}}$<br>
+        $\textcolor{#FFDAEF}{\textsf{for one another. Arthia wears Venti’s Cecilia,}}$<br>
+        $\textcolor{#C2EAF7}{\textsf{and Venti wears Arthia’s Carnation.}}$<br>
+        $\textcolor{#78FFF6}{\textsf{A sign of unity, devotion,}}$<br>
+        $\textcolor{#77FFD8}{\textsf{and carrying a piece}}$<br>
+        $\textcolor{#77FFBF}{\textsf{of each other’s soul.}}$<br><br>
+        <img width="340" alt="Screenshot_25" src="https://github.com/user-attachments/assets/729217fc-e453-4953-b2f2-1a6f3334e9c7"><br><br>
         $\textcolor{#F9FFDA}{\textsf{ART }}\textcolor{#FCECE5}{\textsf{BY }}\textcolor{#FFDAEF}{\textsf{Xing}}\textcolor{#C2EAF7}{\textsf{zhu / }}\textcolor{#78FFF6}{\textsf{Svez}}\textcolor{#77FFD8}{\textsf{da }}\textcolor{#77FFBF}{\textsf{!!}}$<br><br>
         $\textcolor{#F9FFDA}{\textsf{Our }}\textcolor{#FCECE5}{\textsf{Promise : }}\textcolor{#FFDAEF}{\textsf{Their }}\textcolor{#C2EAF7}{\textsf{Love }}\textcolor{#78FFF6}{\textsf{and }}\textcolor{#77FFD8}{\textsf{Devo}}\textcolor{#77FFBF}{\textsf{tion}}$<br>
         $\textcolor{#F9FFDA}{\textsf{─}}\textcolor{#FCECE5}{\textsf{─}}\textcolor{#FFDAEF}{\textsf{─}}\textcolor{#C2EAF7}{\textsf{─}}\textcolor{#78FFF6}{\textsf{─}}\textcolor{#77FFD8}{\textsf{─}}\textcolor{#77FFBF}{\textsf{─}}$<br>
-        $\textcolor{#F9FFDA}{\textsf{In her restless solitude… every storm, every fought, }}$<br>
-        $\textcolor{#FCECE5}{\textsf{she weeps on her own throne. A goddess crowned in sorrow, }}$<br>
-        $\textcolor{#FFDAEF}{\textsf{yet pretending the weights upon her shoulders did not crush her bones. }}$<br>
-        $\textcolor{#C2EAF7}{\textsf{Yet even in her silence, she longs for someone who sees }}$<br>
-        $\textcolor{#78FFF6}{\textsf{her beyond the title she carries. }}$<br>
-        $\textcolor{#77FFD8}{\textsf{I became her sanctuary her light, her warmth, her peace. }}$<br>
-        $\textcolor{#77FFBF}{\textsf{"Such a heavy heart, my goddess… Why carry it alone? }}$<br>
-        $\textcolor{#F9FFDA}{\textsf{You hold storms meant for a thousand worlds. Let me be the gentle one, }}$<br>
-        $\textcolor{#FCECE5}{\textsf{The song that steadies your heart as the world waits for you to breathe again." }}$<br>
-        $\textcolor{#FFDAEF}{\textsf{Only I can soothe her with a song crafted from my heart, }}$<br>
-        $\textcolor{#C2EAF7}{\textsf{sung meant for only her alone.. }}$<br>
-        $\textcolor{#78FFF6}{\textsf{She is the world’s strength…for I am the one who holds her when }}$<br>
-        $\textcolor{#77FFD8}{\textsf{she finally lets herself be fragile.}}$<br><br>
-        <img width="500" alt="1000001989" src="https://github.com/user-attachments/assets/2e5749ac-ed9c-439a-8a85-f7328ca630af"><br><br>
+        $\textcolor{#F9FFDA}{\textsf{In her restless solitude… every storm,}}$<br>
+        $\textcolor{#FCECE5}{\textsf{every fought, she weeps on her own throne.}}$<br>
+        $\textcolor{#FFDAEF}{\textsf{A goddess crowned in sorrow,}}$<br>
+        $\textcolor{#C2EAF7}{\textsf{yet pretending the weights}}$<br>
+        $\textcolor{#78FFF6}{\textsf{upon her shoulders did not crush her bones.}}$<br>
+        $\textcolor{#77FFD8}{\textsf{Yet even in her silence, she longs}}$<br>
+        $\textcolor{#77FFBF}{\textsf{for someone who sees her beyond the title.}}$<br>
+        $\textcolor{#F9FFDA}{\textsf{I became her sanctuary, her light, her peace.}}$<br>
+        $\textcolor{#FCECE5}{\textsf{"Such a heavy heart, my goddess…}}$<br>
+        $\textcolor{#FFDAEF}{\textsf{Why carry it alone? You hold storms}}$<br>
+        $\textcolor{#C2EAF7}{\textsf{meant for a thousand worlds.}}$<br>
+        $\textcolor{#78FFF6}{\textsf{Let me be the gentle one, the song that}}$<br>
+        $\textcolor{#77FFD8}{\textsf{steadies your heart as you breathe again."}}$<br>
+        $\textcolor{#77FFBF}{\textsf{She holds her fragility only for me.}}$<br><br>
+        <img width="320" alt="1000001989" src="https://github.com/user-attachments/assets/2e5749ac-ed9c-439a-8a85-f7328ca630af"><br><br>
         $\textcolor{#F9FFDA}{\textsf{ART }}\textcolor{#FCECE5}{\textsf{BY }}\textcolor{#FFDAEF}{\textsf{@Mm}}\textcolor{#C2EAF7}{\textsf{ags }}\textcolor{#78FFF6}{\textsf{Sy }}\textcolor{#77FFD8}{\textsf{(F}}\textcolor{#77FFBF}{\textsf{B)}}$<br><br>
         $\textcolor{#F9FFDA}{\textsf{Only }}\textcolor{#FCECE5}{\textsf{Us }}\textcolor{#FFDAEF}{\textsf{From }}\textcolor{#C2EAF7}{\textsf{Our }}\textcolor{#78FFF6}{\textsf{Sca}}\textcolor{#77FFD8}{\textsf{red }}\textcolor{#77FFBF}{\textsf{Vows}}$<br><br>
         $\textcolor{#F9FFDA}{\textsf{─}}\textcolor{#FCECE5}{\textsf{─}}\textcolor{#FFDAEF}{\textsf{─}}\textcolor{#C2EAF7}{\textsf{─}}\textcolor{#78FFF6}{\textsf{─}}\textcolor{#77FFD8}{\textsf{─}}\textcolor{#77FFBF}{\textsf{─}}$<br><br>
-        $\textcolor{#F9FFDA}{\textsf{I felt the world }}\textcolor{#FCECE5}{\textsf{fall apart until }}\textcolor{#FFDAEF}{\textsf{only }}\textcolor{#C2EAF7}{\textsf{he }}\textcolor{#78FFF6}{\textsf{re}}\textcolor{#77FFD8}{\textsf{main}}\textcolor{#77FFBF}{\textsf{ed.}}$<br>
-        $\textcolor{#F9FFDA}{\textsf{His breath brushed my skin like a prayer }}\textcolor{#FCECE5}{\textsf{warm, steady, unhurried, }}\textcolor{#FFDAEF}{\textsf{as if touching me }}\textcolor{#C2EAF7}{\textsf{was the }}\textcolor{#78FFF6}{\textsf{most }}\textcolor{#77FFD8}{\textsf{sac}}\textcolor{#77FFBF}{\textsf{red.}}$<br><br>
-        $\textcolor{#F9FFDA}{\textsf{Ev}}\textcolor{#FCECE5}{\textsf{ery }}\textcolor{#FFDAEF}{\textsf{part }}\textcolor{#C2EAF7}{\textsf{of }}\textcolor{#78FFF6}{\textsf{me }}\textcolor{#77FFD8}{\textsf{soft}}\textcolor{#77FFBF}{\textsf{ened.}}$<br>
-        $\textcolor{#F9FFDA}{\textsf{Every doubt, every burden, }}\textcolor{#FCECE5}{\textsf{every storm inside me }}\textcolor{#FFDAEF}{\textsf{mel}}\textcolor{#C2EAF7}{\textsf{ted.}}$<br><br>
-        $\textcolor{#78FFF6}{\textsf{There was no duty, no divinity… }}\textcolor{#77FFD8}{\textsf{only the warmth of his hands and the gentle truth of being seen. }}\textcolor{#77FFBF}{\textsf{In that fragile warmth I let myself fall into him completely.}}$<br><br>
+        $\textcolor{#F9FFDA}{\textsf{I felt the world fall apart}}$<br>
+        $\textcolor{#FCECE5}{\textsf{until only he remained.}}$<br>
+        $\textcolor{#FFDAEF}{\textsf{His breath brushed my skin like a prayer,}}$<br>
+        $\textcolor{#C2EAF7}{\textsf{warm, steady, unhurried,}}$<br>
+        $\textcolor{#78FFF6}{\textsf{as if touching me}}$<br>
+        $\textcolor{#77FFD8}{\textsf{was the most}}$<br>
+        $\textcolor{#77FFBF}{\textsf{sacred.}}$<br><br>
+        $\textcolor{#F9FFDA}{\textsf{Every part of me softened.}}$<br>
+        $\textcolor{#FCECE5}{\textsf{Every doubt, every burden,}}$<br>
+        $\textcolor{#FFDAEF}{\textsf{every storm inside me melted.}}$<br>
+        $\textcolor{#C2EAF7}{\textsf{There was no duty, no divinity…}}$<br>
+        $\textcolor{#78FFF6}{\textsf{only the warmth of his hands}}$<br>
+        $\textcolor{#77FFD8}{\textsf{and the gentle truth of being seen.}}$<br>
+        $\textcolor{#77FFBF}{\textsf{I let myself fall into him completely.}}$<br><br>
         $\textcolor{#F9FFDA}{\textsf{Ven}}\textcolor{#FCECE5}{\textsf{thia }}\textcolor{#FFDAEF}{\textsf{Anni}}\textcolor{#C2EAF7}{\textsf{versa}}\textcolor{#78FFF6}{\textsf{ry }}\textcolor{#77FFD8}{\textsf{11 / 06}}\textcolor{#77FFBF}{\textsf{ / 25}}$<br><br>
-        <img width="500" alt="1000000457" src="https://github.com/user-attachments/assets/027c8ccb-3480-4e62-a5d4-fc664f3b1b05"><br><br>
-        $\textcolor{#F9FFDA}{\textsf{Book 1 }}\textcolor{#FCECE5}{\textsf{Our Promise : }}\textcolor{#FFDAEF}{\textsf{The }}\textcolor{#C2EAF7}{\textsf{Bard }}\textcolor{#78FFF6}{\textsf{and }}\textcolor{#77FFD8}{\textsf{His }}\textcolor{#77FFBF}{\textsf{Goddess}}$<br><br>
-        $\textcolor{#F9FFDA}{\textsf{Freedom was supposed to mean following your own heart... }}\textcolor{#FCECE5}{\textsf{but right now his heart }}\textcolor{#FFDAEF}{\textsf{was pointing }}\textcolor{#C2EAF7}{\textsf{straight }}\textcolor{#78FFF6}{\textsf{to}}\textcolor{#77FFD8}{\textsf{ward }}\textcolor{#77FFBF}{\textsf{her.}}$<br><br>
+        <img width="320" alt="1000000457" src="https://github.com/user-attachments/assets/027c8ccb-3480-4e62-a5d4-fc664f3b1b05"><br><br>
+        $\textcolor{#F9FFDA}{\textsf{Book 1 }}\textcolor{#FCECE5}{\textsf{Our Promise : }}\textcolor{#FFDAEF}{\textsf{The }}\textcolor{#C2EAF7}{\textsf{Bard}}$<br>
+        $\textcolor{#78FFF6}{\textsf{and }}\textcolor{#77FFD8}{\textsf{His }}\textcolor{#77FFBF}{\textsf{Goddess}}$<br><br>
+        $\textcolor{#F9FFDA}{\textsf{Freedom was supposed to mean}}$<br>
+        $\textcolor{#FCECE5}{\textsf{following your own heart...}}$<br>
+        $\textcolor{#FFDAEF}{\textsf{but right now his heart}}$<br>
+        $\textcolor{#C2EAF7}{\textsf{was pointing straight}}$<br>
+        $\textcolor{#78FFF6}{\textsf{toward }}\textcolor{#77FFD8}{\textsf{her.}}$<br><br>
         $\textcolor{#F9FFDA}{\textsf{─}}\textcolor{#FCECE5}{\textsf{─}}\textcolor{#FFDAEF}{\textsf{─}}\textcolor{#C2EAF7}{\textsf{─}}\textcolor{#78FFF6}{\textsf{─}}\textcolor{#77FFD8}{\textsf{─}}\textcolor{#77FFBF}{\textsf{─}}$<br><br>
-        $\textcolor{#F9FFDA}{\textsf{“Venti…” she repeated tasting the name like it carried weight }}\textcolor{#FCECE5}{\textsf{Her eyes softened “You seem… different }}\textcolor{#FFDAEF}{\textsf{I can feel something within you }}\textcolor{#C2EAF7}{\textsf{only gods carry that kind of power”}}$<br>
-        $\textcolor{#78FFF6}{\textsf{Venti’s grin grew quiet but sincere }}\textcolor{#77FFD8}{\textsf{She’d seen }}\textcolor{#77FFBF}{\textsf{right through him}}$<br>
-        $\textcolor{#F9FFDA}{\textsf{“Oh? you’ve got quite the eye” }}\textcolor{#FCECE5}{\textsf{he said lowering his voice }}\textcolor{#FFDAEF}{\textsf{“What gave me away?”}}$<br>
-        $\textcolor{#C2EAF7}{\textsf{“Your voice” Arthia replied “The way you sang for the children this morning it carried warmth, not just melody You gave them peace.” }}\textcolor{#78FFF6}{\textsf{Her tone softened almost like she was confessing admiration. Then turning her gaze away again she asked “What are you doing here truly?” }}\textcolor{#77FFD8}{\textsf{Her words hit him deeper than he expected He wasn’t used to being seen like that not for what he gave but for what he meant. }}\textcolor{#77FFBF}{\textsf{He chuckled softly leaning back with a sigh}}$<br>
-        $\textcolor{#F9FFDA}{\textsf{“I could say I was following destiny" }}\textcolor{#FCECE5}{\textsf{His eyes glimmered as he added softly }}\textcolor{#FFDAEF}{\textsf{“…and it }}\textcolor{#C2EAF7}{\textsf{led }}\textcolor{#78FFF6}{\textsf{me }}\textcolor{#77FFD8}{\textsf{right to }}\textcolor{#77FFBF}{\textsf{you.”}}$<br><br>
-        <img width="600" alt="1000001346" src="https://github.com/user-attachments/assets/3e17f874-6a82-4c64-9a2c-32b618109139">
+        $\textcolor{#F9FFDA}{\textsf{“Venti…” she repeated tasting the name.}}$<br>
+        $\textcolor{#FCECE5}{\textsf{Her eyes softened. “You seem different—}}$<br>
+        $\textcolor{#FFDAEF}{\textsf{I can feel power only gods carry.”}}$<br>
+        $\textcolor{#C2EAF7}{\textsf{Venti’s grin grew quiet but sincere.}}$<br>
+        $\textcolor{#78FFF6}{\textsf{“What gave me away?” he asked softly.}}$<br>
+        $\textcolor{#77FFD8}{\textsf{“Your voice—it gave them peace.”}}$<br>
+        $\textcolor{#77FFBF}{\textsf{“Destiny led me right to you.”}}$<br><br>
+        <img width="340" alt="1000001346" src="https://github.com/user-attachments/assets/3e17f874-6a82-4c64-9a2c-32b618109139">
       </td>
     </tr>
   </table>
 </div>
+
 
 <div align="center">
   <table>
