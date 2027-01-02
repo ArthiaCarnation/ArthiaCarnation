@@ -111,7 +111,7 @@
           $\textcolor{#DE85BD}{\textsf{WELCOME TO ETHYLENA KINGDOM ノ LAND }}$$\textcolor{#95CDFF}{\textsf{OF LAWTHREN ノ WORLD OF PRISCUSMAL}}$<br><br>
           $\textcolor{#DE85BD}{\textsf{Be part of Arthia's Community as Angel's | Will draw everyone }}$$\textcolor{#95CDFF}{\textsf{at the end of feb 1 — to be seen in Arthia's Story, Scenarios \& Drawings}}$<br><br>
           $\textcolor{#DE85BD}{\textsf{Message me on my ATA or PT requires discord or email to send your drawing | My Base can be traced over ノ One or more are allowed ノ Make sure to add noticeable }}$$\textcolor{#95CDFF}{\textsf{features and colors ノ Taken Characters will not be duplicated | You may put your Angel's in any platform as long as i'm mentioned ノ Purpose of this event is to be seen and be apart of Arthia's Community \textasciitilde}}$<br><br>
-          $\textcolor{#DE85BD}{\textsf{You will be called }}$$\textcolor{#EFAAD4}{\textsf{𝗟𝗶𝘁𝘁𝗹𝗲 𝗟}}$$\textcolor{#D0E8FF}{\textsf{𝗶𝗴𝗵𝘁 𝗔}}$$\textcolor{#95CDFF}{\textsf{𝗻𝗴𝗲𝗹'𝘀}}$<br><br>
+          $\textcolor{#DE85BD}{\textsf{You will be called 𝗟𝗶𝘁𝘁𝗹𝗲 𝗟}}$$\textcolor{#95CDFF}{\textsf{𝗶𝗴𝗵𝘁 𝗔𝗻𝗴𝗲𝗹'𝘀}}$<br><br>
           $\textcolor{#DE85BD}{\textsf{Haruka \& Wanderer | Mikyi }}$$\textcolor{#95CDFF}{\textsf{\& Rafayel | Avelina \& Lohen}}$<br><br>
           <img width="200" alt="1000008744" src="https://github.com/user-attachments/assets/9c83cc4e-26e6-410a-8f51-899df321ca6a">
           <img width="200" alt="Untitled665_20261227205107" src="https://github.com/user-attachments/assets/6d31cd9a-357f-407a-8922-9483b73cd245">
@@ -156,7 +156,7 @@
         <img width="600" alt="1000004439" src="https://github.com/user-attachments/assets/e524a380-8e40-40d6-a30b-f87e70a0ea1f"><br>
         $\textcolor{#DE85BD}{\textsf{ART BY @TOSHIUII }}$$\textcolor{#95CDFF}{\textsf{ON TIKTOK !!}}$<br><br>
         $\textcolor{#DE85BD}{\textsf{──}}$$\textcolor{#95CDFF}{\textsf{──}}$<br><br>
-        <img width="500" alt="51538" src="https://github.com/user-attachments/assets/47e84760-a7a3-4464-8f7d-9877198d0aca">
+        <img width="500" alt="51538" src="https://github.com/user-attachments/assets/47e84760-a7a3-4664-8f7d-9877198d0aca">
       </td>
       <td align="center" valign="middle" width="50%">
         <img width="300" alt="1000031190" src="https://github.com/user-attachments/assets/54e642d6-f6cc-4595-a7d8-ea221211a5f8"><br><br>
@@ -266,4 +266,5 @@
     <video src="https://github.com/user-attachments/assets/9ec04992-c2c7-4f24-a359-b8646db877b7"></video>
   </details>
 </div>
+
 
