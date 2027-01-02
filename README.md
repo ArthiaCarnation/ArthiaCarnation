@@ -59,19 +59,13 @@
 </div>
 <div align="center">
  <details>
-    <summary>
-      <table border="0">
-        <tr>
-          <td align="center" width="30%">
-            <img width="100" alt="1000008739" src="https://github.com/user-attachments/assets/18e91181-83b0-4849-8324-8250cf3a0184">
-          </td>
-        </tr>
-      </table>
+    <summary> 🪷🍃
     </summary>
     <div align="center">
       <table>
         <tr>
           <td align="center" width="50%">
+             <img width="200" alt="1000008739" src="https://github.com/user-attachments/assets/18e91181-83b0-4849-8324-8250cf3a0184">
             $\textcolor{#F9FFDA}{\textsf{WELCOME TO ETHYLENA KINGDOM}}$<br>
             $\textcolor{#FCECE5}{\textsf{/ LAND OF LAWTHREN /}}$<br>
             $\textcolor{#FFDAEF}{\textsf{WORLD OF PRISCUSMAL}}$<br><br>
@@ -395,7 +389,7 @@ $\textcolor{#FCECE5}{\textsf{it led me right to you.”}}$
 </div>
 <div align="center">
   <details>
-    <summary>🪷🍃</summary>
+    <summary>💐</summary>
     <br>
     <img width="100" src="https://github.com/user-attachments/assets/31a49874-7fce-4873-8e61-8fa1e7408672" alt="1000923423"><br>
     <img width="250" src="https://github.com/user-attachments/assets/7912e46b-3214-4be5-8b2a-bb7b54045169" alt="ezgif-7-f864e75b8b"><br>
