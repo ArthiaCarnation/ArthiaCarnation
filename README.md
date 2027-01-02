@@ -98,15 +98,11 @@
   </details>
 </div>
 
-<p align="center">$\textcolor{#FFDAEF}{\textsf{────꒰ }}\textcolor{#F1DCF2}{\textsf{᧔ෆ᧓}}\textcolor{#C0E1FF}{\textsf{ ꒱────}}$</p>
-
 <div align="center">
  <details>
     <summary>
       <table border="0"> <tr/> <td align="center" align="left" width="50%">  
-      <img width="160" alt="1000008739" src="https://github.com/user-attachments/assets/18e91181-83b0-4849-8324-8250cf3a0184">
- <td align="center" align="left" width="50%">  
-      <img width="165" alt="1000003957" src="https://github.com/user-attachments/assets/2480a70c-7307-4ed0-8016-334998bccede">
+      <img width="100" alt="1000008739" src="https://github.com/user-attachments/assets/18e91181-83b0-4849-8324-8250cf3a0184">
          </td>
   </table> 
     </summary>
@@ -151,7 +147,7 @@ $\textcolor{#FFDAEF}{\textsf{Mael (Aoki) : Commander - Arthia Devoted Wing | Xav
     </table>
   </details>
 </div>
-
+<p align="center">$\textcolor{#FFDAEF}{\textsf{────꒰ }}\textcolor{#F1DCF2}{\textsf{᧔ෆ᧓}}\textcolor{#C0E1FF}{\textsf{ ꒱────}}$</p>
 <div align="center">
   <table>
     <tr>
