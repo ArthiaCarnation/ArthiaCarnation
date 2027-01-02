@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="#top"><strong>𝗔𝗥𝗧𝗛𝗜𝗔</strong></a> ノ
-  <a href="#top"><strong>𝗟𝗢𝗥𝗘</strong></a> ノ
+   <a href=""><strong>𝗔𝗥𝗧𝗛𝗜𝗔</strong></a> ノ
+  <a href=""><strong>𝗟𝗢𝗥𝗘</strong></a> ノ
   <a href="https://drive.google.com/drive/folders/1NZzrNNeBVdOyZfIBEYXZQ12AEawxclCP"><strong>𝗔𝗥𝗧 𝗖𝗢𝗟𝗟𝗘𝗖𝗧𝗜𝗢𝗡</strong></a> ノ
   <a href="https://primacyarthia.atabook.org/"><strong>𝗔𝗧𝗔</strong></a>
 </p>
@@ -27,20 +27,36 @@
     <img src="https://readme-typing-svg.demolab.com?font=Serif&duration=4000&pause=1000&color=C0E1FF&vCenter=true&width=650&lines=Even+the+wind+slows+down+just+to+admire+the+way+you+bloom." alt="Typing SVG">
   </a>
 </div>
-
 <div align="left">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Serif&duration=4000&pause=1000&color=FFDAEF&vCenter=true&width=450&lines=I+only+ever+bloom+for+you." alt="Typing SVG">
   </a>
 </div>
-<p align="center">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312ms4jxtdqzufcqz77w3zj72dn4&cover_image=true&theme=natemoo-re&show_offline=false&background_color=e665b0&interchange=false&profanity=false&hide_remaster=false&bar_color=ff99df&bar_color_cover=true" alt="spotify-github-profile">
+<div align="center">
+  <details>
+    <summary>
+      <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312ms4jxtdqzufcqz77w3zj72dn4&cover_image=true&theme=natemoo-re&show_offline=false&background_color=e665b0&interchange=false&profanity=false&hide_remaster=false&bar_color=ff99df&bar_color_cover=true" alt="spotify-github-profile">
+    </summary>
+    <p align="center"><a href="https://open.spotify.com/playlist/5zwJNv1uIQBtxEjyAF0Pcv?si=DzjieVg3TPulUaWFgKTX3Q"><strong>𝘝𝘌𝘕𝘛𝘏𝘐𝘈</strong></a></p>
+    <p align="center">$\textcolor{#FFDAEF}{\textsf{Main }}\textcolor{#F1DCF2}{\textsf{Song'}}\textcolor{#C0E1FF}{\textsf{s}}$</p>
+    <p align="center"><p align="center">
+  $\textcolor{#FFDAEF}{\textsf{Queen \& Poet ノ }}$
+  $\textcolor{#FFDAEF}{\textsf{Fairy ノ}}$
+  $\textcolor{#FFDAEF}{\textsf{The Wind ノ }}$
+  $\textcolor{#F1DCF2}{\textsf{Magic ノ }}$
+  $\textcolor{#F1DCF2}{\textsf{Disney Movie ノ }}$
+  $\textcolor{#F1DCF2}{\textsf{Dancing in Dreams ノ}}$
+  $\textcolor{#F1DCF2}{\textsf{Once in a lifetime ノ }}$
+  $\textcolor{#C0E1FF}{\textsf{10,000 foes ノ }}$
+  $\textcolor{#C0E1FF}{\textsf{A Thousand Years ノ }}$
+  $\textcolor{#C0E1FF}{\textsf{Missing Piece ノ }}$
+  $\textcolor{#C0E1FF}{\textsf{Story of a warrior ノ }}$
+  $\textcolor{#C0E1FF}{\textsf{Chosen One ノ}}$
+  $\textcolor{#C0E1FF}{\textsf{Elements — }}$
+  $\textcolor{#C0E1FF}{\textsf{John Michael Howell}}$
 </p>
-<p align="center"><a href="https://open.spotify.com/playlist/5zwJNv1uIQBtxEjyAF0Pcv?si=DzjieVg3TPulUaWFgKTX3Q"><strong>𝘝𝘌𝘕𝘛𝘏𝘐𝘈</strong></a>
-<p align="center">$\textcolor{#FFDAEF}{\textsf{Main }}\textcolor{#F1DCF2}{\textsf{Song'}}\textcolor{#C0E1FF}{\textsf{s}}$</p>
-
-<p align="center">$\textcolor{#FFDAEF}{\textsf{Queen \& Poet ノ Fairy ノ The Wind ノ Magic ノ}}\textcolor{#F1DCF2}{\textsf{ Disney Movie ノ Dancing in Dreams ノ Once in a lifetime ノ 10,000 foes ノ}}\textcolor{#C0E1FF}{\textsf{ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell}}$</p>
-
+  </details>
+</div>
 <div align="center">
   <details>
     <summary>$\textcolor{#FFDAEF}{\textsf{Rela}}\textcolor{#F1DCF2}{\textsf{tions}}\textcolor{#C0E1FF}{\textsf{hip Kins}}$</summary>
@@ -89,7 +105,6 @@
  <td align="center" align="left" width="50%">  
       <img width="165" alt="1000003957" src="https://github.com/user-attachments/assets/2480a70c-7307-4ed0-8016-334998bccede">
          </td>
-    </tr>
   </table> 
     </summary>
     <br>
@@ -98,29 +113,29 @@
         <td align="center" width="30%">
           <img width="200" alt="Screenshot 2027-01-02 142046" src="https://github.com/user-attachments/assets/e79d397d-02cd-4454-848f-1b410b70c941">
           <img width="200" alt="IMG_20270102_141844" src="https://github.com/user-attachments/assets/9de841fc-a79a-4043-bab3-5eeab3a64468">
-          <br><br>$\textcolor{#FFDAEF}{\textsf{WIP }}\textcolor{#F1DCF2}{\textsf{BY VA}}\textcolor{#C0E1FF}{\textsf{L HUHUASHDU}}$<br><br>
+          <br><br> WIP ART BY VAL <br><br>
           <img width="300" alt="Screenshot 2027-01-02 142355" src="https://github.com/user-attachments/assets/d678c285-e938-45f2-9cb9-50e82432db33">
           <img width="300" alt="Messenger_creation_6BF58741-FD3B-41C3-AD50-46ABC9C46AE6" src="https://github.com/user-attachments/assets/e4c9661f-50b9-49ed-8894-0af5f3edc10b">
         </td>
-      </tr>
     </table>
     <br>
+   <div align="center">
     <table>
       <tr>
-        <td align="center" width="30%">
-          $\textcolor{#FFDAEF}{\textsf{WELCOME TO ETHYLENA}}\textcolor{#F1DCF2}{\textsf{ KINGDOM ノ LAND OF}}\textcolor{#C0E1FF}{\textsf{ LAWTHREN ノ WORLD OF PRISCUSMAL}}$<br><br>
-          $\textcolor{#FFDAEF}{\textsf{Be part of Arthia's Community}}\textcolor{#F1DCF2}{\textsf{ as Angel's | Will draw everyone at}}\textcolor{#C0E1FF}{\textsf{ the end of feb 1 — to be seen in Arthia's Story, Scenarios \& Drawings}}$<br><br>
-          $\textcolor{#FFDAEF}{\textsf{Message me on my ATA or PT requires discord or email to send your drawing | My Base can be traced over ノ One or more are allowed ノ}}\textcolor{#F1DCF2}{\textsf{ Make sure to add noticeable features and colors ノ Taken Characters will not be duplicated | You may put your Angel's in any platform as long as i'm mentioned ノ}}\textcolor{#C0E1FF}{\textsf{ Purpose of this event is to be seen and be apart of Arthia's Community ~}}$<br><br>
-          $\textcolor{#FFDAEF}{\textsf{You will }}\textcolor{#F1DCF2}{\textsf{be called 𝗟𝗶𝘁}}\textcolor{#C0E1FF}{\textsf{𝘁𝗹𝗲 𝗟𝗶𝗴𝗵𝘁 𝗔𝗻𝗴𝗲𝗹'𝘀}}$<br><br>
+        <td align="center" width="50%">
+              $\textcolor{#FFDAEF}{\textsf{WELCOME TO ETHYLENA}}\textcolor{#F1DCF2}{\textsf{ KINGDOM / LAND OF}}\textcolor{#C0E1FF}{\textsf{ LAWTHREN / WORLD OF PRISCUSMAL}}$<br><br>
+          $\textcolor{#FFDAEF}{\textsf{Be part of Arthia's Community}}\textcolor{#F1DCF2}{\textsf{ as Angel's | Will draw everyone at}}\textcolor{#C0E1FF}{\textsf{ the end of feb 1 - to be seen in Arthia's Story, Scenarios \& Drawings}}$<br><br>
+          $\textcolor{#FFDAEF}{\textsf{Message me on my ATA or PT requires discord or email to send your drawing | My Base can be traced over / One or more are allowed /}}\textcolor{#F1DCF2}{\textsf{ Make sure to add noticeable features and colors / Taken Characters will not be duplicated | You may put your Angel's in any platform as long as i'm mentioned /}}\textcolor{#C0E1FF}{\textsf{ Purpose of this event is to be seen and be apart of Arthia's Community}}$<br><br>
+          $\textcolor{#FFDAEF}{\textsf{You will }}\textcolor{#F1DCF2}{\textsf{be called }}\textcolor{#C0E1FF}{\textsf{Little Light Angel's}}$<br><br>
           $\textcolor{#FFDAEF}{\textsf{Haruka \& }}\textcolor{#F1DCF2}{\textsf{Wanderer | Mikyi}}\textcolor{#C0E1FF}{\textsf{ \& Rafayel | Avelina \& Lohen}}$<br><br>
           <img width="200" alt="1000008744" src="https://github.com/user-attachments/assets/9c83cc4e-26e6-410a-8f51-899df321ca6a">
           <img width="200" alt="Untitled665_20261227205107" src="https://github.com/user-attachments/assets/6d31cd9a-357f-407a-8922-9483b73cd245">
           <img width="290" alt="1000008747" src="https://github.com/user-attachments/assets/9093593b-44b8-4c3d-afd6-8832f884f8a3"><br><br>
-          $\textcolor{#FFDAEF}{\textsf{────ა }}\textcolor{#F1DCF2}{\textsf{♡}}\textcolor{#C0E1FF}{\textsf{ ໒────}}$<br><br>
+          $\textcolor{#FFDAEF}{\textsf{---- }}\textcolor{#F1DCF2}{\textsf{<3}}\textcolor{#C0E1FF}{\textsf{ ----}}$<br><br>
           $\textcolor{#FFDAEF}{\textsf{BASE : You }}\textcolor{#F1DCF2}{\textsf{may create your }}\textcolor{#C0E1FF}{\textsf{own Sea Angel type as a choice !}}$<br><br>
           <img width="500" alt="1000008737" src="https://github.com/user-attachments/assets/18737a8c-c3ff-488e-b604-cae0e3fb41ce"><br><br>
-          $\textcolor{#FFDAEF}{\textsf{The Five }}\textcolor{#F1DCF2}{\textsf{Light Angel's}}\textcolor{#C0E1FF}{\textsf{ ( FLA )}}$<br><br>
-          $\textcolor{#FFDAEF}{\textsf{Mael (Aoki) : Commander — Arthia Devoted Wing │ Xavier ( Vether ) : Sergeant Major — Guardian Host │}}\textcolor{#F1DCF2}{\textsf{ Azria ( Reporter — Lead Anchor of Ethylena Network │ Ember ( Xene ) Inventor Professor — Chief Architect \& Grand Instructor ) │}}\textcolor{#C0E1FF}{\textsf{ Stella ( Lemoni ) : Angel's Housekeeper — Guardian of the Hearth )}$
+            $\textcolor{#FFDAEF}{\textsf{The Five }}\textcolor{#F1DCF2}{\textsf{Light Angel's}}\textcolor{#C0E1FF}{\textsf{ ( FLA )}}$<br><br>
+$\textcolor{#FFDAEF}{\textsf{Mael (Aoki) : Commander - Arthia Devoted Wing | Xavier ( Vether ) : Sergeant Major - Guardian Host |}}\textcolor{#F1DCF2}{\textsf{ Azria ( Reporter - Lead Anchor of Ethylena Network ) | Ember ( Xene ) : Inventor Professor - Chief Architect \& Grand Instructor |}}\textcolor{#C0E1FF}{\textsf{ Stella ( Lemoni ) : Angel's Housekeeper - Guardian of the Hearth}}$
         </td>
         <td align="center" valign="middle" width="50%">
           $\textcolor{#FFDAEF}{\textsf{Sovereign of Primeval Primacy │ Valkyrie Bride │ The Fifth Primeval │ Supreme Ruler │ Priscusmal's Faith │}}\textcolor{#F1DCF2}{\textsf{ Goddess of Eternal Promises - Devotion, Faith, Hope, Trust, and Loyalty │ Former Queen / Ruler of Ethylena Valer │ Descender Goddess (Teyvat Title) │}}\textcolor{#C0E1FF}{\textsf{ The Warrior Song │ Embodiment of Life and Law │ Patron of Redemption │ Daughter of Death and Life │ Eutimia Descendant │ The Wind's Bride}}$<br><br>
@@ -130,7 +145,6 @@
           $\textcolor{#FFDAEF}{\textsf{─}}\textcolor{#F1DCF2}{\textsf{─}}\textcolor{#C0E1FF}{\textsf{──}}$<br><br>
           <video src="https://github.com/user-attachments/assets/0c3c7adb-0dd1-4961-bb8f-369fb31a6013"></video>
         </td>
-      </tr>
     </table>
   </details>
 </div>
