@@ -18,10 +18,6 @@
 </p>
 
 <p align="center">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312ms4jxtdqzufcqz77w3zj72dn4&cover_image=true&theme=natemoo-re&show_offline=false&background_color=e665b0&interchange=false&profanity=false&hide_remaster=false&bar_color=ff99df&bar_color_cover=true" alt="spotify-github-profile">
-</p>
-
-<p align="center">
   <img width="100" alt="pony-town-Bard's Goddess-laugh-blush-blinking-4x" src="https://github.com/user-attachments/assets/e3368769-ec4d-4b23-8d0d-2f98704f1829">
   <img width="105" alt="pony-town-NonShare Arthia ! 💍🍃-dance move 3-hearts-blinking-4x" src="https://github.com/user-attachments/assets/370df0c3-2b88-4629-8c39-42f546f9ecf8">
 </p>
@@ -37,7 +33,10 @@
     <img src="https://readme-typing-svg.demolab.com?font=Serif&duration=4000&pause=1000&color=FFDAEF&vCenter=true&width=450&lines=I+only+ever+bloom+for+you." alt="Typing SVG">
   </a>
 </div>
-
+<p align="center">
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312ms4jxtdqzufcqz77w3zj72dn4&cover_image=true&theme=natemoo-re&show_offline=false&background_color=e665b0&interchange=false&profanity=false&hide_remaster=false&bar_color=ff99df&bar_color_cover=true" alt="spotify-github-profile">
+</p>
+<p align="center"><a href="https://open.spotify.com/playlist/5zwJNv1uIQBtxEjyAF0Pcv?si=DzjieVg3TPulUaWFgKTX3Q"><strong>𝘝𝘌𝘕𝘛𝘏𝘐𝘈</strong></a>
 <p align="center">$\textcolor{#FFDAEF}{\textsf{Main }}\textcolor{#F1DCF2}{\textsf{Song'}}\textcolor{#C0E1FF}{\textsf{s}}$</p>
 
 <p align="center">$\textcolor{#FFDAEF}{\textsf{Queen \& Poet ノ Fairy ノ The Wind ノ Magic ノ}}\textcolor{#F1DCF2}{\textsf{ Disney Movie ノ Dancing in Dreams ノ Once in a lifetime ノ 10,000 foes ノ}}\textcolor{#C0E1FF}{\textsf{ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell}}$</p>
@@ -87,6 +86,7 @@
     <summary>
       <table border="0"> <tr/> <td align="center" align="left" width="50%">  
       <img width="160" alt="1000008739" src="https://github.com/user-attachments/assets/18e91181-83b0-4849-8324-8250cf3a0184">
+ <td align="center" align="left" width="50%">  
       <img width="165" alt="1000003957" src="https://github.com/user-attachments/assets/2480a70c-7307-4ed0-8016-334998bccede">
          </td>
     </tr>
@@ -220,7 +220,7 @@
 
 <div align="center">
   <details>
-    <summary><a href="https://open.spotify.com/playlist/5zwJNv1uIQBtxEjyAF0Pcv?si=DzjieVg3TPulUaWFgKTX3Q"><strong>𝘝𝘌𝘕𝘛𝘏𝘐𝘈</strong></a></summary>
+    <summary>🪷🍃</summary>
     <br>
     <img width="100" src="https://github.com/user-attachments/assets/31a49874-7fce-4873-8e61-8fa1e7408672" alt="1000923423"><br>
     <img width="250" src="https://github.com/user-attachments/assets/7912e46b-3214-4be5-8b2a-bb7b54045169" alt="ezgif-7-f864e75b8b"><br>
