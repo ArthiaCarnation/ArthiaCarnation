@@ -28,13 +28,13 @@
 
 <div align="right">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Serif&duration=4000&pause=1000&color=95CDFF&vCenter=true&width=650&lines=Even+the+wind+slows+down+just+to+admire+the+way+you+bloom." alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Serif&duration=4000&pause=1000&color=C0E1FF&vCenter=true&width=650&lines=Even+the+wind+slows+down+just+to+admire+the+way+you+bloom." alt="Typing SVG">
   </a>
 </div>
 
 <div align="left">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Serif&duration=4000&pause=1000&color=DE85BD&vCenter=true&width=450&lines=I+only+ever+bloom+for+you." alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Serif&duration=4000&pause=1000&color=FFDAEF&vCenter=true&width=450&lines=I+only+ever+bloom+for+you." alt="Typing SVG">
   </a>
 </div>
 
