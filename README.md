@@ -269,56 +269,55 @@
         $\textcolor{#78FFF6}{\textsf{toward }}\textcolor{#77FFD8}{\textsf{her.}}$<br><br>
         $\textcolor{#F9FFDA}{\textsf{─}}\textcolor{#FCECE5}{\textsf{─}}\textcolor{#FFDAEF}{\textsf{─}}\textcolor{#C2EAF7}{\textsf{─}}\textcolor{#78FFF6}{\textsf{─}}\textcolor{#77FFD8}{\textsf{─}}\textcolor{#77FFBF}{\textsf{─}}$<br><br>
 <div align="left">
-$\textcolor{#F9FFDA}{\textsf{“Venti…” she repeated, tasting}}$<br>
-$\textcolor{#FCECE5}{\textsf{the name like it carried weight.}}$<br>
-$\textcolor{#FFDAEF}{\textsf{Her eyes softened. “You seem… different.}}$<br>
-$\textcolor{#C2EAF7}{\textsf{I can feel something within you}}$<br>
-$\textcolor{#78FFF6}{\textsf{only gods carry—}}$<br>
-$\textcolor{#77FFD8}{\textsf{that kind of}}$<br>
-$\textcolor{#77FFBF}{\textsf{power.”}}$
+
+$\textcolor{#F9FFDA}{\textsf{“Venti…” she repeated, tasting the name}}$<br>
+$\textcolor{#FCECE5}{\textsf{like it carried weight. Her eyes}}$<br>
+$\textcolor{#FFDAEF}{\textsf{softened. “You seem… different. I can}}$<br>
+$\textcolor{#C2EAF7}{\textsf{feel something within you only gods}}$<br>
+$\textcolor{#78FFF6}{\textsf{carry— that kind of power.”}}$
+
 </div>
+
 <div align="right">
-$\textcolor{#F9FFDA}{\textsf{Venti’s grin}}$<br>
-$\textcolor{#FCECE5}{\textsf{grew quiet,}}$<br>
-$\textcolor{#FFDAEF}{\textsf{but sincere.}}$<br>
-$\textcolor{#C2EAF7}{\textsf{She’d seen}}$<br>
-$\textcolor{#78FFF6}{\textsf{right}}$<br>
-$\textcolor{#77FFD8}{\textsf{through}}$<br>
-$\textcolor{#77FFBF}{\textsf{him.}}$
+
+$\textcolor{#F9FFDA}{\textsf{Venti’s grin grew quiet,}}$<br>
+$\textcolor{#FCECE5}{\textsf{but sincere. She’d seen}}$<br>
+$\textcolor{#FFDAEF}{\textsf{right through him.}}$
+
 </div>
+
 <div align="right">
-$\textcolor{#F9FFDA}{\textsf{“Oh? You’ve got}}$<br>
-$\textcolor{#FCECE5}{\textsf{quite the eye,”}}$<br>
-$\textcolor{#FFDAEF}{\textsf{he said, lowering}}$<br>
-$\textcolor{#C2EAF7}{\textsf{his voice.}}$<br>
-$\textcolor{#78FFF6}{\textsf{“What gave}}$<br>
-$\textcolor{#77FFD8}{\textsf{me}}$<br>
-$\textcolor{#77FFBF}{\textsf{away?”}}$
+
+$\textcolor{#F9FFDA}{\textsf{“Oh? You’ve got quite the eye,”}}$<br>
+$\textcolor{#FCECE5}{\textsf{he said, lowering his voice.}}$<br>
+$\textcolor{#FFDAEF}{\textsf{“What gave me away?”}}$
+
 </div>
+
 <div align="left">
+
 $\textcolor{#F9FFDA}{\textsf{“Your voice,” Arthia replied. “The way}}$<br>
-$\textcolor{#FCECE5}{\textsf{you sang for the children this morning}}$<br>
-$\textcolor{#FFDAEF}{\textsf{carried warmth, not just melody.}}$<br>
-$\textcolor{#C2EAF7}{\textsf{You gave them peace.” Her tone softened,}}$<br>
-$\textcolor{#78FFF6}{\textsf{almost like she was confessing admiration.}}$<br>
-$\textcolor{#77FFD8}{\textsf{Turning her gaze away, she asked, “What are you}}$<br>
-$\textcolor{#77FFBF}{\textsf{doing here truly?” His heart sank softly.}}$
+$\textcolor{#FCECE5}{\textsf{you sang for the children this}}$<br>
+$\textcolor{#FFDAEF}{\textsf{morning carried warmth, not just melody.}}$<br>
+$\textcolor{#C2EAF7}{\textsf{You gave them peace.” Her tone}}$<br>
+$\textcolor{#78FFF6}{\textsf{softened, almost like she was confessing}}$<br>
+$\textcolor{#77FFD8}{\textsf{admiration. Turning her gaze away, she}}$<br>
+$\textcolor{#77FFBF}{\textsf{asked, “What are you doing here?”}}$
+
 </div>
+
 <div align="right">
-$\textcolor{#F9FFDA}{\textsf{Her words hit deeper than he expected.}}$<br>
-$\textcolor{#FCECE5}{\textsf{He wasn’t used to being seen like that—}}$<br>
-$\textcolor{#FFDAEF}{\textsf{not for what he gave,}}$<br>
-$\textcolor{#C2EAF7}{\textsf{but for what he meant.}}$<br>
-$\textcolor{#78FFF6}{\textsf{He chuckled softly,}}$<br>
-$\textcolor{#77FFD8}{\textsf{leaning back with}}$<br>
-$\textcolor{#77FFBF}{\textsf{a sigh.}}$<br><br>
-$\textcolor{#F9FFDA}{\textsf{“I could say I was}}$<br>
-$\textcolor{#FCECE5}{\textsf{following destiny.”}}$<br>
-$\textcolor{#FFDAEF}{\textsf{His eyes glimmered}}$<br>
-$\textcolor{#C2EAF7}{\textsf{as he added softly,}}$<br>
-$\textcolor{#78FFF6}{\textsf{“…and it led me}}$<br>
-$\textcolor{#77FFD8}{\textsf{right to}}$<br>
-$\textcolor{#77FFBF}{\textsf{you.”}}$
+
+$\textcolor{#F9FFDA}{\textsf{Her words hit deeper than he}}$<br>
+$\textcolor{#FCECE5}{\textsf{expected. He wasn’t used to being}}$<br>
+$\textcolor{#FFDAEF}{\textsf{seen like that— not for what}}$<br>
+$\textcolor{#C2EAF7}{\textsf{he gave, but for what he}}$<br>
+$\textcolor{#78FFF6}{\textsf{meant. He chuckled softly, leaning back}}$<br>
+$\textcolor{#77FFD8}{\textsf{with a sigh. “I could say}}$<br>
+$\textcolor{#77FFBF}{\textsf{I was following destiny.” His eyes}}$<br>
+$\textcolor{#F9FFDA}{\textsf{glimmered as he added softly, “…and}}$<br>
+$\textcolor{#FCECE5}{\textsf{it led me right to you.”}}$
+
 </div>
         <img width="340" alt="1000001346" src="https://github.com/user-attachments/assets/3e17f874-6a82-4c64-9a2c-32b618109139">
       </td>
