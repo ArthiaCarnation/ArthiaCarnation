@@ -124,8 +124,6 @@
           <img width="200" alt="Screenshot 2027-01-02 142046" src="https://github.com/user-attachments/assets/e79d397d-02cd-4454-848f-1b410b70c941">
           <img width="200" alt="IMG_20270102_141844" src="https://github.com/user-attachments/assets/9de841fc-a79a-4043-bab3-5eeab3a64468">
           <br><br>
-          $\textcolor{#F9FFDA}{\textsf{WI}}\textcolor{#FCECE5}{\textsf{P }}\textcolor{#FFDAEF}{\textsf{AR}}\textcolor{#C2EAF7}{\textsf{T }}\textcolor{#78FFF6}{\textsf{BY}}\textcolor{#77FFD8}{\textsf{ V}}\textcolor{#77FFBF}{\textsf{AL}}$
-          <br><br>
           <img width="300" alt="Screenshot 2027-01-02 142355" src="https://github.com/user-attachments/assets/d678c285-e938-45f2-9cb9-50e82432db33">
           <img width="300" alt="Messenger_creation_6BF58741-FD3B-41C3-AD50-46ABC9C46AE6" src="https://github.com/user-attachments/assets/e4c9661f-50b9-49ed-8894-0af5f3edc10b">
         </td>
