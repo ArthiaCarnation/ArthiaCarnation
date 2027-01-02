@@ -35,7 +35,10 @@
 <div align="center">
   <details>
     <summary>
+      <table border="0"> <tr/> <td align="center" align="left" width="50%"> 
       <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312ms4jxtdqzufcqz77w3zj72dn4&cover_image=true&theme=natemoo-re&show_offline=false&background_color=e665b0&interchange=false&profanity=false&hide_remaster=false&bar_color=ff99df&bar_color_cover=true" alt="spotify-github-profile">
+           </td>
+  </table> 
     </summary>
     <p align="center"><a href="https://open.spotify.com/playlist/5zwJNv1uIQBtxEjyAF0Pcv?si=DzjieVg3TPulUaWFgKTX3Q"><strong>𝘝𝘌𝘕𝘛𝘏𝘐𝘈</strong></a></p>
     <p align="center">$\textcolor{#FFDAEF}{\textsf{Main }}\textcolor{#F1DCF2}{\textsf{Song'}}\textcolor{#C0E1FF}{\textsf{s}}$</p>
