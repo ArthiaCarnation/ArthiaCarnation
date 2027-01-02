@@ -1,8 +1,33 @@
 
 ![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=ArthiaCarnation&color=FFDAEF&style=flat-square&label=OurPromise)
-
-<p align="center">
-  <img width="50" src="https://github.com/user-attachments/assets/7912e46b-3214-4be5-8b2a-bb7b54045169" alt="ezgif-7-f864e75b8b">
+<div align="center">
+  <details>
+    <summary>
+      <table border="0"> <tr/> <td align="center" align="left" width="50%"> 
+      <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312ms4jxtdqzufcqz77w3zj72dn4&cover_image=true&theme=natemoo-re&show_offline=false&background_color=e665b0&interchange=false&profanity=false&hide_remaster=false&bar_color=ff99df&bar_color_cover=true" alt="spotify-github-profile">
+           </td>
+  </table> 
+    </summary>
+    <p align="center"><a href="https://open.spotify.com/playlist/5zwJNv1uIQBtxEjyAF0Pcv?si=DzjieVg3TPulUaWFgKTX3Q"><strong>𝘝𝘌𝘕𝘛𝘏𝘐𝘈</strong></a></p>
+    <p align="center">$\textcolor{#F9FFDA}{\textsf{Ma}}\textcolor{#FCECE5}{\textsf{in }}\textcolor{#FFDAEF}{\textsf{So}}\textcolor{#C2EAF7}{\textsf{ng}}\textcolor{#78FFF6}{\textsf{'}}\textcolor{#77FFD8}{\textsf{s}}\textcolor{#77FFBF}{\textsf{}}$ </p>
+    <p align="center"><p align="center">
+  $\textcolor{#F9FFDA}{\textsf{Queen \& Poet ノ }}$
+  $\textcolor{#F9FFDA}{\textsf{Fairy ノ}}$
+  $\textcolor{#FCECE5}{\textsf{The Wind ノ }}$
+  $\textcolor{#FCECE5}{\textsf{Magic ノ }}$
+  $\textcolor{#FFDAEF}{\textsf{Disney Movie ノ }}$
+  $\textcolor{#FFDAEF}{\textsf{Dancing in Dreams ノ}}$
+  $\textcolor{#C2EAF7}{\textsf{Once in a lifetime ノ }}$
+  $\textcolor{#C2EAF7}{\textsf{10,000 foes ノ }}$
+  $\textcolor{#78FFF6}{\textsf{A Thousand Years ノ }}$
+  $\textcolor{#78FFF6}{\textsf{Missing Piece ノ }}$
+  $\textcolor{#77FFD8}{\textsf{Story of a warrior ノ }}$
+  $\textcolor{#77FFD8}{\textsf{Chosen One ノ}}$
+  $\textcolor{#77FFBF}{\textsf{Elements — }}$
+  $\textcolor{#77FFBF}{\textsf{John Michael Howell}}$
+</p>
+  </details>
+</div>
 </p>
 
 <p align="center">
@@ -31,34 +56,6 @@
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Serif&duration=4000&pause=1000&color=FFDAEF&vCenter=true&width=450&lines=I+only+ever+bloom+for+you." alt="Typing SVG">
   </a>
-</div>
-<div align="center">
-  <details>
-    <summary>
-      <table border="0"> <tr/> <td align="center" align="left" width="50%"> 
-      <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312ms4jxtdqzufcqz77w3zj72dn4&cover_image=true&theme=natemoo-re&show_offline=false&background_color=e665b0&interchange=false&profanity=false&hide_remaster=false&bar_color=ff99df&bar_color_cover=true" alt="spotify-github-profile">
-           </td>
-  </table> 
-    </summary>
-    <p align="center"><a href="https://open.spotify.com/playlist/5zwJNv1uIQBtxEjyAF0Pcv?si=DzjieVg3TPulUaWFgKTX3Q"><strong>𝘝𝘌𝘕𝘛𝘏𝘐𝘈</strong></a></p>
-    <p align="center">$\textcolor{#F9FFDA}{\textsf{Ma}}\textcolor{#FCECE5}{\textsf{in }}\textcolor{#FFDAEF}{\textsf{So}}\textcolor{#C2EAF7}{\textsf{ng}}\textcolor{#78FFF6}{\textsf{'}}\textcolor{#77FFD8}{\textsf{s}}\textcolor{#77FFBF}{\textsf{}}$ </p>
-    <p align="center"><p align="center">
-  $\textcolor{#F9FFDA}{\textsf{Queen \& Poet ノ }}$
-  $\textcolor{#F9FFDA}{\textsf{Fairy ノ}}$
-  $\textcolor{#FCECE5}{\textsf{The Wind ノ }}$
-  $\textcolor{#FCECE5}{\textsf{Magic ノ }}$
-  $\textcolor{#FFDAEF}{\textsf{Disney Movie ノ }}$
-  $\textcolor{#FFDAEF}{\textsf{Dancing in Dreams ノ}}$
-  $\textcolor{#C2EAF7}{\textsf{Once in a lifetime ノ }}$
-  $\textcolor{#C2EAF7}{\textsf{10,000 foes ノ }}$
-  $\textcolor{#78FFF6}{\textsf{A Thousand Years ノ }}$
-  $\textcolor{#78FFF6}{\textsf{Missing Piece ノ }}$
-  $\textcolor{#77FFD8}{\textsf{Story of a warrior ノ }}$
-  $\textcolor{#77FFD8}{\textsf{Chosen One ノ}}$
-  $\textcolor{#77FFBF}{\textsf{Elements — }}$
-  $\textcolor{#77FFBF}{\textsf{John Michael Howell}}$
-</p>
-  </details>
 </div>
 <div align="center">
  <details>
@@ -180,6 +177,8 @@
     </table>
   </details>
 </div>
+              <p align="center">
+  <img width="50" src="https://github.com/user-attachments/assets/7912e46b-3214-4be5-8b2a-bb7b54045169" alt="ezgif-7-f864e75b8b">
 <p align="center">$\textcolor{#F9FFDA}{\textsf{──}}\textcolor{#FCECE5}{\textsf{──}}\textcolor{#FFDAEF}{\textsf{꒰ }}\textcolor{#C2EAF7}{\textsf{᧔ෆ᧓}}\textcolor{#78FFF6}{\textsf{ ꒱}}\textcolor{#77FFD8}{\textsf{──}}\textcolor{#77FFBF}{\textsf{──}}$ </p>
 
 <div align="center">
