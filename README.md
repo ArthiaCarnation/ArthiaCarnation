@@ -177,14 +177,13 @@
     </table>
   </details>
 </div>
-              <p align="center">
-  <img width="50" src="https://github.com/user-attachments/assets/7912e46b-3214-4be5-8b2a-bb7b54045169" alt="ezgif-7-f864e75b8b">
 <p align="center">$\textcolor{#F9FFDA}{\textsf{──}}\textcolor{#FCECE5}{\textsf{──}}\textcolor{#FFDAEF}{\textsf{꒰ }}\textcolor{#C2EAF7}{\textsf{᧔ෆ᧓}}\textcolor{#78FFF6}{\textsf{ ꒱}}\textcolor{#77FFD8}{\textsf{──}}\textcolor{#77FFBF}{\textsf{──}}$ </p>
 
 <div align="center">
   <table>
     <tr>
       <td align="center" width="50%">
+  <img width="150" src="https://github.com/user-attachments/assets/7912e46b-3214-4be5-8b2a-bb7b54045169" alt="ezgif-7-f864e75b8b">
         $\textcolor{#F9FFDA}{\textsf{" My }}\textcolor{#FCECE5}{\textsf{Angel }}\textcolor{#FFDAEF}{\textsf{Snowflake "}}\textcolor{#C2EAF7}{\textsf{ Art }}\textcolor{#78FFF6}{\textsf{by }}\textcolor{#77FFD8}{\textsf{— }}\textcolor{#77FFBF}{\textsf{Izu}}$<br><br>
         <img width="320" alt="1000008688" src="https://github.com/user-attachments/assets/2feda9ca-686c-4f9b-95ad-59779f2bf463"><br><br>
         $\textcolor{#F9FFDA}{\textsf{Gifted By }}\textcolor{#FCECE5}{\textsf{Miko — }}\textcolor{#FFDAEF}{\textsf{Art by }}\textcolor{#C2EAF7}{\textsf{Akiesha}}$<br>
