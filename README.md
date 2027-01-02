@@ -21,7 +21,7 @@
   </a>
 </div>
                           <p align="center">
-                                  Main Song's 
+                               $\textcolor{#FFA1A1}{\textsf{𝒻}}\textcolor{#FFBAB8}{\textsf{𝒶𝓂𝒾𝓁𝓎 𝒶}}\textcolor{#FFECE3}{\textsf{𝓃𝒹 𝒻ℯ𝓁}}\textcolor{#FFFFFF}{\textsf{𝓁𝒶𝓈}}$   Main Song's 
                              <p align="center">
                                      Queen & Poet ノ Fairy ノ The Wind ノ Magic ノ Disney Movie ノ Dancing in Dreams ノ Once in a lifetime ノ 10,000 foes ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell
                                       <div align="center"> 
