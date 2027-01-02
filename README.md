@@ -60,52 +60,6 @@
 </p>
   </details>
 </div>
-
-<div align="center">
-  <details>
-    <summary>
-      <table border="0">
-        <tr>
-          <td align="center" width="50%">
-            $\textcolor{#FFDAEF}{\textsf{Rela}}\textcolor{#F1DCF2}{\textsf{tions}}\textcolor{#C0E1FF}{\textsf{hip Kins}}$
-          </td>
-        </tr>
-      </table>
-    </summary>
-    <table>
-      <tr>
-        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/a264fc8b-6f42-44e7-8577-2f9b2579ba54" width="160" alt="Queen x Hero X"><br>$\textcolor{#FFDAEF}{\textsf{Quee}}\textcolor{#F1DCF2}{\textsf{n x H}}\textcolor{#C0E1FF}{\textsf{ero X}}$</td>
-        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/f8f93f6e-9e8a-4d36-9507-dcfb585fe66e" width="160" alt="Sora x Floryn"><br>$\textcolor{#FFDAEF}{\textsf{Sora}}\textcolor{#F1DCF2}{\textsf{ x Fl}}\textcolor{#C0E1FF}{\textsf{oryn}}$</td>
-        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/59d0bfdc-f8d1-4a08-81ae-b5183ba034ef" width="160" alt="Mikyii x Rafayel"><br>$\textcolor{#FFDAEF}{\textsf{Miky}}\textcolor{#F1DCF2}{\textsf{ii x }}\textcolor{#C0E1FF}{\textsf{Rafayel}}$</td>
-        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/04fa94ec-fe9b-4132-a005-256994ad9269" width="160" alt="WonderWoman x Steve Trevor"><br>$\textcolor{#FFDAEF}{\textsf{WonderW}}\textcolor{#F1DCF2}{\textsf{oman x St}}\textcolor{#C0E1FF}{\textsf{eve Trevor}}$</td>
-      </tr>
-      <tr>
-        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/634d4432-3fea-4551-bbde-d59a842e67bf" width="160" alt="Hiccup x Astrid"><br>$\textcolor{#FFDAEF}{\textsf{Hicc}}\textcolor{#F1DCF2}{\textsf{up x }}\textcolor{#C0E1FF}{\textsf{Astrid}}$</td>
-        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/d8aa4648-605b-4f33-9756-77acc6815498" width="160" alt="Princess Peach x Mario"><br>$\textcolor{#FFDAEF}{\textsf{Princes}}\textcolor{#F1DCF2}{\textsf{s Peach}}\textcolor{#C0E1FF}{\textsf{ x Mario}}$</td>
-        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/cd270dd6-1399-48fd-bc0e-3591877af0f0" width="160" alt="Mickey Mouse x Mini Mouse"><br>$\textcolor{#FFDAEF}{\textsf{Mickey }}\textcolor{#F1DCF2}{\textsf{Mouse x }}\textcolor{#C0E1FF}{\textsf{Mini Mouse}}$</td>
-        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/3f9c8c92-94c6-450e-9196-924c660e3f16" width="160" alt="Jessie x James"><br>$\textcolor{#FFDAEF}{\textsf{Jess}}\textcolor{#F1DCF2}{\textsf{ie x }}\textcolor{#C0E1FF}{\textsf{James}}$</td>
-      </tr>
-      <tr>
-        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/6d6b9e9b-1e1f-4a27-a490-6e404a5a53a0" width="160" alt="Felix x Calhoun"><br>$\textcolor{#FFDAEF}{\textsf{Felix}}\textcolor{#F1DCF2}{\textsf{ x Cal}}\textcolor{#C0E1FF}{\textsf{houn}}$</td>
-        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/3cb817d9-58d3-4d5d-86d2-c9d55cc56972" width="160" alt="Scarlet x Julius"><br>$\textcolor{#FFDAEF}{\textsf{Scarl}}\textcolor{#F1DCF2}{\textsf{et x J}}\textcolor{#C0E1FF}{\textsf{ulius}}$</td>
-        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/96d01430-6b67-42d3-abe5-00a944c0aca0" width="160" alt="Momo and Okarun"><br>$\textcolor{#FFDAEF}{\textsf{Momo }}\textcolor{#F1DCF2}{\textsf{and Ok}}\textcolor{#C0E1FF}{\textsf{arun}}$</td>
-        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/bd31c1b3-66f6-468f-9874-9b8cf12d0d12" width="160" alt="Elsa x Jack"><br>$\textcolor{#FFDAEF}{\textsf{Elsa}}\textcolor{#F1DCF2}{\textsf{ x Ja}}\textcolor{#C0E1FF}{\textsf{ck}}$</td>
-      </tr>
-      <tr>
-        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/07786172-24b1-4efc-a035-729175df9b5a" width="160" alt="Frieren x Himmel"><br>$\textcolor{#FFDAEF}{\textsf{Friere}}\textcolor{#F1DCF2}{\textsf{n x Hi}}\textcolor{#C0E1FF}{\textsf{mmel}}$</td>
-        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/3edac9e9-f8a0-4728-9844-fa18eba728f5" width="160" alt="MJ x Peter"><br>$\textcolor{#FFDAEF}{\textsf{MJ }}\textcolor{#F1DCF2}{\textsf{x Pe}}\textcolor{#C0E1FF}{\textsf{ter}}$</td>
-        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/30f6b4b2-5584-4234-92d7-89608165c347" width="160" alt="Hyuna x Luka"><br>$\textcolor{#FFDAEF}{\textsf{Hyun}}\textcolor{#F1DCF2}{\textsf{a x L}}\textcolor{#C0E1FF}{\textsf{uka}}$</td>
-        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/6679406e-0170-4019-ae9f-d68e0eb1ea18" width="160" alt="Miles x Gwen"><br>$\textcolor{#FFDAEF}{\textsf{Mile}}\textcolor{#F1DCF2}{\textsf{s x G}}\textcolor{#C0E1FF}{\textsf{wen}}$</td>
-      </tr>
-      <tr>
-        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/7bb6867e-e74f-432c-aeca-a74a43a54010" width="160" alt="Rose x Greg"><br>$\textcolor{#FFDAEF}{\textsf{Rose}}\textcolor{#F1DCF2}{\textsf{ x Gr}}\textcolor{#C0E1FF}{\textsf{eg}}$</td>
-        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/2c746559-3d60-4726-b23e-bb5f332bfd78" width="160" alt="Armin x Annie"><br>$\textcolor{#FFDAEF}{\textsf{Armi}}\textcolor{#F1DCF2}{\textsf{n x An}}\textcolor{#C0E1FF}{\textsf{nie}}$</td>
-        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/2c73657f-9752-408e-9680-f0cc43959b4e" width="160" alt="Woody x Bo peep"><br>$\textcolor{#FFDAEF}{\textsf{Woody}}\textcolor{#F1DCF2}{\textsf{ x Bo }}\textcolor{#C0E1FF}{\textsf{peep}}$</td>
-        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/0766d368-eb9b-4c88-9d50-1587cc64193c" width="160" alt="Miguel x Lyla"><br>$\textcolor{#FFDAEF}{\textsf{Migue}}\textcolor{#F1DCF2}{\textsf{l x Ly}}\textcolor{#C0E1FF}{\textsf{la}}$</td>
-      </tr>
-    </table>
-  </details>
-</div>
 <div align="center">
  <details>
     <summary>
@@ -152,6 +106,51 @@ $\textcolor{#FFDAEF}{\textsf{Mael (Aoki) : Commander - Arthia Devoted Wing | Xav
           $\textcolor{#FFDAEF}{\textsf{─}}\textcolor{#F1DCF2}{\textsf{─}}\textcolor{#C0E1FF}{\textsf{──}}$<br><br>
           <video src="https://github.com/user-attachments/assets/0c3c7adb-0dd1-4961-bb8f-369fb31a6013"></video>
         </td>
+    </table>
+  </details>
+</div>
+            <div align="center">
+  <details>
+    <summary>
+      <table border="0">
+        <tr>
+          <td align="center" width="50%">
+            $\textcolor{#FFDAEF}{\textsf{Rela}}\textcolor{#F1DCF2}{\textsf{tions}}\textcolor{#C0E1FF}{\textsf{hip Kins}}$
+          </td>
+        </tr>
+      </table>
+    </summary>
+    <table>
+      <tr>
+        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/a264fc8b-6f42-44e7-8577-2f9b2579ba54" width="160" alt="Queen x Hero X"><br>$\textcolor{#FFDAEF}{\textsf{Quee}}\textcolor{#F1DCF2}{\textsf{n x H}}\textcolor{#C0E1FF}{\textsf{ero X}}$</td>
+        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/f8f93f6e-9e8a-4d36-9507-dcfb585fe66e" width="160" alt="Sora x Floryn"><br>$\textcolor{#FFDAEF}{\textsf{Sora}}\textcolor{#F1DCF2}{\textsf{ x Fl}}\textcolor{#C0E1FF}{\textsf{oryn}}$</td>
+        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/59d0bfdc-f8d1-4a08-81ae-b5183ba034ef" width="160" alt="Mikyii x Rafayel"><br>$\textcolor{#FFDAEF}{\textsf{Miky}}\textcolor{#F1DCF2}{\textsf{ii x }}\textcolor{#C0E1FF}{\textsf{Rafayel}}$</td>
+        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/04fa94ec-fe9b-4132-a005-256994ad9269" width="160" alt="WonderWoman x Steve Trevor"><br>$\textcolor{#FFDAEF}{\textsf{WonderW}}\textcolor{#F1DCF2}{\textsf{oman x St}}\textcolor{#C0E1FF}{\textsf{eve Trevor}}$</td>
+      </tr>
+      <tr>
+        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/634d4432-3fea-4551-bbde-d59a842e67bf" width="160" alt="Hiccup x Astrid"><br>$\textcolor{#FFDAEF}{\textsf{Hicc}}\textcolor{#F1DCF2}{\textsf{up x }}\textcolor{#C0E1FF}{\textsf{Astrid}}$</td>
+        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/d8aa4648-605b-4f33-9756-77acc6815498" width="160" alt="Princess Peach x Mario"><br>$\textcolor{#FFDAEF}{\textsf{Princes}}\textcolor{#F1DCF2}{\textsf{s Peach}}\textcolor{#C0E1FF}{\textsf{ x Mario}}$</td>
+        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/cd270dd6-1399-48fd-bc0e-3591877af0f0" width="160" alt="Mickey Mouse x Mini Mouse"><br>$\textcolor{#FFDAEF}{\textsf{Mickey }}\textcolor{#F1DCF2}{\textsf{Mouse x }}\textcolor{#C0E1FF}{\textsf{Mini Mouse}}$</td>
+        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/3f9c8c92-94c6-450e-9196-924c660e3f16" width="160" alt="Jessie x James"><br>$\textcolor{#FFDAEF}{\textsf{Jess}}\textcolor{#F1DCF2}{\textsf{ie x }}\textcolor{#C0E1FF}{\textsf{James}}$</td>
+      </tr>
+      <tr>
+        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/6d6b9e9b-1e1f-4a27-a490-6e404a5a53a0" width="160" alt="Felix x Calhoun"><br>$\textcolor{#FFDAEF}{\textsf{Felix}}\textcolor{#F1DCF2}{\textsf{ x Cal}}\textcolor{#C0E1FF}{\textsf{houn}}$</td>
+        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/3cb817d9-58d3-4d5d-86d2-c9d55cc56972" width="160" alt="Scarlet x Julius"><br>$\textcolor{#FFDAEF}{\textsf{Scarl}}\textcolor{#F1DCF2}{\textsf{et x J}}\textcolor{#C0E1FF}{\textsf{ulius}}$</td>
+        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/96d01430-6b67-42d3-abe5-00a944c0aca0" width="160" alt="Momo and Okarun"><br>$\textcolor{#FFDAEF}{\textsf{Momo }}\textcolor{#F1DCF2}{\textsf{and Ok}}\textcolor{#C0E1FF}{\textsf{arun}}$</td>
+        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/bd31c1b3-66f6-468f-9874-9b8cf12d0d12" width="160" alt="Elsa x Jack"><br>$\textcolor{#FFDAEF}{\textsf{Elsa}}\textcolor{#F1DCF2}{\textsf{ x Ja}}\textcolor{#C0E1FF}{\textsf{ck}}$</td>
+      </tr>
+      <tr>
+        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/07786172-24b1-4efc-a035-729175df9b5a" width="160" alt="Frieren x Himmel"><br>$\textcolor{#FFDAEF}{\textsf{Friere}}\textcolor{#F1DCF2}{\textsf{n x Hi}}\textcolor{#C0E1FF}{\textsf{mmel}}$</td>
+        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/3edac9e9-f8a0-4728-9844-fa18eba728f5" width="160" alt="MJ x Peter"><br>$\textcolor{#FFDAEF}{\textsf{MJ }}\textcolor{#F1DCF2}{\textsf{x Pe}}\textcolor{#C0E1FF}{\textsf{ter}}$</td>
+        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/30f6b4b2-5584-4234-92d7-89608165c347" width="160" alt="Hyuna x Luka"><br>$\textcolor{#FFDAEF}{\textsf{Hyun}}\textcolor{#F1DCF2}{\textsf{a x L}}\textcolor{#C0E1FF}{\textsf{uka}}$</td>
+        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/6679406e-0170-4019-ae9f-d68e0eb1ea18" width="160" alt="Miles x Gwen"><br>$\textcolor{#FFDAEF}{\textsf{Mile}}\textcolor{#F1DCF2}{\textsf{s x G}}\textcolor{#C0E1FF}{\textsf{wen}}$</td>
+      </tr>
+      <tr>
+        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/7bb6867e-e74f-432c-aeca-a74a43a54010" width="160" alt="Rose x Greg"><br>$\textcolor{#FFDAEF}{\textsf{Rose}}\textcolor{#F1DCF2}{\textsf{ x Gr}}\textcolor{#C0E1FF}{\textsf{eg}}$</td>
+        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/2c746559-3d60-4726-b23e-bb5f332bfd78" width="160" alt="Armin x Annie"><br>$\textcolor{#FFDAEF}{\textsf{Armi}}\textcolor{#F1DCF2}{\textsf{n x An}}\textcolor{#C0E1FF}{\textsf{nie}}$</td>
+        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/2c73657f-9752-408e-9680-f0cc43959b4e" width="160" alt="Woody x Bo peep"><br>$\textcolor{#FFDAEF}{\textsf{Woody}}\textcolor{#F1DCF2}{\textsf{ x Bo }}\textcolor{#C0E1FF}{\textsf{peep}}$</td>
+        <td align="center" width="180"><img src="https://github.com/user-attachments/assets/0766d368-eb9b-4c88-9d50-1587cc64193c" width="160" alt="Miguel x Lyla"><br>$\textcolor{#FFDAEF}{\textsf{Migue}}\textcolor{#F1DCF2}{\textsf{l x Ly}}\textcolor{#C0E1FF}{\textsf{la}}$</td>
+      </tr>
     </table>
   </details>
 </div>
