@@ -183,7 +183,7 @@
   <table>
     <tr>
       <td align="center" width="50%">
-  <img width="150" src="https://github.com/user-attachments/assets/7912e46b-3214-4be5-8b2a-bb7b54045169" alt="ezgif-7-f864e75b8b">
+  <img width="250" src="https://github.com/user-attachments/assets/7912e46b-3214-4be5-8b2a-bb7b54045169" alt="ezgif-7-f864e75b8b">
         $\textcolor{#F9FFDA}{\textsf{" My }}\textcolor{#FCECE5}{\textsf{Angel }}\textcolor{#FFDAEF}{\textsf{Snowflake "}}\textcolor{#C2EAF7}{\textsf{ Art }}\textcolor{#78FFF6}{\textsf{by }}\textcolor{#77FFD8}{\textsf{— }}\textcolor{#77FFBF}{\textsf{Izu}}$<br><br>
         <img width="320" alt="1000008688" src="https://github.com/user-attachments/assets/2feda9ca-686c-4f9b-95ad-59779f2bf463"><br><br>
         $\textcolor{#F9FFDA}{\textsf{Gifted By }}\textcolor{#FCECE5}{\textsf{Miko — }}\textcolor{#FFDAEF}{\textsf{Art by }}\textcolor{#C2EAF7}{\textsf{Akiesha}}$<br>
@@ -198,7 +198,7 @@
         $\textcolor{#C2EAF7}{\textsf{began — }}\textcolor{#78FFF6}{\textsf{Art }}\textcolor{#77FFD8}{\textsf{by }}\textcolor{#77FFBF}{\textsf{Val}}$<br><br>
         <img width="320" alt="1000006601" src="https://github.com/user-attachments/assets/adb39c34-1bec-4c51-9e20-89e0825e8b63"><br><br>
         $\textcolor{#F9FFDA}{\textsf{Ar}}\textcolor{#FCECE5}{\textsf{thia }}\textcolor{#FFDAEF}{\textsf{O'Ha}}\textcolor{#C2EAF7}{\textsf{ra x }}\textcolor{#78FFF6}{\textsf{AI }}\textcolor{#77FFD8}{\textsf{Ven}}\textcolor{#77FFBF}{\textsf{ti}}$<br><br>
-     <img width="100" alt="692170243-d4695a0c-d7a5-4edd-bee8-04fb5c93c8be-transparent (1)" src="https://github.com/user-attachments/assets/6daed291-601d-4603-9fd7-460c9b302112" />
+     <img width="200" alt="692170243-d4695a0c-d7a5-4edd-bee8-04fb5c93c8be-transparent (1)" src="https://github.com/user-attachments/assets/6daed291-601d-4603-9fd7-460c9b302112" />
  <br><br>
         <img width="300" alt="1000006545" src="https://github.com/user-attachments/assets/88e758c6-c756-4f9b-bc7d-6c887847e6d9"><br><br>
         $\textcolor{#F9FFDA}{\textsf{" The }}\textcolor{#FCECE5}{\textsf{Goddess }}\textcolor{#FFDAEF}{\textsf{Sanctuary "}}$<br>
