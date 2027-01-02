@@ -10,11 +10,7 @@
                   <p align="center">
 <img width="100" alt="pony-town-Bard&#39;s Goddess-laugh-blush-blinking-4x" src="https://github.com/user-attachments/assets/e3368769-ec4d-4b23-8d0d-2f98704f1829" />
 <img width="105" alt="pony-town-NonShare Arthia ! 💍🍃-dance move 3-hearts-blinking-4x" src="https://github.com/user-attachments/assets/370df0c3-2b88-4629-8c39-42f546f9ecf8" />
-                          <p align="center">
-                                  Main Song's 
-                             <p align="center">
-                                     Queen & Poet ノ Fairy ノ The Wind ノ Magic ノ Disney Movie ノ Dancing in Dreams ノ Once in a lifetime ノ 10,000 foes ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell
-                      <div align="right">
+                            <div align="right">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Serif&duration=4000&pause=1000&color=95CDFF&vCenter=true&width=650&lines=Even+the+wind+slows+down+just+to+admire+the+way+you+bloom." alt="Typing SVG" />
   </a>
@@ -24,6 +20,10 @@
     <img src="https://readme-typing-svg.demolab.com?font=Serif&duration=4000&pause=1000&color=DE85BD&vCenter=true&width=450&lines=I+only+ever+bloom+for+you." alt="Typing SVG" />
   </a>
 </div>
+                          <p align="center">
+                                  Main Song's 
+                             <p align="center">
+                                     Queen & Poet ノ Fairy ノ The Wind ノ Magic ノ Disney Movie ノ Dancing in Dreams ノ Once in a lifetime ノ 10,000 foes ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell
                                       <div align="center"> 
                <details>
                          <summary> Relationship Kins </summary>
