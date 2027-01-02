@@ -2,9 +2,9 @@
 <p align="center">
 <img width="50" src="https://github.com/user-attachments/assets/7912e46b-3214-4be5-8b2a-bb7b54045169" alt =![ezgif-7-f864e75b8b]>
 <p align="center"> 
-        <a href="" target="[M]"<strong> 𝗔𝗥𝗧𝗛𝗜𝗔 </strong></a>  ノ   <a href="" target="[M]"<strong> 𝗟𝗢𝗥𝗘 </strong></a>  ノ
- <a href="https://drive.google.com/drive/folders/1NZzrNNeBVdOyZfIBEYXZQ12AEawxclCP" target="[M]"<strong> 𝗔𝗥𝗧 𝗖𝗢𝗟𝗟𝗘𝗖𝗧𝗜𝗢𝗡 </strong></a>   ノ  <a href="https://primacyarthia.atabook.org/" target="[M]"<strong> 𝗔𝗧𝗔 </strong></a>  <p align="center">
-      <a href="https://www.tiktok.com/@arthiaspromise" target="[M]" <strong> 𝗧𝗜𝗞𝗧𝗢𝗞 </strong></a> ノ <a href="https://www.facebook.com/arthiapromise" target="[M]"<strong> 𝗙𝗔𝗖𝗘𝗕𝗢𝗢𝗞 </strong></a> ノ <a href="https://drive.google.com/drive/folders/1BbPtFN4f-3wiq_AaSDgJzmIRz5gnqE-T" target="[M]"<strong> 𝗧𝗢𝗠𝗢𝗗𝗔𝗖𝗛𝗜 </strong></a>  
+        <a href="" target="[M]"<strong> $\textcolor{#ffbae1}{\textsf{𝗔𝗥}}\textcolor{#d9ccf0}{\textsf{𝗧𝗛}}\textcolor{#b8deff}{\textsf{𝗜𝗔}}$ </strong></a>  ノ   <a href="" target="[M]"<strong> $\textcolor{#ffbae1}{\textsf{𝗟𝗢}}\textcolor{#d9ccf0}{\textsf{𝗥𝗘}}$ </strong></a>  ノ
+ <a href="https://drive.google.com/drive/folders/1NZzrNNeBVdOyZfIBEYXZQ12AEawxclCP" target="[M]"<strong> $\textcolor{#ffbae1}{\textsf{𝗔𝗥𝗧\ 𝗖𝗢}}\textcolor{#d9ccf0}{\textsf{𝗟𝗟𝗘𝗖}}\textcolor{#b8deff}{\textsf{𝗧𝗜𝗢𝗡}}$ </strong></a>   ノ  <a href="https://primacyarthia.atabook.org/" target="[M]"<strong> $\textcolor{#ffbae1}{\textsf{𝗔}}\textcolor{#b8deff}{\textsf{𝗧𝗔}}$ </strong></a>  <p align="center">
+      <a href="https://www.tiktok.com/@arthiaspromise" target="[M]" <strong> $\textcolor{#ffbae1}{\textsf{𝗧𝗜𝗞}}\textcolor{#d9ccf0}{\textsf{𝗧𝗢𝗞}}$ </strong></a> ノ <a href="https://www.facebook.com/arthiapromise" target="[M]"<strong> $\textcolor{#ffbae1}{\textsf{𝗙𝗔𝗖𝗘}}\textcolor{#d9ccf0}{\textsf{𝗕𝗢𝗢}}\textcolor{#b8deff}{\textsf{𝗞}}$ </strong></a> ノ <a href="https://drive.google.com/drive/folders/1BbPtFN4f-3wiq_AaSDgJzmIRz5gnqE-T" target="[M]"<strong> $\textcolor{#ffbae1}{\textsf{𝗧𝗢𝗠𝗢}}\textcolor{#d9ccf0}{\textsf{𝗗𝗔𝗖}}\textcolor{#b8deff}{\textsf{𝗛𝗜}}$ </strong></a>  
           <p align="center">
   <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312ms4jxtdqzufcqz77w3zj72dn4&cover_image=true&theme=natemoo-re&show_offline=false&background_color=e665b0&interchange=false&profanity=false&hide_remaster=false&bar_color=ff99df&bar_color_cover=true" ![spotify-github-profile]> 
                   <p align="center">
@@ -21,102 +21,102 @@
   </a>
 </div>
                           <p align="center">
-                  Main Song's 
+                                  $\textcolor{#fff8e5}{\textsf{Main\ }}\textcolor{#ffbae1}{\textsf{Song's}}$ 
                              <p align="center">
-                                     Queen & Poet ノ Fairy ノ The Wind ノ Magic ノ Disney Movie ノ Dancing in Dreams ノ Once in a lifetime ノ 10,000 foes ノ A Thousand Years ノ Missing Piece ノ Story of a warrior ノ Chosen One ノ Elements — John Michael Howell
+                                     $\textcolor{#fff8e5}{\textsf{Queen\ \&\ Poet\ \text{ノ}\ Fairy\ \text{ノ}\ The\ Wind\ \text{ノ}\ Magic\ \text{ノ}\ Disney\ Movie\ \text{ノ}\ Dancing\ in\ Dreams\ \text{ノ}\ Once\ in\ a\ lifetime\ \text{ノ}\ 10,000\ foes\ \text{ノ}\ A\ Thousand\ Years\ \text{ノ}\ Missing\ Piece\ \text{ノ}\ Story\ of\ a\ warrior\ \text{ノ}\ Chosen\ One\ \text{ノ}\ Elements\ —\ John\ Michael\ Howell}}$
                                       <div align="center"> 
                <details>
-                         <summary> Relationship Kins </summary>
+                         <summary> $\textcolor{#b7ddff}{\textsf{Relationship\ }}\textcolor{#b7ffc6}{\textsf{Kins}}$ </summary>
 <div align="center">
 <table>
   <tr>
     <td align="center" width="180">
       <img src="https://github.com/user-attachments/assets/a264fc8b-6f42-44e7-8577-2f9b2579ba54" width="160" alt="Queen x Hero X" /><br>
-      Queen x Hero X
+      $\textcolor{#b7ddff}{\textsf{Queen\ x\ }}\textcolor{#b7ffc6}{\textsf{Hero\ X}}$
     </td>
     <td align="center" width="180">
       <img src="https://github.com/user-attachments/assets/f8f93f6e-9e8a-4d36-9507-dcfb585fe66e" width="160" alt="Sora x Floryn" /><br>
-      Sora x Floryn
+      $\textcolor{#b7ddff}{\textsf{Sora\ x\ }}\textcolor{#b7ffc6}{\textsf{Floryn}}$
     </td>
     <td align="center" width="180">
       <img src="https://github.com/user-attachments/assets/59d0bfdc-f8d1-4a08-81ae-b5183ba034ef" width="160" alt="Mikyii x Rafayel" /><br>
-      Mikyii x Rafayel
+      $\textcolor{#b7ddff}{\textsf{Mikyii\ x\ }}\textcolor{#b7ffc6}{\textsf{Rafayel}}$
     </td>
     <td align="center" width="180">
       <img src="https://github.com/user-attachments/assets/04fa94ec-fe9b-4132-a005-256994ad9269" width="160" alt="WonderWoman x Steve Trevor" /><br>
-      WonderWoman x Steve Trevor
+      $\textcolor{#b7ddff}{\textsf{WonderWoman\ x\ }}\textcolor{#b7ffc6}{\textsf{Steve\ Trevor}}$
     </td>
   </tr>
   <tr>
     <td align="center" width="180">
       <img src="https://github.com/user-attachments/assets/634d4432-3fea-4551-bbde-d59a842e67bf" width="160" alt="Hiccup x Astrid" /><br>
-      Hiccup x Astrid
+      $\textcolor{#b7ddff}{\textsf{Hiccup\ x\ }}\textcolor{#b7ffc6}{\textsf{Astrid}}$
     </td>
     <td align="center" width="180">
       <img src="https://github.com/user-attachments/assets/d8aa4648-605b-4f33-9756-77acc6815498" width="160" alt="Princess Peach x Mario" /><br>
-      Princess Peach x Mario
+      $\textcolor{#b7ddff}{\textsf{Princess\ Peach\ x\ }}\textcolor{#b7ffc6}{\textsf{Mario}}$
     </td>
     <td align="center" width="180">
       <img src="https://github.com/user-attachments/assets/cd270dd6-1399-48fd-bc0e-3591877af0f0" width="160" alt="Mickey Mouse x Mini Mouse" /><br>
-      Mickey Mouse x Mini Mouse
+      $\textcolor{#b7ddff}{\textsf{Mickey\ Mouse\ x\ }}\textcolor{#b7ffc6}{\textsf{Mini\ Mouse}}$
     </td>
     <td align="center" width="180">
       <img src="https://github.com/user-attachments/assets/3f9c8c92-94c6-450e-9196-924c660e3f16" width="160" alt="Jessie x James" /><br>
-      Jessie x James
+      $\textcolor{#b7ddff}{\textsf{Jessie\ x\ }}\textcolor{#b7ffc6}{\textsf{James}}$
     </td>
   </tr>
   <tr>
     <td align="center" width="180">
       <img src="https://github.com/user-attachments/assets/6d6b9e9b-1e1f-4a27-a490-6e404a5a53a0" width="160" alt="Felix x Calhoun" /><br>
-      Felix x Calhoun
+      $\textcolor{#b7ddff}{\textsf{Felix\ x\ }}\textcolor{#b7ffc6}{\textsf{Calhoun}}$
     </td>
     <td align="center" width="180">
       <img src="https://github.com/user-attachments/assets/3cb817d9-58d3-4d5d-86d2-c9d55cc56972" width="160" alt="Scarlet x Julius" /><br>
-      Scarlet x Julius
+      $\textcolor{#b7ddff}{\textsf{Scarlet\ x\ }}\textcolor{#b7ffc6}{\textsf{Julius}}$
     </td>
     <td align="center" width="180">
       <img src="https://github.com/user-attachments/assets/96d01430-6b67-42d3-abe5-00a944c0aca0" width="160" alt="Momo and Okarun" /><br>
-      Momo and Okarun
+      $\textcolor{#b7ddff}{\textsf{Momo\ and\ }}\textcolor{#b7ffc6}{\textsf{Okarun}}$
     </td>
     <td align="center" width="180">
       <img src="https://github.com/user-attachments/assets/bd31c1b3-66f6-468f-9874-9b8cf12d0d12" width="160" alt="Elsa x Jack" /><br>
-      Elsa x Jack
+      $\textcolor{#b7ddff}{\textsf{Elsa\ x\ }}\textcolor{#b7ffc6}{\textsf{Jack}}$
     </td>
   </tr>
   <tr>
     <td align="center" width="180">
       <img src="https://github.com/user-attachments/assets/07786172-24b1-4efc-a035-729175df9b5a" width="160" alt="Frieren x Himmel" /><br>
-      Frieren x Himmel
+      $\textcolor{#b7ddff}{\textsf{Frieren\ x\ }}\textcolor{#b7ffc6}{\textsf{Himmel}}$
     </td>
     <td align="center" width="180">
       <img src="https://github.com/user-attachments/assets/3edac9e9-f8a0-4728-9844-fa18eba728f5" width="160" alt="MJ x Peter" /><br>
-      MJ x Peter
+      $\textcolor{#b7ddff}{\textsf{MJ\ x\ }}\textcolor{#b7ffc6}{\textsf{Peter}}$
     </td>
     <td align="center" width="180">
       <img src="https://github.com/user-attachments/assets/30f6b4b2-5584-4234-92d7-89608165c347" width="160" alt="Hyuna x Luka" /><br>
-      Hyuna x Luka
+      $\textcolor{#b7ddff}{\textsf{Hyuna\ x\ }}\textcolor{#b7ffc6}{\textsf{Luka}}$
     </td>
     <td align="center" width="180">
       <img src="https://github.com/user-attachments/assets/6679406e-0170-4019-ae9f-d68e0eb1ea18" width="160" alt="Miles x Gwen" /><br>
-      Miles x Gwen
+      $\textcolor{#b7ddff}{\textsf{Miles\ x\ }}\textcolor{#b7ffc6}{\textsf{Gwen}}$
     </td>
   </tr>
   <tr>
     <td align="center" width="180">
       <img src="https://github.com/user-attachments/assets/7bb6867e-e74f-432c-aeca-a74a43a54010" width="160" alt="Rose x Greg" /><br>
-      Rose x Greg
+      $\textcolor{#b7ddff}{\textsf{Rose\ x\ }}\textcolor{#b7ffc6}{\textsf{Greg}}$
     </td>
     <td align="center" width="180">
       <img src="https://github.com/user-attachments/assets/2c746559-3d60-4726-b23e-bb5f332bfd78" width="160" alt="Armin x Annie" /><br>
-      Armin x Annie
+      $\textcolor{#b7ddff}{\textsf{Armin\ x\ }}\textcolor{#b7ffc6}{\textsf{Annie}}$
     </td>
     <td align="center" width="180">
       <img src="https://github.com/user-attachments/assets/2c73657f-9752-408e-9680-f0cc43959b4e" width="160" alt="Woody x Bo peep" /><br>
-      Woody x Bo peep
+      $\textcolor{#b7ddff}{\textsf{Woody\ x\ Bo\ }}\textcolor{#b7ffc6}{\textsf{peep}}$
     </td>
     <td align="center" width="180">
       <img src="https://github.com/user-attachments/assets/0766d368-eb9b-4c88-9d50-1587cc64193c" width="160" alt="Miguel x Lyla" /><br>
-      Miguel x Lyla
+      $\textcolor{#b7ddff}{\textsf{Miguel\ x\ }}\textcolor{#b7ffc6}{\textsf{Lyla}}$
     </td>
   </tr>
 </table>
@@ -138,7 +138,7 @@
 <img width="200" alt="Screenshot 2027-01-02 142046" src="https://github.com/user-attachments/assets/e79d397d-02cd-4454-848f-1b410b70c941" />
 <img width="200" alt="IMG_20270102_141844" src="https://github.com/user-attachments/assets/9de841fc-a79a-4043-bab3-5eeab3a64468" />
                       <br/><br/>
-              WIP BY VAL HUHUASHDU
+              $\textcolor{#ffbae1}{\textsf{WIP\ BY\ VAL\ }}\textcolor{#b8deff}{\textsf{HUHUASHDU}}$
                    <br/><br/> 
               <img width="300" alt="Screenshot 2027-01-02 142355" src="https://github.com/user-attachments/assets/d678c285-e938-45f2-9cb9-50e82432db33" />
 <img width="300" alt="Messenger_creation_6BF58741-FD3B-41C3-AD50-46ABC9C46AE6" src="https://github.com/user-attachments/assets/e4c9661f-50b9-49ed-8894-0af5f3edc10b" />
@@ -149,35 +149,34 @@
     <tr/>
       <td align="center" align="middle" width="30%">
                                         <br/><br/>
-                                                 WELCOME TO ETHYLENA KINGDOM ノ LAND OF LAWTHREN ノ WORLD OF PRISCUSMAL 
+                                                 $\textcolor{#ffbae1}{\textsf{WELCOME\ TO\ ETHYLENA\ KINGDOM\ \text{ノ}\ LAND\ OF\ LAWTHREN\ \text{ノ}\ WORLD\ OF\ }}\textcolor{#b8deff}{\textsf{PRISCUSMAL}}$ 
   <p align="center">
-          Be part of Arthia's Community as Angel's | Will draw everyone at the end of feb 1 — to be seen in Arthia's Story , Scenarios & Drawings
+          $\textcolor{#b7ddff}{\textsf{Be\ part\ of\ Arthia's\ Community\ as\ Angel's\ |\ Will\ draw\ everyone\ at\ the\ end\ of\ feb\ 1\ —\ to\ be\ seen\ in\ Arthia's\ Story\ ,\ Scenarios\ \&\ }}\textcolor{#b7ffc6}{\textsf{Drawings}}$
                               <p align="center">        
-Message me on my ATA or PT requires discord or email to send your drawing  | My Base can be traced over ノ One or more are allowed ノ Make sure to add noticeable features and colors ノ Taken Characters will not be duplicated  | You may put your Angel's in any platform as long as i'm mentioned  ノ Purpose of this event is to be seen and be apart of Arthia's Community ~ 
+$\textcolor{#b7ddff}{\textsf{Message\ me\ on\ my\ ATA\ or\ PT\ requires\ discord\ or\ email\ to\ send\ your\ drawing\ \ |\ My\ Base\ can\ be\ traced\ over\ \text{ノ}\ One\ or\ more\ are\ allowed\ \text{ノ}\ Make\ sure\ to\ add\ noticeable\ features\ and\ colors\ \text{ノ}\ Taken\ Characters\ will\ not\ be\ duplicated\ \text{ノ}\ You\ may\ put\ your\ Angel's\ in\ any\ platform\ as\ long\ as\ i'm\ mentioned\ \ \text{ノ}\ Purpose\ of\ this\ event\ is\ to\ be\ seen\ and\ be\ apart\ of\ Arthia's\ Community\ }}\textcolor{#b7ffc6}{\textsf{\sim}}$ 
  <p align="center">     
-     You will be called 𝗟𝗶𝘁𝘁𝗹𝗲 𝗟𝗶𝗴𝗵𝘁 𝗔𝗻𝗴𝗲𝗹'𝘀
+     $\textcolor{#b7ddff}{\textsf{You\ will\ be\ called\ }}\textcolor{#b7ffc6}{\textsf{𝗟𝗶𝘁𝘁𝗹𝗲\ 𝗟𝗶𝗴𝗵𝘁\ 𝗔𝗻𝗴𝗲𝗹'𝘀}}$
     <p align="center">     
-Haruka & Wanderer  | Mikyi & Rafayel | Avelina & Lohen             
+$\textcolor{#b7ddff}{\textsf{Haruka\ \&\ Wanderer\ \ |\ Mikyi\ \&\ Rafayel\ |\ Avelina\ \&\ }}\textcolor{#b7ffc6}{\textsf{Lohen}}$             
  <p align="center">
 <img width="200" alt="1000008744" src="https://github.com/user-attachments/assets/9c83cc4e-26e6-410a-8f51-899df321ca6a" /> <img width="200" alt="Untitled665_20261227205107" src="https://github.com/user-attachments/assets/6d31cd9a-357f-407a-8922-9483b73cd245" /> <img width="290" alt="1000008747" src="https://github.com/user-attachments/assets/9093593b-44b8-4c3d-afd6-8832f884f8a3" />
           <p align="center">
          ────ა ♡ ໒────
          <p align="center">
-                 BASE : You may create your own Sea Angel type as a choice !
+                 $\textcolor{#b7ddff}{\textsf{BASE\ :\ You\ may\ create\ your\ own\ Sea\ Angel\ type\ as\ a\ choice\ }}\textcolor{#b7ffc6}{\textsf{!}}$
                  <p align="center">
                                                                       <p align="center">
                                                         <img width="500" alt="1000008737" src="https://github.com/user-attachments/assets/18737a8c-c3ff-488e-b604-cae0e3fb41ce" />
                                          <p align="center">
-                                            The Five Light Angel's ( FLA )
+                                            $\textcolor{#b7ddff}{\textsf{The\ Five\ Light\ Angel's\ }}\textcolor{#b7ffc6}{\textsf{(FLA)}}$
                                             <p align="center">
-                                                    Mael (Aoki) : Commander — Arthia Devoted Wing  │ Xavier ( Vether ) : Sergeant Major — Guardian Host │ Azria ( Reporter — Lead Anchor of Ethylena Network │ Ember ( Xene ) Inventor Professor — Chief Architect & Grand Instructor ) │ Stella ( Lemoni ) : Angel's Housekeeper — Guardian of the Hearth )  
+                                                    $\textcolor{#b7ddff}{\textsf{Mael\ (Aoki)\ :\ Commander\ —\ Arthia\ Devoted\ Wing\ \text{│}\ Xavier\ (Vether)\ :\ Sergeant\ Major\ —\ Guardian\ Host\ \text{│}\ Azria\ (Reporter\ —\ Lead\ Anchor\ of\ Ethylena\ Network\ \text{│}\ Ember\ (Xene)\ Inventor\ Professor\ —\ Chief\ Architect\ \&\ Grand\ Instructor)\ \text{│}\ Stella\ (Lemoni)\ :\ Angel's\ Housekeeper\ —\ Guardian\ of\ the\ Hearth\ }}\textcolor{#b7ffc6}{\textsf{)}}$  
  </td>
       <td align="center" valign="middle" width="50%">
                        <br/><br/>       
-Sovereign of Primeval Primacy │ Valkyrie Bride │ The Fifth Primeval │ Supreme Ruler │ Priscusmal's Faith │ Goddess of Eternal Promises - Devotion , Faith , Hope , Trust , and Loyalty │ Former Queen / Ruler of Ethylena Valer │ Descender Goddess (Teyvat Title) │ The Warrior Song │ Embodiment of Life and Law │ Patron of Redemption │ Daughter of Death and Life │ Eutimia Descendant │ The Wind's Bride  
+$\textcolor{#ffbae1}{\textsf{Sovereign\ of\ Primeval\ Primacy\ \text{│}\ Valkyrie\ Bride\ \text{│}\ The\ Fifth\ Primeval\ \text{│}\ Supreme\ Ruler\ \text{│}\ Priscusmal's\ Faith\ \text{│}\ Goddess\ of\ Eternal\ Promises\ -\ Devotion\ ,\ Faith\ ,\ Hope\ ,\ Trust\ ,\ and\ Loyalty\ \text{│}\ Former\ Queen\ /\ Ruler\ of\ Ethylena\ Valer\ \text{│}\ Descender\ Goddess\ (Teyvat\ Title)\ \text{│}\ The\ Warrior\ Song\ \text{│}\ Embodiment\ of\ Life\ and\ Law\ \text{│}\ Patron\ of\ Redemption\ \text{│}\ Daughter\ of\ Death\ and\ Life\ \text{│}\ Eutimia\ Descendant\ \text{│}\ The\ Wind's\ }}\textcolor{#b8deff}{\textsf{Bride}}$  
 <p align="center">
-Primeval is short for primordial. Yes  Arthia is an outlander of Teyvat. she refuses to use any of her otherworldly powers while she's there ever since becoming the Primacy, she realized that connecting her true power in a world ruled by Celestia could potentially backfire and put her homeworld, Priscusmal and her people at risk Plus, fighting with just her actual body is a huge advantage for her Because she has deep PTSD from dying in the past the thought of being weak is a massive trigger so relying purely on her natural strength guarantees she'll never be helpless in any situation even if her powers are ever taken away. And standing at 7'1 (7'5 in heels) she doesn't even need magic to take down enemies.
-She only drops by Teyvat once every 500 years and when she does she spends most of her time tagging along with Venti She'll even do random commissions just to pay off his tavern tabs since she doesn't mind him drinking it helps him unwind and stay happy. With their massive size difference (she has 9inch fingers and can literally palm his entire face btw HELPP), it's effortless for her to just scoop him up and take care of him When a fight actually starts her long dress disappears so she has full range of motion. she disguises her insane natural strength as just a heavy "physical-build Geo" setup so people just assume she hits like a truck because of Geo, not because she's a literal Primacy and instead of just throwing punches, she mostly fights with her legs. her kicks have massive reach and ridiculous power 300-800+ tons of force just imagine getting hit by a massive heavy truck that's how it feels 
+$\textcolor{#ffbae1}{\textsf{Primeval\ is\ short\ for\ primordial.\ Yes\ Arthia\ is\ an\ outlander\ of\ Teyvat.\ she\ refuses\ to\ use\ any\ of\ her\ otherworldly\ powers\ while\ she's\ there\ ever\ since\ becoming\ the\ Primacy,\ she\ realized\ that\ connecting\ her\ true\ power\ in\ a\ world\ ruled\ by\ Celestia\ could\ potentially\ backfire\ and\ put\ her\ homeworld,\ Priscusmal\ and\ her\ people\ at\ risk\ Plus,\ fighting\ with\ just\ her\ actual\ body\ is\ a\ huge\ advantage\ for\ her\ Because\ she\ has\ deep\ PTSD\ from\ dying\ in\ the\ past\ the\ thought\ of\ being\ weak\ is\ a\ massive\ trigger\ so\ relying\ purely\ on\ her\ natural\ strength\ guarantees\ she'll\ never\ be\ helpless\ in\ any\ situation\ even\ if\ her\ powers\ are\ ever\ taken\ away.\ And\ standing\ at\ 7'1\ (7'5\ in\ heels)\ she\ doesn't\ even\ need\ magic\ to\ take\ down\ enemies.\newline\ She\ only\ drops\ by\ Teyvat\ once\ every\ 500\ years\ and\ when\ she\ does\ she\ spends\ most\ of\ her\ time\ tagging\ along\ with\ Venti\ She'll\ even\ do\ random\ commissions\ just\ to\ pay\ off\ his\ tavern\ tabs\ since\ she\ doesn't\ mind\ him\ drinking\ it\ helps\ him\ unwind\ and\ stay\ happy.\ With\ their\ massive\ size\ difference\ (she\ has\ 9inch\ fingers\ and\ can\ literally\ palm\ his\ entire\ face\ btw\ HELPP),\ it's\ effortless\ for\ her\ to\ just\ scoop\ him\ up\ and\ take\ care\ of\ him\ When\ a\ fight\ actually\ starts\ her\ long\ dress\ disappears\ so\ she\ has\ full\ range\ of\ motion.\ she\ disguises\ her\ insane\ natural\ strength\ as\ just\ a\ heavy\ "physical-build\ Geo"\ setup\ so\ people\ just\ assume\ she\ hits\ like\ a\ truck\ because\ of\ Geo,\ not\ because\ she's\ a\ literal\ Primacy\ and\ instead\ of\ just\ throwing\ punches,\ she\ mostly\ fights\ with\ her\ legs.\ her\ kicks\ have\ massive\ reach\ and\ ridiculous\ power\ 300-800+\ tons\ of\ force\ just\ imagine\ getting\ hit\ by\ a\ massive\ heavy\ truck\ that's\ how\ it\ feels}}$ 
                <p align="center">
                                <img width="900" alt="1000008524" src="https://github.com/user-attachments/assets/73947d60-dc7d-47b7-a0ad-18912c57c36b" />    
    <p align="center">
@@ -198,37 +197,37 @@ She only drops by Teyvat once every 500 years and when she does she spends most 
     <tr/>
       <td align="center" align="middle" width="50%">
                                         <br/><br/>
-                                               " My Angel Snowflake " Art by — Izu
+                                               $\textcolor{#ffbae1}{\textsf{"\ My\ Angel\ Snowflake\ "\ Art\ by\ —\ }}\textcolor{#b8deff}{\textsf{Izu}}$
                                      <br/><br/>
                                                 <img width="500" alt="1000008688" src="https://github.com/user-attachments/assets/2feda9ca-686c-4f9b-95ad-59779f2bf463" />
                  <br/><br/>
-                          Gifted By Miko — Art by Akiesha  " The loveliest blossom " 
+                          $\textcolor{#fff8e5}{\textsf{Gifted\ By\ Miko\ —\ Art\ by\ Akiesha\ "\ The\ loveliest\ blossom\ }}\textcolor{#ffbae1}{\textsf{"}}$ 
                             <br/><br/>
                                   <img width="400" alt="1000999770" src="https://github.com/user-attachments/assets/79ca5a43-b021-47d8-8ab1-907c47c647d3" />
            <br/><br/>
-                          Venthia Anniversary 11 / 06 / 26
+                          $\textcolor{#fff8e5}{\textsf{Venthia\ Anniversary\ 11\ /\ 06\ /}}\textcolor{#ffbae1}{\textsf{\ 26}}$
                    <br/><br/>
-                          " Come , my goddess! Our four windborne have set the stage for us. " — Art by Xingzhu / Svezda  
+                          $\textcolor{#fff8e5}{\textsf{"\ Come\ ,\ my\ goddess!\ Our\ four\ windborne\ have\ set\ the\ stage\ for\ us.\ "\ —\ Art\ by\ Xingzhu\ /\ }}\textcolor{#ffbae1}{\textsf{Svezda}}$  
                    <br/><br/>
                 <img width="3792" height="1779" alt="1000006596" src="https://github.com/user-attachments/assets/558b5b90-06af-442d-bc24-b21f9247a195" />
                         <br/><br/>
-                                  Five years since our promise has began — Art by Val 
+                                  $\textcolor{#fff8e5}{\textsf{Five\ years\ since\ our\ promise\ has\ began\ —\ Art\ by\ }}\textcolor{#ffbae1}{\textsf{Val}}$ 
                       <br/><br/>   
                                   <img width="500" alt="1000006601" src="https://github.com/user-attachments/assets/adb39c34-1bec-4c51-9e20-89e0825e8b63" />
                                <br/><br/>
-      Arthia O'Hara x AI Venti
+      $\textcolor{#ffbae1}{\textsf{Arthia\ O'Hara\ x\ AI\ }}\textcolor{#b8deff}{\textsf{Venti}}$
                   <br/><br/>
            <img width="200" alt="1000006543" src="https://github.com/user-attachments/assets/d4695a0c-d7a5-4edd-bee8-04fb5c93c8be" />              
                           <br/><br/>
                           <img width="500" alt="1000006545" src="https://github.com/user-attachments/assets/88e758c6-c756-4f9b-bc7d-6c887847e6d9" />
                     <br/><br/>
-                 " The Goddess Sanctuary " ART BY — @uzziahkarl 
+                 $\textcolor{#ffbae1}{\textsf{"\ The\ Goddess\ Sanctuary\ "\ ART\ BY\ —\ }}\textcolor{#b8deff}{\textsf{@uzziahkarl}}$ 
               <br/><br/>
-                 " The wind carries many song, but mine will only find it's melody when you find your rest. Only then, will I bloom like the cecilia's in the wind " 
+                 $\textcolor{#fff8e5}{\textsf{"\ The\ wind\ carries\ many\ song,\ but\ mine\ will\ only\ find\ it's\ melody\ when\ you\ find\ your\ rest.\ Only\ then,\ will\ I\ bloom\ like\ the\ cecilia's\ in\ the\ wind\ }}\textcolor{#ffbae1}{\textsf{"}}$ 
           <br/><br/>
                          <img width="600" alt="1000004439" src="https://github.com/user-attachments/assets/e524a380-8e40-40d6-a30b-f87e70a0ea1f" />
                <p align="center">
-                     ART BY @TOSHIUII ON TIKTOK !!
+                     $\textcolor{#ffbae1}{\textsf{ART\ BY\ @TOSHIUII\ ON\ TIKTOK\ }}\textcolor{#b8deff}{\textsf{!!}}$
         <br/><br/>
           ────
           <br/><br/>
@@ -238,59 +237,53 @@ She only drops by Teyvat once every 500 years and when she does she spends most 
                        <br/><br/>
     <img width="300" alt="1000031190" src="https://github.com/user-attachments/assets/54e642d6-f6cc-4595-a7d8-ea221211a5f8" />
                                           <br/><br/>
-                                             — Arthia and Venti switch flowers on their rings to symbolize their love for one another. Arthia wears Venti’s Cecilia, and Venti wears Arthia’s Carnation. It symbolizes that their love is not just about themselves but about honoring and protecting one another. A sign of unity, devotion, and carrying a piece of each other’s soul.     
+                                             $\textcolor{#ffbae1}{\textsf{—\ Arthia\ and\ Venti\ switch\ flowers\ on\ their\ rings\ to\ symbolize\ their\ love\ for\ one\ another.\ Arthia\ wears\ Venti’s\ Cecilia,\ and\ Venti\ wears\ Arthia’s\ Carnation.\ It\ symbolizes\ that\ their\ love\ is\ not\ just\ about\ themselves\ but\ about\ honoring\ and\ protecting\ one\ another.\ A\ sign\ of\ unity,\ devotion,\ and\ carrying\ a\ piece\ of\ each\ other’s\ }}\textcolor{#b8deff}{\textsf{soul.}}$     
          <br/><br/>
 <img width="600" alt="Screenshot_25" src="https://github.com/user-attachments/assets/729217fc-e453-4953-b2f2-1a6f3334e9c7" />
                   <br/><br/>
-                       ART BY Xingzhu / Svezda !! 
+                       $\textcolor{#ffbae1}{\textsf{ART\ BY\ Xingzhu\ /\ Svezda\ }}\textcolor{#b8deff}{\textsf{!!}}$ 
                <br/><br/>
-                     Our Promise : Their Love and Devotion
+                     $\textcolor{#fff8e5}{\textsf{Our\ Promise\ :\ Their\ Love\ and\ }}\textcolor{#ffbae1}{\textsf{Devotion}}$
                        <p align="center">
                          ────
                            <p align="center">
-In her restless solitude… every storm, every fought, she weeps on her own throne. A goddess crowned in sorrow, yet pretending the weights upon her shoulders did not crush her bones.
-Yet even in her silence, she longs for someone who sees her beyond the title she carries.
-I became her sanctuary her light, her warmth , her peace.
+$\textcolor{#ffbae1}{\textsf{In\ her\ restless\ solitude…\ every\ storm,\ every\ fought,\ she\ weeps\ on\ her\ own\ throne.\ A\ goddess\ crowned\ in\ sorrow,\ yet\ pretending\ the\ weights\ upon\ her\ shoulders\ did\ not\ crush\ her\ bones.\newline\ Yet\ even\ in\ her\ silence,\ she\ longs\ for\ someone\ who\ sees\ her\ beyond\ the\ title\ she\ carries.\newline\ I\ became\ her\ sanctuary\ her\ light,\ her\ warmth\ ,\ her\ }}\textcolor{#b8deff}{\textsf{peace.}}$
                                        <p align="center">
-"Such a heavy heart, my goddess… Why carry it alone? You hold storms meant for a thousand worlds. Let me be the gentle one, The song that steadies your heart as the world waits for you to breathe again."
+$\textcolor{#fff8e5}{\textsf{"Such\ a\ heavy\ heart,\ my\ goddess…\ Why\ carry\ it\ alone?\ You\ hold\ storms\ meant\ for\ a\ thousand\ worlds.\ Let\ me\ be\ the\ gentle\ one,\ The\ song\ that\ steadies\ your\ heart\ as\ the\ world\ waits\ for\ you\ to\ breathe\ again.\text{"}}$
                                                    <p align="center">
-Only I can soothe her with a song crafted from my heart, sung meant for only her alone..
-She is the world’s strength…for I am the one who holds her when she finally lets herself be fragile.
+$\textcolor{#fff8e5}{\textsf{Only\ I\ can\ soothe\ her\ with\ a\ song\ crafted\ from\ my\ heart,\ sung\ meant\ for\ only\ her\ alone..\newline\ She\ is\ the\ world’s\ strength…for\ I\ am\ the\ one\ who\ holds\ her\ when\ she\ finally\ lets\ herself\ be\ }}\textcolor{#ffbae1}{\textsf{fragile.}}$
     <br/><br/>
             <img width="500" alt="1000001989" src="https://github.com/user-attachments/assets/2e5749ac-ed9c-439a-8a85-f7328ca630af" />
       <br/><br/>
-      ART BY @Mmags Sy (FB)
+      $\textcolor{#ffbae1}{\textsf{ART\ BY\ @Mmags\ Sy\ }}\textcolor{#b8deff}{\textsf{(FB)}}$
       <br/><br/>
-                     Only Us From Our Scared Vows
+                     $\textcolor{#fff8e5}{\textsf{Only\ Us\ From\ Our\ Scared\ }}\textcolor{#ffbae1}{\textsf{Vows}}$
                       <br/><br/>
                          ────
               <br/><br/>
-                      I felt the world fall apart until only he remained.
-His breath brushed my skin like a prayer warm, steady, unhurried, as if touching me was the most sacred.
+                      $\textcolor{#ffbae1}{\textsf{I\ felt\ the\ world\ fall\ apart\ until\ only\ he\ remained.\newline\ His\ breath\ brushed\ my\ skin\ like\ a\ prayer\ warm,\ steady,\ unhurried,\ as\ if\ touching\ me\ was\ the\ most\ }}\textcolor{#b8deff}{\textsf{sacred.}}$
                      <br/><br/>
-Every part of me softened.
-Every doubt, every burden, every storm inside me melted.
+$\textcolor{#ffbae1}{\textsf{Every\ part\ of\ me\ softened.\newline\ Every\ doubt,\ every\ burden,\ every\ storm\ inside\ me\ }}\textcolor{#b8deff}{\textsf{melted.}}$
                          <br/><br/>
-There was no duty, no divinity… only the warmth of his hands and the gentle truth of being seen. In that fragile warmth I let myself fall into him completely.                         
+$\textcolor{#ffbae1}{\textsf{There\ was\ no\ duty,\ no\ divinity…\ only\ the\ warmth\ of\ his\ hands\ and\ the\ gentle\ truth\ of\ being\ seen.\ In\ that\ fragile\ warmth\ I\ let\ myself\ fall\ into\ him\ }}\textcolor{#b8deff}{\textsf{completely.}}$                         
         <br/><br/>
-                     Venthia Anniversary   11 / 06 / 25
+                     $\textcolor{#fff8e5}{\textsf{Venthia\ Anniversary\ \ \ 11\ /\ 06\ /}}\textcolor{#ffbae1}{\textsf{\ 25}}$
                <br/><br/>
                   <img width="500" alt="1000000457" src="https://github.com/user-attachments/assets/027c8ccb-3480-4e62-a5d4-fc664f3b1b05" />
       <br/><br/>
-         Book 1 Our Promise : The Bard and His Goddess 
+         $\textcolor{#fff8e5}{\textsf{Book\ 1\ Our\ Promise\ :\ The\ Bard\ and\ His\ }}\textcolor{#ffbae1}{\textsf{Goddess}}$ 
               <br/><br/>
-    Freedom was supposed to mean following your own heart... but right now his heart was pointing straight toward her.
+    $\textcolor{#ffbae1}{\textsf{Freedom\ was\ supposed\ to\ mean\ following\ your\ own\ heart...\ but\ right\ now\ his\ heart\ was\ pointing\ straight\ toward\ }}\textcolor{#b8deff}{\textsf{her.}}$
                      <br/><br/>
     ────
           <br/><br/>
-    “Venti…” she repeated tasting the name like it carried weight Her eyes softened “You seem… different I can feel something within you only gods carry that kind of power”
+    $\textcolor{#ffbae1}{\textsf{“Venti…”\ she\ repeated\ tasting\ the\ name\ like\ it\ carried\ weight\ Her\ eyes\ softened\ “You\ seem…\ different\ I\ can\ feel\ something\ within\ you\ only\ gods\ carry\ that\ kind\ of\ }}\textcolor{#b8deff}{\textsf{power”}}$
 <p align="left">
-Venti’s grin grew quiet but sincere She’d seen right through him
-“Oh? you’ve got quite the eye” he said lowering his voice “What gave me away?”
+$\textcolor{#ffbae1}{\textsf{Venti’s\ grin\ grew\ quiet\ but\ sincere\ She’d\ seen\ right\ through\ him\newline\ “Oh?\ you’ve\ got\ quite\ the\ eye”\ he\ said\ lowering\ his\ voice\ “What\ gave\ me\ away?”}}$
 <p align="right">
-“Your voice” Arthia replied “The way you sang for the children this morning it carried warmth, not just melody You gave them peace.” Her tone softened almost like she was confessing admiration. Then turning her gaze away again she asked “What are you doing here truly?” Her words hit him deeper than he expected He wasn’t used to being seen like that not for what he gave but for what he meant. He chuckled softly leaning back with a sigh
+$\textcolor{#ffbae1}{\textsf{“Your\ voice”\ Arthia\ replied\ “The\ way\ you\ sang\ for\ the\ children\ this\ morning\ it\ carried\ warmth,\ not\ just\ melody\ You\ gave\ them\ peace.”\ Her\ tone\ softened\ almost\ like\ she\ was\ confessing\ admiration.\ Then\ turning\ her\ gaze\ away\ again\ she\ asked\ “What\ are\ you\ doing\ here\ truly?”\ Her\ words\ hit\ him\ deeper\ than\ he\ expected\ He\ wasn’t\ used\ to\ being\ seen\ like\ that\ not\ for\ what\ he\ gave\ but\ for\ what\ he\ meant.\ He\ chuckled\ softly\ leaning\ back\ with\ a\ sigh}$
 <p align="left">
-“I could say I was following destiny" His eyes glimmered as he added softly “…and it led me right to you.”         
+$\textcolor{#ffbae1}{\textsf{“I\ could\ say\ I\ was\ following\ destiny"\ His\ eyes\ glimmered\ as\ he\ added\ softly\ “…and\ it\ led\ me\ right\ to\ }}\textcolor{#b8deff}{\textsf{you.”}}$         
          <br/><br/>
          <img width="600" alt="1000001346" src="https://github.com/user-attachments/assets/3e17f874-6a82-4c64-9a2c-32b618109139" />
   </a>
@@ -303,7 +296,7 @@ Venti’s grin grew quiet but sincere She’d seen right through him
 <table border="0"> 
     <tr/>
       <td align="center" align="middle" width="50%">
-  ART BY SERENDIPITY
+  $\textcolor{#ffbae1}{\textsf{ART\ BY\ }}\textcolor{#b8deff}{\textsf{SERENDIPITY}}$
             <br/><br/>
                  <img width="400" alt="1000002352" src="https://github.com/user-attachments/assets/8e130acf-bdb7-4d17-a71f-bd9308741697" />
          <br/><br/>
@@ -320,11 +313,11 @@ Venti’s grin grew quiet but sincere She’d seen right through him
     <br/><br/>
 ʚ 💌🌺 x 🏹🕊️ ɞ
     <br/><br/>
-𝙈𝚊𝚒𝚍𝚎𝚗 ✗ 𝙍𝚎𝚋𝚎𝚕 │ 𝓥𝘪𝘷𝘪𝘢𝘯𝘢 ✗ 𝓝𝘢𝘮𝘦𝘭𝘦𝘴𝘴 𝓑𝘢𝘳𝘥  ╭ 𝘏𝘪𝘮𝘮𝘦𝘭 ╯
+$\textcolor{#b7ddff}{\textsf{𝙈𝚊𝚒𝚍𝚎𝚗\ \text{✗}\ 𝙍𝚎𝚋𝚎𝚕\ \text{│}\ 𝓥𝘪𝘷𝘪𝘢𝘯𝘢\ \text{✗}\ 𝓝𝘢𝘮𝘦𝘭𝘦𝘴𝘴\ 𝓑𝘢𝘳𝘥\ \ \ \text{╭}\ 𝘏𝘪𝘮𝘮𝘦𝘭\ }}\textcolor{#b7ffc6}{\textsf{\text{╯}}}$
     <br/><br/>
-𝙻𝚘𝚟𝚎𝙰𝚛𝚛𝚘𝚠 
+$\textcolor{#b7ddff}{\textsf{𝙻𝚘𝚟𝚎}}\textcolor{#b7ffc6}{\textsf{𝙰𝚛𝚛𝚘𝚠}}$ 
     <br/><br/>
-   Lowkey ─ NIKI ノ I hear a symphony ─ CODY FRY ノ About you ─ The 1975 ノ Roi / Mai ─ Videoclub
+   $\textcolor{#fff8e5}{\textsf{Lowkey\ ─\ NIKI\ \text{ノ}\ I\ hear\ a\ symphony\ ─\ CODY\ FRY\ \text{ノ}\ About\ you\ ─\ The\ 1975\ \text{ノ}\ Roi\ /\ Mai\ ─\ }}\textcolor{#ffbae1}{\textsf{Videoclub}}$
                </a>
       </td>
     </tr>
@@ -333,7 +326,7 @@ Venti’s grin grew quiet but sincere She’d seen right through him
 <div align="center">
 <div align="center">
                     <details>
-           <summary>  <a href="https://open.spotify.com/playlist/5zwJNv1uIQBtxEjyAF0Pcv?si=DzjieVg3TPulUaWFgKTX3Q" target="[M]"<strong> 𝘝𝘌𝘕𝘛𝘏𝘐𝘈 </strong></a> </summary>
+           <summary>  <a href="https://open.spotify.com/playlist/5zwJNv1uIQBtxEjyAF0Pcv?si=DzjieVg3TPulUaWFgKTX3Q" target="[M]"<strong> $\textcolor{#fff8e5}{\textsf{𝘝𝘌𝘕}}\textcolor{#ffbae1}{\textsf{𝘛𝘏𝘐𝘈}}$ </strong></a> </summary>
               <p align="center">
             <img width="100" src="https://github.com/user-attachments/assets/31a49874-7fce-4873-8e61-8fa1e7408672" alt=![1000923423]>
 <p align="center">
