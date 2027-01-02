@@ -60,9 +60,18 @@
 </p>
   </details>
 </div>
+
 <div align="center">
   <details>
-    <summary>$\textcolor{#FFDAEF}{\textsf{Rela}}\textcolor{#F1DCF2}{\textsf{tions}}\textcolor{#C0E1FF}{\textsf{hip Kins}}$</summary>
+    <summary>
+      <table border="0">
+        <tr>
+          <td align="center" width="50%">
+            $\textcolor{#FFDAEF}{\textsf{Rela}}\textcolor{#F1DCF2}{\textsf{tions}}\textcolor{#C0E1FF}{\textsf{hip Kins}}$
+          </td>
+        </tr>
+      </table>
+    </summary>
     <table>
       <tr>
         <td align="center" width="180"><img src="https://github.com/user-attachments/assets/a264fc8b-6f42-44e7-8577-2f9b2579ba54" width="160" alt="Queen x Hero X"><br>$\textcolor{#FFDAEF}{\textsf{Quee}}\textcolor{#F1DCF2}{\textsf{n x H}}\textcolor{#C0E1FF}{\textsf{ero X}}$</td>
@@ -97,7 +106,6 @@
     </table>
   </details>
 </div>
-
 <div align="center">
  <details>
     <summary>
